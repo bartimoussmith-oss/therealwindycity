@@ -1,18 +1,19 @@
-# Promethean Harvest Telemetry - Sat Nov 28 02:26:49 UTC 2026
+# Promethean Harvest Telemetry - Sat Nov 28 16:33:17 UTC 2026
 ```text
 [*] Scanned PDF detected. Engaging OCR...
+[!] Document skipped https://cheyenne.granicus.com/MediaPlayer.php?view_id=5&clip_id=849&meta_id=116448: HTTPSConnectionPool(host='cheyenne.granicus.com', port=443): Read timed out. (read timeout=30)
 [*] Scanned PDF detected. Engaging OCR...
 [*] Scanned PDF detected. Engaging OCR...
 [*] Scanned PDF detected. Engaging OCR...
 [*] Scanned PDF detected. Engaging OCR...
 [*] Scanned PDF detected. Engaging OCR...
 [*] Scanned PDF detected. Engaging OCR...
-[*] Scanned PDF detected. Engaging OCR...
-[summary] {"aliases": 43, "budget_exhausted": true, "changed": 0, "endpoints_crawled": 9, "endpoints_listed": 963, "endpoints_remaining": 954, "errors": 0, "known_not_refetched": 0, "new": 90, "reachable": true, "robots_allowed": false, "root": "https://cheyenne.granicus.com/ViewPublisher.php?view_id=5", "unchanged": 27}
-[summary] {"aliases": 236, "budget_exhausted": true, "changed": 0, "endpoints_crawled": 11, "endpoints_listed": 864, "endpoints_remaining": 853, "errors": 0, "known_not_refetched": 0, "new": 0, "reachable": true, "robots_allowed": false, "root": "https://cheyenne.granicus.com/ViewPublisher.php?view_id=2", "unchanged": 11}
+[summary] {"aliases": 107, "budget_exhausted": true, "changed": 0, "endpoints_crawled": 7, "endpoints_listed": 963, "endpoints_remaining": 956, "errors": 1, "known_not_refetched": 0, "new": 96, "reachable": true, "robots_allowed": false, "root": "https://cheyenne.granicus.com/ViewPublisher.php?view_id=5", "unchanged": 22}
+[!] Document skipped https://cheyenne.granicus.com/MediaPlayer.php?view_id=2&clip_id=851&meta_id=116971: HTTPSConnectionPool(host='cheyenne.granicus.com', port=443): Read timed out. (read timeout=30)
+[summary] {"aliases": 251, "budget_exhausted": true, "changed": 0, "endpoints_crawled": 13, "endpoints_listed": 864, "endpoints_remaining": 851, "errors": 1, "known_not_refetched": 0, "new": 0, "reachable": true, "robots_allowed": false, "root": "https://cheyenne.granicus.com/ViewPublisher.php?view_id=2", "unchanged": 27}
 [sources] connectcheyenne.org does not resolve; Connect Cheyenne skipped (domain retired)
 [sources] reached=2 failed=0
-https://github.com/bartimoussmith-oss/therealwindycity/releases/tag/untagged-632b45872a7b4b7f080a
-https://github.com/bartimoussmith-oss/therealwindycity/releases/tag/harvest-payloads-46098016455-1
-[+] Payload publication verified: https://github.com/bartimoussmith-oss/therealwindycity/releases/tag/harvest-payloads-46098016455-1
+https://github.com/bartimoussmith-oss/therealwindycity/releases/tag/untagged-e2fb56e4095e41f621f8
+https://github.com/bartimoussmith-oss/therealwindycity/releases/tag/harvest-payloads-46165650578-1
+[+] Payload publication verified: https://github.com/bartimoussmith-oss/therealwindycity/releases/tag/harvest-payloads-46165650578-1
 ```
