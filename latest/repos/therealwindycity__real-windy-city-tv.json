@@ -2,7 +2,7 @@
   "repository": "therealwindycity/real-windy-city-tv",
   "archived": false,
   "fork": false,
-  "checked_at": "2026-12-01T03:10:15.365Z",
+  "checked_at": "2026-12-02T03:39:39.879Z",
   "controls": [
     {
       "id": "architecture",
@@ -27,7 +27,8 @@
       "role": "Build engineer",
       "state": "signal_observed",
       "evidence": [
-        "nextjs-postgres-foundry/package.json"
+        "nextjs-postgres-foundry/package.json",
+        "package.json"
       ],
       "next": "Prove installation from a clean checkout with stated tool versions.",
       "runtime_verified": false,
@@ -36,8 +37,10 @@
     {
       "id": "tests",
       "role": "Test engineer",
-      "state": "not_observed",
-      "evidence": [],
+      "state": "signal_observed",
+      "evidence": [
+        "test/public-build.test.mjs"
+      ],
       "next": "Add offline tests and a real producer-to-published-output test.",
       "runtime_verified": false,
       "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
@@ -56,12 +59,12 @@
       "role": "Evidence reviewer",
       "state": "signal_observed",
       "evidence": [
+        "cities/laramie/data/provenance_videos.json",
         "data/provenance_videos.json",
         "provenance/PROVENANCE-GUIDE.md",
         "provenance/PROVENANCE-LEDGER.md",
         "provenance/provenance-inventory.json",
-        "provenance/provenance-ledger.json",
-        "provenance/provenance-manifest.json"
+        "provenance/provenance-ledger.json"
       ],
       "next": "Retain source URLs, capture dates, hashes, original records and limitations.",
       "runtime_verified": false,
@@ -119,14 +122,44 @@
   ],
   "runs": [
     {
-      "name": "pages build and deployment",
-      "id": 46535113889,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/46535113889",
-      "sha": "0ecec5c426a1f7586425ac6b8e30a4fa8499dfd1",
+      "name": "Review and publish the sanitized public artifact",
+      "id": 46735915731,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/46735915731",
+      "sha": "2257a9eb6eb0508647cbec5f5edf8891951996d0",
       "branch": "main",
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-11-30T23:16:25Z"
+      "created_at": "2026-12-01T20:16:55Z"
+    },
+    {
+      "name": "pages build and deployment",
+      "id": 46734244402,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/46734244402",
+      "sha": "2257a9eb6eb0508647cbec5f5edf8891951996d0",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T20:08:09Z"
+    },
+    {
+      "name": "Review and publish the sanitized public artifact",
+      "id": 46732850875,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/46732850875",
+      "sha": "5cb167326c334d0b162788f8ab40f99025f0c90b",
+      "branch": "fix/record-labels",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T20:00:52Z"
+    },
+    {
+      "name": "Review and publish the sanitized public artifact",
+      "id": 46619471980,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/46619471980",
+      "sha": "e1998a432ac43776f289de73e87b540206080047",
+      "branch": "fix/public-record-integrity",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T09:44:12Z"
     },
     {
       "name": "voice-extract (one-off audit; branch is deleted afterwards)",
@@ -141,12 +174,19 @@
   ],
   "pull_requests": [],
   "gaps": [],
-  "head": "0ecec5c426a1f7586425ac6b8e30a4fa8499dfd1",
-  "files_seen": 142,
+  "head": "2257a9eb6eb0508647cbec5f5edf8891951996d0",
+  "files_seen": 166,
   "tree_complete": true,
   "sample_coverage": {
-    "candidates": 2,
-    "selected": 2
+    "candidates": 3,
+    "selected": 3
   },
-  "workflow_signals": {}
+  "workflow_signals": {
+    ".github/workflows/pages.yml": {
+      "timeout": false,
+      "concurrency": false,
+      "always_save": false,
+      "explicit_permissions": true
+    }
+  }
 }

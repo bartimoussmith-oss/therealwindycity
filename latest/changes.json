@@ -1,5 +1,13 @@
 {
-  "newly_observed": [],
-  "no_longer_observed": [],
+  "newly_observed": [
+    "therealwindycity/real-windy-city-mcp:.github/workflows/keep-alive.yml:concurrency",
+    "therealwindycity/real-windy-city-mcp:.github/workflows/keep-alive.yml:always_save",
+    "therealwindycity/real-windy-city-tv:.github/workflows/pages.yml:timeout",
+    "therealwindycity/real-windy-city-tv:.github/workflows/pages.yml:concurrency",
+    "therealwindycity/real-windy-city-tv:.github/workflows/pages.yml:always_save"
+  ],
+  "no_longer_observed": [
+    "therealwindycity/real-windy-city-tv:tests"
+  ],
   "warning": "Evidence policy changed to version 2: removed findings may be corrected false positives, not completed repairs."
 }
