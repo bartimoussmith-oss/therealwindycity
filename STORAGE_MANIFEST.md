@@ -6,3 +6,4 @@
 - [Harvest payload harvest-payloads-46285224721-1](https://github.com/bartimoussmith-oss/therealwindycity/releases/tag/harvest-payloads-46285224721-1) — SHA-256-verified archive parts; partial collection, not coverage certification.
 - [Harvest payload harvest-payloads-46336668635-1](https://github.com/bartimoussmith-oss/therealwindycity/releases/tag/harvest-payloads-46336668635-1) — SHA-256-verified archive parts; partial collection, not coverage certification.
 - [Harvest payload harvest-payloads-46508865241-1](https://github.com/bartimoussmith-oss/therealwindycity/releases/tag/harvest-payloads-46508865241-1) — SHA-256-verified archive parts; partial collection, not coverage certification.
+- [Harvest payload harvest-payloads-46815960057-1](https://github.com/bartimoussmith-oss/therealwindycity/releases/tag/harvest-payloads-46815960057-1) — SHA-256-verified archive parts; partial collection, not coverage certification.
