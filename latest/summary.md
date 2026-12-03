@@ -1,7 +1,7 @@
 # Engineering control center
 
-Updated 2026-12-02T03:40:06.120Z. Evidence policy: version 2.
-Public repositories: 25. Declared connections: 51.
+Updated 2026-12-03T08:14:43.702Z. Evidence policy: version 2.
+Public repositories: 24. Declared connections: 49.
 Current video proof lane: success. Not a deployment result.
 
 ## Repair priorities
