@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f3ed">
+<title>The Screening Room | The Real Windy City</title>
+<meta name="description" content="Explore 100 review drafts from the Cheyenne public meeting record.">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="masthead">
+  <a class="brand" href="./" aria-label="The Real Windy City screening room"><span class="brand-mark">R<span>W</span>C<span class="brand-dot">.</span></span><span class="brand-name">THE REAL<br>WINDY CITY</span></a>
+  <div class="mast-right"><span class="edition">CHEYENNE, WYOMING <span> / </span> 2026</span><a href="#library" class="nav-link">THE LIBRARY <span>↗</span></a></div>
+</header>
+<main>
+<section class="hero wrap">
+  <div class="hero-overline"><span class="red-dot"></span> THE REAL WINDY CITY <span class="slash">/</span> VIDEO DESK <span class="hero-rule"></span><span>01 — 100</span></div>
+  <div class="hero-grid"><div><p class="eyebrow">PUBLIC MEETINGS. PUBLIC RECORD.</p><h1>The screening<br><em>room<span>.</span></em></h1></div><div class="hero-aside"><div class="aside-num">100 <span>FILMS</span></div><p>Local government, on the record.<br>Watch the moments. Follow the source.</p><a href="#library">EXPLORE THE COLLECTION <span>↓</span></a></div></div>
+  <div class="notice"><span>NOTE TO VIEWERS</span><p>These are <strong>review drafts</strong> from nine local meeting excerpts—not the full 2026 archive. Captions are machine-generated. Check each clip and its context before sharing.</p></div>
+</section>
+<section class="screen-section" aria-labelledby="now-title">
+ <div class="wrap">
+  <div class="section-head light"><div><span class="section-number">01 / NOW PLAYING</span><h2 id="now-title">On the record<span>.</span></h2></div><div class="screen-status"><span class="red-dot"></span> THE SCREENING ROOM</div></div>
+  <div class="screen-layout">
+   <div class="player-shell"><div class="player-top"><span>RWC <b> / </b> VIDEO DESK</span><span id="player-number">DRAFT 001 / 100</span></div><div class="player-stage"><video id="player" controls playsinline preload="metadata" aria-label="Selected meeting video"></video></div><div class="player-bottom"><span><span class="live-dot"></span> ORIGINAL MEETING AUDIO</span><span>4:5 &nbsp; · &nbsp; HD</span></div></div>
+   <div class="screen-info"><div><p class="eyebrow red">THE RECORD, IN MOTION</p><p class="feature-index" id="detail-index">DRAFT / 001</p><h3 id="detail-title">Public<br>comment<span>.</span></h3><p id="player-error" class="player-error" role="alert" hidden>The video could not be loaded. Please try again or open the full meeting below.</p><p class="detail-desc">An excerpt from a Cheyenne public meeting. Watch the full recording for the complete context.</p><div class="detail-meta"><div><span>MEETING</span><b id="detail-body">CITY COUNCIL</b></div><div><span>RECORDED</span><b id="detail-date">—</b></div><div><span>MEETING TIME</span><b id="detail-time">—</b></div></div><a id="source-link" class="source-link" href="#" target="_blank" rel="noopener noreferrer">WATCH FULL MEETING <span>↗</span></a></div><div class="player-nav"><button type="button" id="prev" aria-label="Previous video">←</button><button type="button" id="next" aria-label="Next video">→</button><span id="nav-count">01 / 100</span><button type="button" id="copy-link" class="copy-link">COPY LINK <span>↗</span></button></div><p id="copy-status" class="sr-only" aria-live="polite"></p></div>
+  </div>
+ </div>
+</section>
+<section id="library" class="library wrap" aria-labelledby="library-title">
+ <div class="library-top"><div><span class="section-number">02 / THE COLLECTION</span><h2 id="library-title">Browse the <em>record<span>.</span></em></h2><p>One hundred moments. The meeting behind every one.</p></div><span class="library-stamp">THE REAL<br>WINDY CITY<br><b>VIDEO DESK / 2026</b></span></div>
+ <div class="tools"><div class="tabs" role="group" aria-label="Filter by subject"><button class="tab active" data-filter="All" type="button" aria-pressed="true">ALL VIDEOS <span>100</span></button><button class="tab" data-filter="Public comment" type="button" aria-pressed="false">PUBLIC COMMENT</button><button class="tab" data-filter="Rules &amp; procedure" type="button" aria-pressed="false">RULES &amp; PROCEDURE</button><button class="tab" data-filter="City priorities" type="button" aria-pressed="false">CITY PRIORITIES</button></div><label class="search"><span class="sr-only">Search videos</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.7"/></svg><input id="search" type="search" placeholder="Search the collection"></label></div>
+ <div class="results-line"><span id="results" role="status">SHOWING 100 VIDEOS</span><span>SELECT A VIDEO TO WATCH ↑</span></div>
+ <div id="grid" class="grid" aria-label="Video collection"></div><div id="empty" class="empty" hidden>No videos found. Try another search or category.</div><p id="load-error" class="empty" hidden>The collection could not be loaded. Please refresh the page.</p>
+</section>
+</main>
+<footer><div class="wrap footer-inner"><div class="footer-brand">THE REAL<br>WINDY CITY<span>.</span></div><p>Cheyenne's public meetings, on the record.<br>Watch the full meeting. Then decide.</p><div><a href="https://docs.google.com/spreadsheets/d/1vh31n417x6v5RzDILnN3-UeQNEJjtHNIi4hDxCikB3g/edit" target="_blank" rel="noopener noreferrer">2026 ARCHIVE SOURCE INDEX ↗</a><small>Index contains candidates, not a complete archive.</small></div></div><div class="wrap footer-bottom"><span>THE REAL WINDY CITY © 2026</span><span>MADE FOR THE RECORD</span></div></footer>
+</body></html>
