@@ -1,0 +1,586 @@
+{
+  "repository": "therealwindycity/real-windy-city-tv",
+  "archived": false,
+  "fork": false,
+  "checked_at": "2026-12-04T21:13:07.026Z",
+  "controls": [
+    {
+      "id": "architecture",
+      "role": "Architect",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Map producers, consumers, storage, deployment targets and owners.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "agent_handoff",
+      "role": "Agent coordinator",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Provide tested commands, current status, constraints and acceptance criteria.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "setup",
+      "role": "Build engineer",
+      "state": "signal_observed",
+      "evidence": [
+        "nextjs-postgres-foundry/package.json",
+        "package.json"
+      ],
+      "next": "Prove installation from a clean checkout with stated tool versions.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "tests",
+      "role": "Test engineer",
+      "state": "signal_observed",
+      "evidence": [
+        "test/public-build.test.mjs"
+      ],
+      "next": "Add offline tests and a real producer-to-published-output test.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "data_contract",
+      "role": "Data engineer",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Validate schemas, stable IDs and compatibility between producers and consumers.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "provenance",
+      "role": "Evidence reviewer",
+      "state": "signal_observed",
+      "evidence": [
+        "cities/22cvma/data/provenance_videos.json",
+        "cities/5ctvne/data/provenance_videos.json",
+        "cities/ChelmsGovArchive/data/provenance_videos.json",
+        "cities/acova/data/provenance_videos.json",
+        "cities/aghillca/data/provenance_videos.json",
+        "cities/alextva/data/provenance_videos.json"
+      ],
+      "next": "Retain source URLs, capture dates, hashes, original records and limitations.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "checkpoint",
+      "role": "Reliability engineer",
+      "state": "signal_observed",
+      "evidence": [
+        "provenance/provenance-manifest.json"
+      ],
+      "next": "Prove interrupted runs resume without lost records or duplicates.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "recovery",
+      "role": "Recovery engineer",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Test isolated backup restoration and reversible releases.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "deployment",
+      "role": "Release engineer",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Tie live output to its commit, smoke test and rollback instructions.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "dependency_lock",
+      "role": "Supply-chain reviewer",
+      "state": "signal_observed",
+      "evidence": [
+        "nextjs-postgres-foundry/package-lock.json"
+      ],
+      "next": "Review lockfiles or equivalent pins; missing filenames alone do not establish unpinned dependencies.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "rights",
+      "role": "Rights reviewer",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Separate code licensing from source-data and media reuse rights.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    }
+  ],
+  "runs": [
+    {
+      "name": "Harvest national meeting captions",
+      "id": 47421160421,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47421160421",
+      "sha": "ecb6ac3100824958ce145e89a2e8a6fe3bb97f46",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-04T20:41:34Z",
+      "failed_jobs": []
+    },
+    {
+      "name": "Mirror meeting video from the Internet Archive",
+      "id": 47382950813,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47382950813",
+      "sha": "ecb6ac3100824958ce145e89a2e8a6fe3bb97f46",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-04T17:04:13Z",
+      "failed_jobs": [
+        {
+          "name": "mirror (cochwy-How_to_Plant_A_Shrub_Cheyenne_Wyo.)",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47382950813/job/145215906903",
+          "steps": [
+            {
+              "name": "Publish release",
+              "number": 6
+            }
+          ],
+          "log_status": "bounded_read",
+          "error_signals": [
+            "Nonzero command exit"
+          ]
+        },
+        {
+          "name": "mirror (cochwy-What_happens_when_you_don_t_water_your_natural_Christmas_tree_....)",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47382950813/job/145215906978",
+          "steps": [
+            {
+              "name": "Publish release",
+              "number": 6
+            }
+          ],
+          "log_status": "bounded_read",
+          "error_signals": [
+            "Nonzero command exit"
+          ]
+        },
+        {
+          "name": "mirror (cochwy--Work_Session_-_Belvoir_Master_Plan_Updates_06-28-24)",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47382950813/job/145215906989",
+          "steps": [
+            {
+              "name": "Make the web copy (re-encode only when needed)",
+              "number": 5
+            }
+          ],
+          "log_status": "bounded_read",
+          "error_signals": [
+            "Nonzero command exit"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Build place pages and meeting archives",
+      "id": 47352208785,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47352208785",
+      "sha": "ecb6ac3100824958ce145e89a2e8a6fe3bb97f46",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2026-12-04T14:16:35Z"
+    },
+    {
+      "name": "Build caption pattern index",
+      "id": 47344042392,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47344042392",
+      "sha": "ecb6ac3100824958ce145e89a2e8a6fe3bb97f46",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-04T13:28:02Z",
+      "failed_jobs": [
+        {
+          "name": "build",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47344042392/job/145078968724",
+          "steps": [
+            {
+              "name": "Run python3 scripts/caption_patterns.py build patterns.json.gz --ordinances ordinances.json.gz",
+              "number": 3
+            }
+          ],
+          "log_status": "bounded_read",
+          "error_signals": [
+            "TypeError",
+            "Nonzero command exit"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ad Factory Batch Render",
+      "id": 47118544983,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47118544983",
+      "sha": "38a335fe6bb462a5cf3c8fd08e0b7006efa95f58",
+      "branch": "adfactory",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-03T13:42:35Z"
+    },
+    {
+      "name": "Ad Factory Batch Render",
+      "id": 47106987845,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47106987845",
+      "sha": "ecb6ac3100824958ce145e89a2e8a6fe3bb97f46",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-03T12:34:41Z",
+      "failed_jobs": [
+        {
+          "name": "plan",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47106987845/job/144255322552",
+          "steps": [
+            {
+              "name": "Mine captions and plan specs",
+              "number": 4
+            }
+          ],
+          "log_status": "bounded_read",
+          "error_signals": [
+            "Nonzero command exit"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pages build and deployment",
+      "id": 47106983688,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47106983688",
+      "sha": "ecb6ac3100824958ce145e89a2e8a6fe3bb97f46",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-03T12:34:40Z"
+    },
+    {
+      "name": "Review and publish the sanitized public artifact",
+      "id": 47033381489,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47033381489",
+      "sha": "9406dcc1961229a69ab3f21a44cb31708d263245",
+      "branch": "editions",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-03T04:11:35Z"
+    },
+    {
+      "name": "Review and publish the sanitized public artifact",
+      "id": 47010595203,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47010595203",
+      "sha": "829d470a0b057e4730d4887cb55edc3fc26bde51",
+      "branch": "places",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-03T01:19:30Z"
+    },
+    {
+      "name": "Review and publish the sanitized public artifact",
+      "id": 47000413643,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47000413643",
+      "sha": "247a228bac7a5fd8583e3f72c853292bfda00df9",
+      "branch": "pattern-hit-times",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-03T00:05:58Z"
+    },
+    {
+      "name": "Review and publish the sanitized public artifact",
+      "id": 46990210751,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/46990210751",
+      "sha": "c980fcf08c1cf9bf2479297e9c835a4cfd52338b",
+      "branch": "caption-ordinances",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-02T22:58:27Z"
+    },
+    {
+      "name": "Review and publish the sanitized public artifact",
+      "id": 46987882387,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/46987882387",
+      "sha": "62cc957c24e46e914b7ebc4140fd334e217207c8",
+      "branch": "channel-places",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-02T22:43:52Z"
+    },
+    {
+      "name": "Review and publish the sanitized public artifact",
+      "id": 46939194758,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/46939194758",
+      "sha": "462d5a0e63e585503b4732627e251dca9b99a082",
+      "branch": "caption-patterns",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-02T18:22:21Z"
+    },
+    {
+      "name": "Review and publish the sanitized public artifact",
+      "id": 46938050272,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/46938050272",
+      "sha": "41b4b5a332b66402aab09825861a01f5b3d38803",
+      "branch": "wy-index-nothing-new",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-02T18:17:33Z"
+    },
+    {
+      "name": "Review and publish the sanitized public artifact",
+      "id": 46935270321,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/46935270321",
+      "sha": "113d3478c45e60338f47137ce4363840213b692b",
+      "branch": "wy-index-empty-srt",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-02T17:59:48Z"
+    },
+    {
+      "name": "Index Wyoming meeting video statewide",
+      "id": 46933901599,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/46933901599",
+      "sha": "4d1ba6eaa78e9fae674dabd0b02144bbc1742efc",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-02T17:35:39Z",
+      "failed_jobs": [
+        {
+          "name": "captions (rvrtwy, City of Riverton WY, 461)",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/46933901599/job/143651909726",
+          "steps": [
+            {
+              "name": "Store captions by year",
+              "number": 4
+            }
+          ],
+          "log_status": "bounded_read",
+          "error_signals": [
+            "Nonzero command exit"
+          ]
+        },
+        {
+          "name": "captions (larawy, City of Laramie WY, 607)",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/46933901599/job/143651909758",
+          "steps": [
+            {
+              "name": "Store captions by year",
+              "number": 4
+            }
+          ],
+          "log_status": "bounded_read",
+          "error_signals": [
+            "Nonzero command exit"
+          ]
+        },
+        {
+          "name": "captions (rawlwy, City of Rawlins WY, 286)",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/46933901599/job/143651909773",
+          "steps": [
+            {
+              "name": "Store captions by year",
+              "number": 4
+            }
+          ],
+          "log_status": "bounded_read",
+          "error_signals": [
+            "Nonzero command exit"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Review and publish the sanitized public artifact",
+      "id": 46863317684,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/46863317684",
+      "sha": "002c1dd316d28a103b28b9be216aa448b10eafd1",
+      "branch": "captions-checkpoint",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-02T10:39:08Z"
+    },
+    {
+      "name": "Review and publish the sanitized public artifact",
+      "id": 46850631835,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/46850631835",
+      "sha": "dc3722a2c706a056547ba6e7310fa7d5d3c86671",
+      "branch": "captions-threads",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-02T09:24:15Z"
+    },
+    {
+      "name": "Review and publish the sanitized public artifact",
+      "id": 46841730290,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/46841730290",
+      "sha": "e326e9f6b1782a374ac30838452133f6ce9ed4df",
+      "branch": "colab-worker",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-02T08:29:22Z"
+    },
+    {
+      "name": "Review and publish the sanitized public artifact",
+      "id": 46840181176,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/46840181176",
+      "sha": "1901d470b5d050d134adbb6505acb0615d198b58",
+      "branch": "mirror-fast",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-02T08:19:11Z"
+    },
+    {
+      "name": "Review and publish the sanitized public artifact",
+      "id": 46840145982,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/46840145982",
+      "sha": "8bd6fe76eaa6887036ea500a6e605d4f9f135678",
+      "branch": "us-captions",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-02T08:18:56Z"
+    },
+    {
+      "name": "Harvest national meeting captions",
+      "id": 46837124786,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/46837124786",
+      "sha": "8bd6fe76eaa6887036ea500a6e605d4f9f135678",
+      "branch": "us-captions",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "created_at": "2026-12-02T07:58:34Z"
+    },
+    {
+      "name": "Review and publish the sanitized public artifact",
+      "id": 46835069512,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/46835069512",
+      "sha": "7fbf41cfa17201d12796054d2955100c6ba56042",
+      "branch": "video-mirror",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-02T07:44:01Z"
+    },
+    {
+      "name": "Mirror meeting video from the Internet Archive",
+      "id": 46835063140,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/46835063140",
+      "sha": "7fbf41cfa17201d12796054d2955100c6ba56042",
+      "branch": "video-mirror",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "created_at": "2026-12-02T07:43:58Z"
+    },
+    {
+      "name": "Review and publish the sanitized public artifact",
+      "id": 46735915731,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/46735915731",
+      "sha": "2257a9eb6eb0508647cbec5f5edf8891951996d0",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T20:16:55Z"
+    },
+    {
+      "name": "Review and publish the sanitized public artifact",
+      "id": 46732850875,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/46732850875",
+      "sha": "5cb167326c334d0b162788f8ab40f99025f0c90b",
+      "branch": "fix/record-labels",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T20:00:52Z"
+    },
+    {
+      "name": "Review and publish the sanitized public artifact",
+      "id": 46619471980,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/46619471980",
+      "sha": "e1998a432ac43776f289de73e87b540206080047",
+      "branch": "fix/public-record-integrity",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T09:44:12Z"
+    },
+    {
+      "name": "voice-extract (one-off audit; branch is deleted afterwards)",
+      "id": 45915484197,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/45915484197",
+      "sha": "a2f9eefc8569b366941182a0207991eacde3b5dd",
+      "branch": "audit/voice-extract",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "created_at": "2026-11-27T00:13:35Z"
+    }
+  ],
+  "pull_requests": [],
+  "gaps": [],
+  "head": "ecb6ac3100824958ce145e89a2e8a6fe3bb97f46",
+  "files_seen": 11875,
+  "tree_complete": true,
+  "sample_coverage": {
+    "candidates": 10,
+    "selected": 10
+  },
+  "workflow_signals": {
+    ".github/workflows/adfactory-batch.yml": {
+      "timeout": false,
+      "concurrency": false,
+      "always_save": true,
+      "explicit_permissions": true
+    },
+    ".github/workflows/caption-patterns.yml": {
+      "timeout": true,
+      "concurrency": true,
+      "always_save": false,
+      "explicit_permissions": true
+    },
+    ".github/workflows/clip.yml": {
+      "timeout": true,
+      "concurrency": false,
+      "always_save": false,
+      "explicit_permissions": true
+    },
+    ".github/workflows/ia-mirror.yml": {
+      "timeout": true,
+      "concurrency": true,
+      "always_save": true,
+      "explicit_permissions": true
+    },
+    ".github/workflows/pages.yml": {
+      "timeout": false,
+      "concurrency": false,
+      "always_save": false,
+      "explicit_permissions": true
+    },
+    ".github/workflows/places.yml": {
+      "timeout": true,
+      "concurrency": true,
+      "always_save": false,
+      "explicit_permissions": true
+    },
+    ".github/workflows/us-captions.yml": {
+      "timeout": true,
+      "concurrency": true,
+      "always_save": false,
+      "explicit_permissions": true
+    },
+    ".github/workflows/wyoming-index.yml": {
+      "timeout": true,
+      "concurrency": true,
+      "always_save": true,
+      "explicit_permissions": true
+    }
+  }
+}

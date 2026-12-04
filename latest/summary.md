@@ -1,11 +1,12 @@
 # Engineering control center
 
-Updated 2026-12-04T08:11:45.327Z. Evidence policy: version 2.
+Updated 2026-12-04T21:13:45.761Z. Evidence policy: version 2.
 Public repositories: 24. Declared connections: 51.
 Current video proof lane: success. Not a deployment result.
 
 ## Repair priorities
 
+- P1 | therealwindycity/real-windy-city-tv | Reliability engineer: Reproduce the recorded failed step and repair its demonstrated cause.
 - P1 | therealwindycity/real-windy-city-tv | Reliability engineer: Reproduce the recorded failed step and repair its demonstrated cause.
 - P1 | therealwindycity/real-windy-city-tv | Reliability engineer: Reproduce the recorded failed step and repair its demonstrated cause.
 - P1 | therealwindycity/real-windy-city-tv | Reliability engineer: Reproduce the recorded failed step and repair its demonstrated cause.
@@ -35,7 +36,6 @@ Current video proof lane: success. Not a deployment result.
 - P2 | bartimoussmith-oss/cheyenne-laramie-archive | Agent coordinator: Provide tested commands, current status, constraints and acceptance criteria.
 - P2 | bartimoussmith-oss/cheyenne-laramie-archive | Build engineer: Prove installation from a clean checkout with stated tool versions.
 - P2 | bartimoussmith-oss/cheyenne-laramie-archive | Test engineer: Add offline tests and a real producer-to-published-output test.
-- P2 | bartimoussmith-oss/cheyenne-laramie-archive | Recovery engineer: Test isolated backup restoration and reversible releases.
 
 ## Verification still required
 

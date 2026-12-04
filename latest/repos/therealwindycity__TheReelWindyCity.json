@@ -2,7 +2,7 @@
   "repository": "therealwindycity/TheReelWindyCity",
   "archived": false,
   "fork": false,
-  "checked_at": "2026-12-04T08:11:38.295Z",
+  "checked_at": "2026-12-04T21:13:38.124Z",
   "controls": [
     {
       "id": "architecture",
@@ -151,14 +151,97 @@
   ],
   "runs": [
     {
-      "name": "Live Municipal Watch",
-      "id": 47279417258,
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47279417258",
+      "name": "Citizen Connect Incident Sync",
+      "id": 47411138846,
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47411138846",
       "sha": "6af551d8c4029cda5a8a0121e37e9616e971cd74",
       "branch": "main",
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-04T06:11:35Z"
+      "created_at": "2026-12-04T19:42:46Z"
+    },
+    {
+      "name": "CM deployment evidence",
+      "id": 47387567463,
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47387567463",
+      "sha": "6af551d8c4029cda5a8a0121e37e9616e971cd74",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-04T17:29:36Z"
+    },
+    {
+      "name": "Verify public meeting features",
+      "id": 47387548754,
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47387548754",
+      "sha": "6af551d8c4029cda5a8a0121e37e9616e971cd74",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2026-12-04T17:29:29Z"
+    },
+    {
+      "name": "Deploy to GitHub Pages",
+      "id": 47386658332,
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47386658332",
+      "sha": "6af551d8c4029cda5a8a0121e37e9616e971cd74",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-04T17:24:26Z",
+      "failed_jobs": [
+        {
+          "name": "deploy",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47386658332/job/145230663550",
+          "steps": [
+            {
+              "name": "Verify exact public revision and run",
+              "number": 4
+            }
+          ],
+          "log_status": "bounded_read",
+          "error_signals": [
+            "ValueError",
+            "Nonzero command exit"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Live Municipal Watch",
+      "id": 47361390663,
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47361390663",
+      "sha": "6af551d8c4029cda5a8a0121e37e9616e971cd74",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-04T15:07:55Z"
+    },
+    {
+      "name": "Promethean Recurring Harvest",
+      "id": 47313273848,
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47313273848",
+      "sha": "6af551d8c4029cda5a8a0121e37e9616e971cd74",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-04T10:09:40Z",
+      "failed_jobs": [
+        {
+          "name": "harvest",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47313273848/job/144973781362",
+          "steps": [
+            {
+              "name": "Publish Telemetry And Verified Database Progress",
+              "number": 11
+            }
+          ],
+          "log_status": "bounded_read",
+          "error_signals": [
+            "Nonzero command exit"
+          ]
+        }
+      ]
     },
     {
       "name": "Live Place Archives",
@@ -179,72 +262,6 @@
       "status": "completed",
       "conclusion": "success",
       "created_at": "2026-12-03T15:50:43Z"
-    },
-    {
-      "name": "CM deployment evidence",
-      "id": 47118608869,
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47118608869",
-      "sha": "8cd35f2891a55c5427fb182bf9d81a8cce50fd4a",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-03T13:42:56Z"
-    },
-    {
-      "name": "Verify public meeting features",
-      "id": 47118575070,
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47118575070",
-      "sha": "8cd35f2891a55c5427fb182bf9d81a8cce50fd4a",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-03T13:42:45Z"
-    },
-    {
-      "name": "Deploy to GitHub Pages",
-      "id": 47117577108,
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47117577108",
-      "sha": "8cd35f2891a55c5427fb182bf9d81a8cce50fd4a",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-03T13:37:04Z"
-    },
-    {
-      "name": "Citizen Connect Incident Sync",
-      "id": 47115224159,
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47115224159",
-      "sha": "42c99c775c35cf4a9554361b86c4bc41c1363774",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-03T13:23:38Z"
-    },
-    {
-      "name": "Promethean Recurring Harvest",
-      "id": 47081520185,
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47081520185",
-      "sha": "42c99c775c35cf4a9554361b86c4bc41c1363774",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "failure",
-      "created_at": "2026-12-03T09:59:25Z",
-      "failed_jobs": [
-        {
-          "name": "harvest",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47081520185/job/144166420324",
-          "steps": [
-            {
-              "name": "Publish Telemetry And Verified Database Progress",
-              "number": 11
-            }
-          ],
-          "log_status": "bounded_read",
-          "error_signals": [
-            "Nonzero command exit"
-          ]
-        }
-      ]
     },
     {
       "name": "Promethean Autonomous Granicus Harvester",
@@ -314,7 +331,7 @@
     }
   ],
   "gaps": [],
-  "head": "6af551d8c4029cda5a8a0121e37e9616e971cd74",
+  "head": "ebd0bcd0df0648fecbb5a13dd3823673f2978619",
   "files_seen": 5275,
   "tree_complete": true,
   "sample_coverage": {
