@@ -2,7 +2,7 @@
   "repository": "therealwindycity/cheyenne-archives-2025-2026",
   "archived": false,
   "fork": false,
-  "checked_at": "2026-12-05T08:26:02.061Z",
+  "checked_at": "2026-12-05T20:54:25.117Z",
   "controls": [
     {
       "id": "architecture",
@@ -54,12 +54,12 @@
       "role": "Evidence reviewer",
       "state": "signal_observed",
       "evidence": [
-        "speaker-videos/2026-07-06_Public_Services_Committee_07-06-26/manifest.json",
-        "speaker-videos/2026-07-07_Finance_Committee_07-07-26/manifest.json",
-        "speaker-videos/2026-07-14_City_Council_-_07-13-26/manifest.json",
-        "speaker-videos/2026-07-20_Public_Services_Committee_-_07-20-26/manifest.json",
-        "speaker-videos/2026-07-21_Finance_Committee_-_07-21-26/manifest.json",
-        "speaker-videos/2026-07-28_City_Council_-_07-27-26/manifest.json"
+        "speaker-videos/2026-06-18_April_6_2026_Cheyenne_Planning_Commission_Meeting/manifest.json",
+        "speaker-videos/2026-06-18_February_17_2026_Cheyenne_Planning_Commission_Mee/manifest.json",
+        "speaker-videos/2026-06-18_June_1_2026_Cheyenne_Planning_Commission_Meeting/manifest.json",
+        "speaker-videos/2026-06-18_March_2_2026_Cheyenne_Planning_Commission_Meeting/manifest.json",
+        "speaker-videos/2026-06-23_City_Council_-_06-22-26/manifest.json",
+        "speaker-videos/2026-06-27_Work_Session_-_Juvenile_Justice_Taskforce_-_06-26/manifest.json"
       ],
       "next": "Retain source URLs, capture dates, hashes, original records and limitations.",
       "runtime_verified": false,
@@ -70,12 +70,12 @@
       "role": "Reliability engineer",
       "state": "signal_observed",
       "evidence": [
-        "speaker-videos/2026-07-06_Public_Services_Committee_07-06-26/manifest.json",
-        "speaker-videos/2026-07-07_Finance_Committee_07-07-26/manifest.json",
-        "speaker-videos/2026-07-14_City_Council_-_07-13-26/manifest.json",
-        "speaker-videos/2026-07-20_Public_Services_Committee_-_07-20-26/manifest.json",
-        "speaker-videos/2026-07-21_Finance_Committee_-_07-21-26/manifest.json",
-        "speaker-videos/2026-07-28_City_Council_-_07-27-26/manifest.json"
+        "speaker-videos/2026-06-18_April_6_2026_Cheyenne_Planning_Commission_Meeting/manifest.json",
+        "speaker-videos/2026-06-18_February_17_2026_Cheyenne_Planning_Commission_Mee/manifest.json",
+        "speaker-videos/2026-06-18_June_1_2026_Cheyenne_Planning_Commission_Meeting/manifest.json",
+        "speaker-videos/2026-06-18_March_2_2026_Cheyenne_Planning_Commission_Meeting/manifest.json",
+        "speaker-videos/2026-06-23_City_Council_-_06-22-26/manifest.json",
+        "speaker-videos/2026-06-27_Work_Session_-_Juvenile_Justice_Taskforce_-_06-26/manifest.json"
       ],
       "next": "Prove interrupted runs resume without lost records or duplicates.",
       "runtime_verified": false,
@@ -123,28 +123,33 @@
   "runs": [
     {
       "name": "Cheyenne Speaker Video Splitter (2025-2026)",
-      "id": 47457710975,
-      "url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/actions/runs/47457710975",
-      "sha": "788f36eb723db0b89258dd436e57ae58a2605eb0",
+      "id": 47565102704,
+      "url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/actions/runs/47565102704",
+      "sha": "4c88898a798de85aacaa65d53f83a36b176009c8",
       "branch": "main",
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-05T00:54:19Z"
+      "created_at": "2026-12-05T20:23:15Z"
     }
   ],
   "pull_requests": [],
   "gaps": [
     {
       "check": "sample",
+      "path": "speaker-videos/2026-06-23_City_Council_-_06-22-26/manifest.json",
+      "reason": "Content too large or unavailable"
+    },
+    {
+      "check": "sample",
       "path": "speaker-videos/2026-07-14_City_Council_-_07-13-26/manifest.json",
       "reason": "Content too large or unavailable"
     }
   ],
-  "head": "f4d111ed510602f3ed9b5970b8ec4fe051e70af7",
-  "files_seen": 940,
+  "head": "c57e7f0678356bb37c885144ec6ea1d5d7eefc8e",
+  "files_seen": 958,
   "tree_complete": true,
   "sample_coverage": {
-    "candidates": 72,
+    "candidates": 78,
     "selected": 12
   },
   "workflow_signals": {

@@ -1,13 +1,13 @@
 # Engineering control center
 
-Updated 2026-12-05T08:26:42.219Z. Evidence policy: version 2.
+Updated 2026-12-05T20:54:58.669Z. Evidence policy: version 2.
 Public repositories: 24. Declared connections: 51.
 Current video proof lane: success. Not a deployment result.
 
 ## Repair priorities
 
 - P1 | therealwindycity/real-windy-city-tv | Reliability engineer: Reproduce the recorded failed step and repair its demonstrated cause.
-- P1 | therealwindycity/TheReelWindyCity | Reliability engineer: Reproduce the recorded failed step and repair its demonstrated cause.
+- P1 | therealwindycity/real-windy-city-tv | Reliability engineer: Reproduce the recorded failed step and repair its demonstrated cause.
 - P2 | bartimoussmith-oss/casper-record-mirror | Architect: Map producers, consumers, storage, deployment targets and owners.
 - P2 | bartimoussmith-oss/casper-record-mirror | Agent coordinator: Provide tested commands, current status, constraints and acceptance criteria.
 - P2 | bartimoussmith-oss/casper-record-mirror | Build engineer: Prove installation from a clean checkout with stated tool versions.
