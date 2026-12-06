@@ -1,0 +1,467 @@
+{
+  "repository": "bartimoussmith-oss/therealwindycity",
+  "archived": false,
+  "fork": false,
+  "checked_at": "2026-12-06T08:09:42.170Z",
+  "controls": [
+    {
+      "id": "architecture",
+      "role": "Architect",
+      "state": "signal_observed",
+      "evidence": [
+        ".github/workflows/ecosystem-hourly-diagnostics.yml",
+        "ECOSYSTEM-INVENTORY-AND-UPGRADE-MEMO-2026-10-28.md",
+        "ECOSYSTEM-STATUS-2026-11-13.md",
+        "Entity_Database/ECOSYSTEM-INVENTORY-AND-UPGRADE-MEMO-2026-10-28.json",
+        "Entity_Database/ECOSYSTEM-STATUS-2026-11-13.json",
+        "docs/ARCHITECTURE-TIERS.md"
+      ],
+      "next": "Map producers, consumers, storage, deployment targets and owners.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "agent_handoff",
+      "role": "Agent coordinator",
+      "state": "signal_observed",
+      "evidence": [
+        "AGENTS.md"
+      ],
+      "next": "Provide tested commands, current status, constraints and acceptance criteria.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "setup",
+      "role": "Build engineer",
+      "state": "signal_observed",
+      "evidence": [
+        "agent/requirements.txt",
+        "promethean/requirements.txt",
+        "rag/requirements-rag.txt",
+        "requirements.txt",
+        "youtube-archive/requirements.txt"
+      ],
+      "next": "Prove installation from a clean checkout with stated tool versions.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "tests",
+      "role": "Test engineer",
+      "state": "signal_observed",
+      "evidence": [
+        "agent/tests/__init__.py",
+        "agent/tests/test_agent.py",
+        "civic_atlas/test_integration.py",
+        "civic_atlas/test_server.py",
+        "civic_atlas/test_streamlit.py",
+        "tests/test_civic_harvest_gate.py"
+      ],
+      "next": "Add offline tests and a real producer-to-published-output test.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "data_contract",
+      "role": "Data engineer",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Validate schemas, stable IDs and compatibility between producers and consumers.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "provenance",
+      "role": "Evidence reviewer",
+      "state": "signal_observed",
+      "evidence": [
+        "STORAGE_MANIFEST.md",
+        "config/sources.json",
+        "drive-import/manifest.json",
+        "pipeline/media_manifest.json",
+        "promethean_federation_manifest.json",
+        "wyoming/instances/afton/config/sources.json"
+      ],
+      "next": "Retain source URLs, capture dates, hashes, original records and limitations.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "checkpoint",
+      "role": "Reliability engineer",
+      "state": "signal_observed",
+      "evidence": [
+        "STORAGE_MANIFEST.md",
+        "drive-import/manifest.json",
+        "pipeline/media_manifest.json",
+        "promethean_federation_manifest.json"
+      ],
+      "next": "Prove interrupted runs resume without lost records or duplicates.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "recovery",
+      "role": "Recovery engineer",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Test isolated backup restoration and reversible releases.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "deployment",
+      "role": "Release engineer",
+      "state": "signal_observed",
+      "evidence": [
+        "DEPLOY.md",
+        "DEPLOYMENT-REPAIR-HANDOFF.md"
+      ],
+      "next": "Tie live output to its commit, smoke test and rollback instructions.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "dependency_lock",
+      "role": "Supply-chain reviewer",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Review lockfiles or equivalent pins; missing filenames alone do not establish unpinned dependencies.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "rights",
+      "role": "Rights reviewer",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Separate code licensing from source-data and media reuse rights.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    }
+  ],
+  "runs": [
+    {
+      "name": "Engineering control center",
+      "id": 47626221642,
+      "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/47626221642",
+      "sha": "8624e0c906f29b153a16206c87810535cc3fb229",
+      "branch": "main",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-06T08:07:14Z"
+    },
+    {
+      "name": "civic-cycle",
+      "id": 47623413420,
+      "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/47623413420",
+      "sha": "8d936852f5e2e77f0ff4a84713befaa518ec2ac5",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-06T07:33:01Z"
+    },
+    {
+      "name": "Scanner best-effort live and recovery",
+      "id": 47607382162,
+      "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/47607382162",
+      "sha": "8abb99ecfc2cee8518cd3abd8a27ba82f3922e95",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-06T04:16:24Z"
+    },
+    {
+      "name": "Hourly public ecosystem diagnostics",
+      "id": 47606009688,
+      "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/47606009688",
+      "sha": "8abb99ecfc2cee8518cd3abd8a27ba82f3922e95",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-06T04:00:10Z"
+    },
+    {
+      "name": "Scanner historical backfill",
+      "id": 47594858474,
+      "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/47594858474",
+      "sha": "ba888a2454c8ab40a79a19eb3596fa8d9cc5d9b1",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-06T01:47:12Z"
+    },
+    {
+      "name": "Promethean Recurring Harvest",
+      "id": 47592844910,
+      "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/47592844910",
+      "sha": "ba888a2454c8ab40a79a19eb3596fa8d9cc5d9b1",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-06T01:23:34Z"
+    },
+    {
+      "name": "ai-record-pages",
+      "id": 47548036323,
+      "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/47548036323",
+      "sha": "32e12f83c7ed2832b55bb6eaa4b24e9d89c31b83",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-05T17:28:27Z"
+    },
+    {
+      "name": "Scheduled Audit & Telemetry Sync",
+      "id": 47532824959,
+      "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/47532824959",
+      "sha": "d698ee569c5599ffe8e21aac58cb26b5ca174563",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-05T14:50:59Z"
+    },
+    {
+      "name": "Promethean Autonomous Granicus Harvester",
+      "id": 47428194976,
+      "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/47428194976",
+      "sha": "91abfa474ebd3bd8b7c5d7d8c82dfb3ff0ceb26e",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-04T21:23:43Z"
+    },
+    {
+      "name": "ai-record-pages",
+      "id": 47159648998,
+      "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/47159648998",
+      "sha": "f886f0dcc4a8624157e9cdbb80297a484e6e5055",
+      "branch": "arena/e4703956-therealwindycity",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-03T17:12:12Z"
+    },
+    {
+      "name": "meeting-watch",
+      "id": 46979881538,
+      "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/46979881538",
+      "sha": "6d1a34f6b3e4fd208c14a7049ed35b95abe727bc",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-02T21:57:20Z"
+    },
+    {
+      "name": "wyoming-verify",
+      "id": 46543051062,
+      "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/46543051062",
+      "sha": "e1bb3f1d04fbaf37873ba0dd279c5f9aefa4d538",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-01T00:11:01Z"
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 44,
+      "title": "Stage Casper, WY document mirror — crawler, workflow, runbook",
+      "url": "https://github.com/bartimoussmith-oss/therealwindycity/pull/44",
+      "head": "88704592a5c39f0efa038a9e3197ad705510c2e9",
+      "updated_at": "2026-11-21T22:05:50Z",
+      "draft": false,
+      "mergeability": "unverified"
+    },
+    {
+      "number": 37,
+      "title": "Fix archive shard authentication, backup integrity, and verified publication",
+      "url": "https://github.com/bartimoussmith-oss/therealwindycity/pull/37",
+      "head": "8169293b99f8770957f687ea89db5214611dc5f7",
+      "updated_at": "2026-11-17T07:11:03Z",
+      "draft": false,
+      "mergeability": "unverified"
+    },
+    {
+      "number": 36,
+      "title": "Fireflies mirror: meeting intelligence over transcripts, agenda items & supporting docs",
+      "url": "https://github.com/bartimoussmith-oss/therealwindycity/pull/36",
+      "head": "25ee88fc9aec4e215158993fc73ac1818baf9f9f",
+      "updated_at": "2026-11-14T21:22:28Z",
+      "draft": false,
+      "mergeability": "unverified"
+    },
+    {
+      "number": 33,
+      "title": "Remove robots.txt gating from Wyoming collection and activation",
+      "url": "https://github.com/bartimoussmith-oss/therealwindycity/pull/33",
+      "head": "a4d2d558176aaa88bc3a0c086dd9f3ba3e515c58",
+      "updated_at": "2026-11-07T21:15:16Z",
+      "draft": false,
+      "mergeability": "unverified"
+    },
+    {
+      "number": 30,
+      "title": "Draft: require reviewed sources and protect Wyoming onboarding during sweeps",
+      "url": "https://github.com/bartimoussmith-oss/therealwindycity/pull/30",
+      "head": "e713a27b367d74c2ad61c7d14ac2fff5c93032d8",
+      "updated_at": "2026-11-06T20:16:41Z",
+      "draft": true,
+      "mergeability": "unverified"
+    },
+    {
+      "number": 29,
+      "title": "docs(wyoming): operating the statewide sweep + the 403 permission case",
+      "url": "https://github.com/bartimoussmith-oss/therealwindycity/pull/29",
+      "head": "b4cb3524df282058dd751175ba7e617df18363e7",
+      "updated_at": "2026-11-06T18:31:04Z",
+      "draft": false,
+      "mergeability": "unverified"
+    },
+    {
+      "number": 26,
+      "title": "Provenance: time-lapse + a cue for every datum on the live pages",
+      "url": "https://github.com/bartimoussmith-oss/therealwindycity/pull/26",
+      "head": "976023433d6cf14fa5392f2a20049df6a65a6c08",
+      "updated_at": "2026-11-26T22:56:24Z",
+      "draft": false,
+      "mergeability": "unverified"
+    },
+    {
+      "number": 22,
+      "title": "TuneAlong / Play-Along v0.1: learns a song once, then shows its chords, tuning and words (new tune-along/ app)",
+      "url": "https://github.com/bartimoussmith-oss/therealwindycity/pull/22",
+      "head": "dbf1642fd37e7252b08b1dfa01488ac7c8c5c815",
+      "updated_at": "2026-10-28T15:36:41Z",
+      "draft": false,
+      "mergeability": "unverified"
+    },
+    {
+      "number": 21,
+      "title": "P0: verified fix for the TheReelWindyCity GitHub Pages outage (staged — write to target is denied)",
+      "url": "https://github.com/bartimoussmith-oss/therealwindycity/pull/21",
+      "head": "3e2c51402c17c1e32beb2afa6fa971dd82102a0c",
+      "updated_at": "2026-10-28T10:47:02Z",
+      "draft": false,
+      "mergeability": "unverified"
+    },
+    {
+      "number": 19,
+      "title": "Issue newsroom: full-text dossiers, coverage ledger and reporting queues",
+      "url": "https://github.com/bartimoussmith-oss/therealwindycity/pull/19",
+      "head": "357b032ad2881cf25b5a4ca8e5609947521a977f",
+      "updated_at": "2026-10-26T05:11:42Z",
+      "draft": false,
+      "mergeability": "unverified"
+    },
+    {
+      "number": 15,
+      "title": "Draft: integrate Record Atlas archive explorer",
+      "url": "https://github.com/bartimoussmith-oss/therealwindycity/pull/15",
+      "head": "4422b6be3055750d6eb8e416813d21a13582f54e",
+      "updated_at": "2026-10-25T06:23:43Z",
+      "draft": true,
+      "mergeability": "unverified"
+    },
+    {
+      "number": 13,
+      "title": "Add source-safe IVIC agenda pre-screen",
+      "url": "https://github.com/bartimoussmith-oss/therealwindycity/pull/13",
+      "head": "d760b57dfc807a13c40f99ee4143e770ea90d1b5",
+      "updated_at": "2026-10-19T00:18:12Z",
+      "draft": false,
+      "mergeability": "unverified"
+    },
+    {
+      "number": 6,
+      "title": "tools: Granicus full-archive sweep (nothing excluded — all views, all meetings, all documents, video, in-document links)",
+      "url": "https://github.com/bartimoussmith-oss/therealwindycity/pull/6",
+      "head": "1894448ad71083d913593916fd5e264c1ee647d4",
+      "updated_at": "2026-09-13T01:02:56Z",
+      "draft": false,
+      "mergeability": "unverified"
+    }
+  ],
+  "gaps": [],
+  "head": "8624e0c906f29b153a16206c87810535cc3fb229",
+  "files_seen": 11534,
+  "tree_complete": true,
+  "sample_coverage": {
+    "candidates": 177,
+    "selected": 12
+  },
+  "workflow_signals": {
+    ".github/workflows/ai-record-pages.yml": {
+      "timeout": true,
+      "concurrency": true,
+      "always_save": false,
+      "explicit_permissions": true
+    },
+    ".github/workflows/apply-remediation.yml": {
+      "timeout": true,
+      "concurrency": true,
+      "always_save": false,
+      "explicit_permissions": true
+    },
+    ".github/workflows/civic-cycle.yml": {
+      "timeout": true,
+      "concurrency": true,
+      "always_save": false,
+      "explicit_permissions": true
+    },
+    ".github/workflows/civic_harvest_safety.yml": {
+      "timeout": false,
+      "concurrency": false,
+      "always_save": false,
+      "explicit_permissions": true
+    },
+    ".github/workflows/cm-apply-remediation-v2.yml": {
+      "timeout": true,
+      "concurrency": true,
+      "always_save": true,
+      "explicit_permissions": true
+    },
+    ".github/workflows/daily_audit.yml": {
+      "timeout": true,
+      "concurrency": true,
+      "always_save": false,
+      "explicit_permissions": true
+    },
+    ".github/workflows/ecosystem-hourly-diagnostics.yml": {
+      "timeout": true,
+      "concurrency": true,
+      "always_save": true,
+      "explicit_permissions": true
+    },
+    ".github/workflows/engineering-control.yml": {
+      "timeout": true,
+      "concurrency": true,
+      "always_save": true,
+      "explicit_permissions": true
+    },
+    ".github/workflows/historical_harvest.yml": {
+      "timeout": true,
+      "concurrency": true,
+      "always_save": true,
+      "explicit_permissions": true
+    },
+    ".github/workflows/laramie-archive-fresh-start.yml": {
+      "timeout": true,
+      "concurrency": true,
+      "always_save": false,
+      "explicit_permissions": true
+    },
+    ".github/workflows/launch-laramie.yml": {
+      "timeout": true,
+      "concurrency": false,
+      "always_save": false,
+      "explicit_permissions": true
+    },
+    ".github/workflows/meeting-watch.yml": {
+      "timeout": false,
+      "concurrency": true,
+      "always_save": false,
+      "explicit_permissions": true
+    }
+  }
+}
