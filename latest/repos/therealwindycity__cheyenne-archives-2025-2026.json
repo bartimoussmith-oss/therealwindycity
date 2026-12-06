@@ -2,7 +2,7 @@
   "repository": "therealwindycity/cheyenne-archives-2025-2026",
   "archived": false,
   "fork": false,
-  "checked_at": "2026-12-06T08:10:06.918Z",
+  "checked_at": "2026-12-06T20:56:20.086Z",
   "controls": [
     {
       "id": "architecture",
@@ -54,12 +54,12 @@
       "role": "Evidence reviewer",
       "state": "signal_observed",
       "evidence": [
+        "speaker-videos/2026-06-16_Finance_Committee_-_06-16-26/manifest.json",
+        "speaker-videos/2026-06-16_Public_Services_Committee_-_06-15-26/manifest.json",
         "speaker-videos/2026-06-18_April_6_2026_Cheyenne_Planning_Commission_Meeting/manifest.json",
         "speaker-videos/2026-06-18_February_17_2026_Cheyenne_Planning_Commission_Mee/manifest.json",
-        "speaker-videos/2026-06-18_January_5_2026_Cheyenne_Planning_Commission_Meeti/manifest.json",
-        "speaker-videos/2026-06-18_June_1_2026_Cheyenne_Planning_Commission_Meeting/manifest.json",
-        "speaker-videos/2026-06-18_March_2_2026_Cheyenne_Planning_Commission_Meeting/manifest.json",
-        "speaker-videos/2026-06-18_May_18_2026_Cheyenne_Planning_Commission_Meeting/manifest.json"
+        "speaker-videos/2026-06-18_February_2_2026_Cheyenne_Planning_Commission_Meet/manifest.json",
+        "speaker-videos/2026-06-18_January_5_2026_Cheyenne_Planning_Commission_Meeti/manifest.json"
       ],
       "next": "Retain source URLs, capture dates, hashes, original records and limitations.",
       "runtime_verified": false,
@@ -70,12 +70,12 @@
       "role": "Reliability engineer",
       "state": "signal_observed",
       "evidence": [
+        "speaker-videos/2026-06-16_Finance_Committee_-_06-16-26/manifest.json",
+        "speaker-videos/2026-06-16_Public_Services_Committee_-_06-15-26/manifest.json",
         "speaker-videos/2026-06-18_April_6_2026_Cheyenne_Planning_Commission_Meeting/manifest.json",
         "speaker-videos/2026-06-18_February_17_2026_Cheyenne_Planning_Commission_Mee/manifest.json",
-        "speaker-videos/2026-06-18_January_5_2026_Cheyenne_Planning_Commission_Meeti/manifest.json",
-        "speaker-videos/2026-06-18_June_1_2026_Cheyenne_Planning_Commission_Meeting/manifest.json",
-        "speaker-videos/2026-06-18_March_2_2026_Cheyenne_Planning_Commission_Meeting/manifest.json",
-        "speaker-videos/2026-06-18_May_18_2026_Cheyenne_Planning_Commission_Meeting/manifest.json"
+        "speaker-videos/2026-06-18_February_2_2026_Cheyenne_Planning_Commission_Meet/manifest.json",
+        "speaker-videos/2026-06-18_January_5_2026_Cheyenne_Planning_Commission_Meeti/manifest.json"
       ],
       "next": "Prove interrupted runs resume without lost records or duplicates.",
       "runtime_verified": false,
@@ -123,28 +123,22 @@
   "runs": [
     {
       "name": "Cheyenne Speaker Video Splitter (2025-2026)",
-      "id": 47602000896,
-      "url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/actions/runs/47602000896",
-      "sha": "c57e7f0678356bb37c885144ec6ea1d5d7eefc8e",
+      "id": 47654517628,
+      "url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/actions/runs/47654517628",
+      "sha": "6e318b59f98f661bfa11e9104ae32ed7cedf1b87",
       "branch": "main",
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-06T03:11:45Z"
+      "created_at": "2026-12-06T13:21:38Z"
     }
   ],
   "pull_requests": [],
-  "gaps": [
-    {
-      "check": "sample",
-      "path": "speaker-videos/2026-06-23_City_Council_-_06-22-26/manifest.json",
-      "reason": "Content too large or unavailable"
-    }
-  ],
-  "head": "6e318b59f98f661bfa11e9104ae32ed7cedf1b87",
-  "files_seen": 967,
+  "gaps": [],
+  "head": "a5f08b616f3ca4745f57a17882e405568aa40a7e",
+  "files_seen": 976,
   "tree_complete": true,
   "sample_coverage": {
-    "candidates": 81,
+    "candidates": 84,
     "selected": 12
   },
   "workflow_signals": {

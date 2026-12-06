@@ -2,7 +2,7 @@
   "repository": "therealwindycity/real-windy-city-tv",
   "archived": false,
   "fork": false,
-  "checked_at": "2026-12-06T08:10:12.677Z",
+  "checked_at": "2026-12-06T20:56:25.265Z",
   "controls": [
     {
       "id": "architecture",
@@ -123,92 +123,58 @@
   "runs": [
     {
       "name": "Harvest national meeting captions",
-      "id": 47621805204,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47621805204",
-      "sha": "574e82f310ae96c553bd9c3b939ff70ff44cbc93",
+      "id": 47697033492,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47697033492",
+      "sha": "5b91a0b62bdaf0cde1ef1c49893772ab612c707c",
       "branch": "main",
       "status": "completed",
       "conclusion": "failure",
-      "created_at": "2026-12-06T07:13:46Z",
+      "created_at": "2026-12-06T20:20:36Z",
       "failed_jobs": []
     },
     {
-      "name": "Mirror meeting video from the Internet Archive",
-      "id": 47602513241,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47602513241",
-      "sha": "574e82f310ae96c553bd9c3b939ff70ff44cbc93",
+      "name": "Build place pages and meeting archives",
+      "id": 47687076753,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47687076753",
+      "sha": "5b91a0b62bdaf0cde1ef1c49893772ab612c707c",
       "branch": "main",
-      "status": "completed",
-      "conclusion": "failure",
-      "created_at": "2026-12-06T03:17:48Z",
-      "failed_jobs": [
-        {
-          "name": "mirror (cochwy-Lonetree_Creek_at_the_Belvoir_Ranch_Cheyenne_Wy.)",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47602513241/job/145933812468",
-          "steps": [
-            {
-              "name": "Publish release",
-              "number": 6
-            }
-          ],
-          "log_status": "bounded_read",
-          "error_signals": [
-            "Nonzero command exit"
-          ]
-        },
-        {
-          "name": "mirror (cochwy-What_happens_when_you_don_t_water_your_natural_Christmas_tree_....)",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47602513241/job/145933812478",
-          "steps": [
-            {
-              "name": "Publish release",
-              "number": 6
-            }
-          ],
-          "log_status": "bounded_read",
-          "error_signals": [
-            "Nonzero command exit"
-          ]
-        },
-        {
-          "name": "mirror (cochwy-Fiscal_Year_Budget_2027_-_Planning_Development_and_Downtown_Development_Authority_...",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47602513241/job/145933812481",
-          "steps": [
-            {
-              "name": "Publish release",
-              "number": 6
-            }
-          ],
-          "log_status": "bounded_read",
-          "error_signals": [
-            "Nonzero command exit"
-          ]
-        }
-      ]
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-06T18:44:12Z"
     },
     {
-      "name": "Build place pages and meeting archives",
-      "id": 47598323511,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47598323511",
-      "sha": "574e82f310ae96c553bd9c3b939ff70ff44cbc93",
+      "name": "pages build and deployment",
+      "id": 47663255616,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47663255616",
+      "sha": "5b91a0b62bdaf0cde1ef1c49893772ab612c707c",
       "branch": "main",
       "status": "completed",
-      "conclusion": "skipped",
-      "created_at": "2026-12-06T02:27:35Z"
+      "conclusion": "success",
+      "created_at": "2026-12-06T14:50:35Z"
+    },
+    {
+      "name": "Review and publish the sanitized public artifact",
+      "id": 47663211618,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47663211618",
+      "sha": "3089d5d2f7f5fb3da0e108f8696fce079d71c713",
+      "branch": "cm/documents-backfill-20261205",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-06T14:50:11Z"
     },
     {
       "name": "Build caption pattern index",
-      "id": 47594802505,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47594802505",
-      "sha": "574e82f310ae96c553bd9c3b939ff70ff44cbc93",
+      "id": 47656451185,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47656451185",
+      "sha": "f229ec9ccd4048f67c5c586a859abd2978799b38",
       "branch": "main",
       "status": "completed",
       "conclusion": "failure",
-      "created_at": "2026-12-06T01:46:31Z",
+      "created_at": "2026-12-06T13:41:31Z",
       "failed_jobs": [
         {
           "name": "build",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47594802505/job/145909166408",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47656451185/job/146103867260",
           "steps": [
             {
               "name": "Run python3 scripts/caption_patterns.py build patterns.json.gz --ordinances ordinances.json.gz",
@@ -224,14 +190,58 @@
       ]
     },
     {
-      "name": "pages build and deployment",
-      "id": 47472078281,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47472078281",
-      "sha": "574e82f310ae96c553bd9c3b939ff70ff44cbc93",
+      "name": "Mirror meeting video from the Internet Archive",
+      "id": 47656043468,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47656043468",
+      "sha": "f229ec9ccd4048f67c5c586a859abd2978799b38",
       "branch": "main",
       "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-05T03:14:02Z"
+      "conclusion": "failure",
+      "created_at": "2026-12-06T13:37:18Z",
+      "failed_jobs": [
+        {
+          "name": "mirror (cochwy-How_to_Plant_A_Shrub_Cheyenne_Wyo.)",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47656043468/job/146102667673",
+          "steps": [
+            {
+              "name": "Publish release",
+              "number": 6
+            }
+          ],
+          "log_status": "bounded_read",
+          "error_signals": [
+            "Nonzero command exit"
+          ]
+        },
+        {
+          "name": "mirror (cochwy-Dennis_Pino_talks_about_the_1985_Flood_in_Cheyenne_Wyo.)",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47656043468/job/146102667674",
+          "steps": [
+            {
+              "name": "Publish release",
+              "number": 6
+            }
+          ],
+          "log_status": "bounded_read",
+          "error_signals": [
+            "Nonzero command exit"
+          ]
+        },
+        {
+          "name": "mirror (cochwy-The_West_Side_of_the_Belvoir_Ranch_Cheyenne_Wyo.)",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47656043468/job/146102667684",
+          "steps": [
+            {
+              "name": "Publish release",
+              "number": 6
+            }
+          ],
+          "log_status": "bounded_read",
+          "error_signals": [
+            "Nonzero command exit"
+          ]
+        }
+      ]
     },
     {
       "name": "Ad Factory Batch Render",
@@ -482,41 +492,11 @@
       "status": "completed",
       "conclusion": "cancelled",
       "created_at": "2026-12-02T07:43:58Z"
-    },
-    {
-      "name": "Review and publish the sanitized public artifact",
-      "id": 46735915731,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/46735915731",
-      "sha": "2257a9eb6eb0508647cbec5f5edf8891951996d0",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-01T20:16:55Z"
-    },
-    {
-      "name": "Review and publish the sanitized public artifact",
-      "id": 46732850875,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/46732850875",
-      "sha": "5cb167326c334d0b162788f8ab40f99025f0c90b",
-      "branch": "fix/record-labels",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-01T20:00:52Z"
-    },
-    {
-      "name": "Review and publish the sanitized public artifact",
-      "id": 46619471980,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/46619471980",
-      "sha": "e1998a432ac43776f289de73e87b540206080047",
-      "branch": "fix/public-record-integrity",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-01T09:44:12Z"
     }
   ],
   "pull_requests": [],
   "gaps": [],
-  "head": "574e82f310ae96c553bd9c3b939ff70ff44cbc93",
+  "head": "5b91a0b62bdaf0cde1ef1c49893772ab612c707c",
   "files_seen": 11884,
   "tree_complete": true,
   "sample_coverage": {
