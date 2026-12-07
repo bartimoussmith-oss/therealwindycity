@@ -2,7 +2,7 @@
   "repository": "therealwindycity/cheyenne-archives-2025-2026",
   "archived": false,
   "fork": false,
-  "checked_at": "2026-12-06T20:56:20.086Z",
+  "checked_at": "2026-12-07T04:56:59.544Z",
   "controls": [
     {
       "id": "architecture",
@@ -54,12 +54,12 @@
       "role": "Evidence reviewer",
       "state": "signal_observed",
       "evidence": [
-        "speaker-videos/2026-06-16_Finance_Committee_-_06-16-26/manifest.json",
-        "speaker-videos/2026-06-16_Public_Services_Committee_-_06-15-26/manifest.json",
-        "speaker-videos/2026-06-18_April_6_2026_Cheyenne_Planning_Commission_Meeting/manifest.json",
-        "speaker-videos/2026-06-18_February_17_2026_Cheyenne_Planning_Commission_Mee/manifest.json",
-        "speaker-videos/2026-06-18_February_2_2026_Cheyenne_Planning_Commission_Meet/manifest.json",
-        "speaker-videos/2026-06-18_January_5_2026_Cheyenne_Planning_Commission_Meeti/manifest.json"
+        "speaker-videos/2026-05-30_Work_Session_-_Safe_Streets_for_All_-_05-29-26/manifest.json",
+        "speaker-videos/2026-06-01_Public_Services_Committee_-_06-01-26/manifest.json",
+        "speaker-videos/2026-06-02_Committee_of_the_Whole_-_06-02-26/manifest.json",
+        "speaker-videos/2026-06-02_Finance_Committee_-_06-02-26/manifest.json",
+        "speaker-videos/2026-06-08_Cheyenne_Data_Center_Panel/manifest.json",
+        "speaker-videos/2026-06-09_City_Council_-_06-08-26/manifest.json"
       ],
       "next": "Retain source URLs, capture dates, hashes, original records and limitations.",
       "runtime_verified": false,
@@ -70,12 +70,12 @@
       "role": "Reliability engineer",
       "state": "signal_observed",
       "evidence": [
-        "speaker-videos/2026-06-16_Finance_Committee_-_06-16-26/manifest.json",
-        "speaker-videos/2026-06-16_Public_Services_Committee_-_06-15-26/manifest.json",
-        "speaker-videos/2026-06-18_April_6_2026_Cheyenne_Planning_Commission_Meeting/manifest.json",
-        "speaker-videos/2026-06-18_February_17_2026_Cheyenne_Planning_Commission_Mee/manifest.json",
-        "speaker-videos/2026-06-18_February_2_2026_Cheyenne_Planning_Commission_Meet/manifest.json",
-        "speaker-videos/2026-06-18_January_5_2026_Cheyenne_Planning_Commission_Meeti/manifest.json"
+        "speaker-videos/2026-05-30_Work_Session_-_Safe_Streets_for_All_-_05-29-26/manifest.json",
+        "speaker-videos/2026-06-01_Public_Services_Committee_-_06-01-26/manifest.json",
+        "speaker-videos/2026-06-02_Committee_of_the_Whole_-_06-02-26/manifest.json",
+        "speaker-videos/2026-06-02_Finance_Committee_-_06-02-26/manifest.json",
+        "speaker-videos/2026-06-08_Cheyenne_Data_Center_Panel/manifest.json",
+        "speaker-videos/2026-06-09_City_Council_-_06-08-26/manifest.json"
       ],
       "next": "Prove interrupted runs resume without lost records or duplicates.",
       "runtime_verified": false,
@@ -123,22 +123,28 @@
   "runs": [
     {
       "name": "Cheyenne Speaker Video Splitter (2025-2026)",
-      "id": 47654517628,
-      "url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/actions/runs/47654517628",
-      "sha": "6e318b59f98f661bfa11e9104ae32ed7cedf1b87",
+      "id": 47742182423,
+      "url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/actions/runs/47742182423",
+      "sha": "3fa3020faa180570e073737970619a026b4d16d5",
       "branch": "main",
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-06T13:21:38Z"
+      "created_at": "2026-12-07T03:24:35Z"
     }
   ],
   "pull_requests": [],
-  "gaps": [],
-  "head": "a5f08b616f3ca4745f57a17882e405568aa40a7e",
-  "files_seen": 976,
+  "gaps": [
+    {
+      "check": "sample",
+      "path": "speaker-videos/2026-06-09_City_Council_-_06-08-26/manifest.json",
+      "reason": "Content too large or unavailable"
+    }
+  ],
+  "head": "4e09d43bccb32738d71038bb65cef2ec1d8f1b39",
+  "files_seen": 994,
   "tree_complete": true,
   "sample_coverage": {
-    "candidates": 84,
+    "candidates": 90,
     "selected": 12
   },
   "workflow_signals": {
