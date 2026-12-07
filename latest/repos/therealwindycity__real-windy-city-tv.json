@@ -2,7 +2,7 @@
   "repository": "therealwindycity/real-windy-city-tv",
   "archived": false,
   "fork": false,
-  "checked_at": "2026-12-07T04:57:04.348Z",
+  "checked_at": "2026-12-07T08:57:08.786Z",
   "controls": [
     {
       "id": "architecture",
@@ -75,6 +75,8 @@
       "role": "Reliability engineer",
       "state": "signal_observed",
       "evidence": [
+        "data/entities/entities-manifest.json",
+        "data/legal/legal-manifest.json",
         "data/national/documents-manifest.json",
         "provenance/provenance-manifest.json"
       ],
@@ -123,14 +125,35 @@
   ],
   "runs": [
     {
+      "name": "Build caption pattern index",
+      "id": 47781386933,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47781386933",
+      "sha": "a6137ad6fd12b47b7e7337beb80cafbc76189894",
+      "branch": "main",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-07T08:33:01Z"
+    },
+    {
+      "name": "Harvest national meeting captions",
+      "id": 47774958938,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47774958938",
+      "sha": "a6137ad6fd12b47b7e7337beb80cafbc76189894",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-07T07:49:19Z",
+      "failed_jobs": []
+    },
+    {
       "name": "pages build and deployment",
-      "id": 47748035468,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47748035468",
-      "sha": "3634121b88e297cfd1e328b4d256341997f85815",
+      "id": 47757141178,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47757141178",
+      "sha": "a6137ad6fd12b47b7e7337beb80cafbc76189894",
       "branch": "main",
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-07T04:15:56Z"
+      "created_at": "2026-12-07T05:33:14Z"
     },
     {
       "name": "Mirror meeting video from the Internet Archive",
@@ -195,44 +218,6 @@
       "created_at": "2026-12-06T23:59:22Z"
     },
     {
-      "name": "Build caption pattern index",
-      "id": 47712406819,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47712406819",
-      "sha": "5b91a0b62bdaf0cde1ef1c49893772ab612c707c",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "failure",
-      "created_at": "2026-12-06T22:49:15Z",
-      "failed_jobs": [
-        {
-          "name": "build",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47712406819/job/146280905241",
-          "steps": [
-            {
-              "name": "Run python3 scripts/caption_patterns.py build patterns.json.gz --ordinances ordinances.json.gz",
-              "number": 3
-            }
-          ],
-          "log_status": "bounded_read",
-          "error_signals": [
-            "TypeError",
-            "Nonzero command exit"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Harvest national meeting captions",
-      "id": 47697033492,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47697033492",
-      "sha": "5b91a0b62bdaf0cde1ef1c49893772ab612c707c",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "failure",
-      "created_at": "2026-12-06T20:20:36Z",
-      "failed_jobs": []
-    },
-    {
       "name": "Review and publish the sanitized public artifact",
       "id": 47663211618,
       "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47663211618",
@@ -241,92 +226,16 @@
       "status": "completed",
       "conclusion": "success",
       "created_at": "2026-12-06T14:50:11Z"
-    },
-    {
-      "name": "Ad Factory Batch Render",
-      "id": 47118544983,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47118544983",
-      "sha": "38a335fe6bb462a5cf3c8fd08e0b7006efa95f58",
-      "branch": "adfactory",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-03T13:42:35Z"
-    },
-    {
-      "name": "Ad Factory Batch Render",
-      "id": 47106987845,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47106987845",
-      "sha": "ecb6ac3100824958ce145e89a2e8a6fe3bb97f46",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "failure",
-      "created_at": "2026-12-03T12:34:41Z",
-      "failed_jobs": [
-        {
-          "name": "plan",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47106987845/job/144255322552",
-          "steps": [
-            {
-              "name": "Mine captions and plan specs",
-              "number": 4
-            }
-          ],
-          "log_status": "bounded_read",
-          "error_signals": [
-            "Nonzero command exit"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Review and publish the sanitized public artifact",
-      "id": 47033381489,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47033381489",
-      "sha": "9406dcc1961229a69ab3f21a44cb31708d263245",
-      "branch": "editions",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-03T04:11:35Z"
-    },
-    {
-      "name": "Review and publish the sanitized public artifact",
-      "id": 47010595203,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47010595203",
-      "sha": "829d470a0b057e4730d4887cb55edc3fc26bde51",
-      "branch": "places",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-03T01:19:30Z"
-    },
-    {
-      "name": "Review and publish the sanitized public artifact",
-      "id": 47000413643,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/47000413643",
-      "sha": "247a228bac7a5fd8583e3f72c853292bfda00df9",
-      "branch": "pattern-hit-times",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-03T00:05:58Z"
-    },
-    {
-      "name": "Review and publish the sanitized public artifact",
-      "id": 46990210751,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/46990210751",
-      "sha": "c980fcf08c1cf9bf2479297e9c835a4cfd52338b",
-      "branch": "caption-ordinances",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-02T22:58:27Z"
     }
   ],
   "pull_requests": [],
   "gaps": [],
-  "head": "3634121b88e297cfd1e328b4d256341997f85815",
-  "files_seen": 11904,
+  "head": "a6137ad6fd12b47b7e7337beb80cafbc76189894",
+  "files_seen": 12728,
   "tree_complete": true,
   "sample_coverage": {
-    "candidates": 11,
-    "selected": 11
+    "candidates": 13,
+    "selected": 12
   },
   "workflow_signals": {
     ".github/workflows/adfactory-batch.yml": {
