@@ -2,7 +2,7 @@
   "repository": "therealwindycity/TheReelWindyCity",
   "archived": false,
   "fork": false,
-  "checked_at": "2026-12-08T02:36:23.330Z",
+  "checked_at": "2026-12-08T19:06:36.625Z",
   "controls": [
     {
       "id": "architecture",
@@ -151,6 +151,92 @@
   ],
   "runs": [
     {
+      "name": "Live Municipal Watch",
+      "id": 48112166967,
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48112166967",
+      "sha": "2109a723173de8b15a2af131d0c3d9d06eb769f3",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-08T16:56:34Z"
+    },
+    {
+      "name": "CM deployment evidence",
+      "id": 48074042851,
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48074042851",
+      "sha": "2109a723173de8b15a2af131d0c3d9d06eb769f3",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-08T13:47:44Z"
+    },
+    {
+      "name": "Verify public meeting features",
+      "id": 48074002433,
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48074002433",
+      "sha": "2109a723173de8b15a2af131d0c3d9d06eb769f3",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-08T13:47:31Z"
+    },
+    {
+      "name": "Deploy to GitHub Pages",
+      "id": 48073188883,
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48073188883",
+      "sha": "2109a723173de8b15a2af131d0c3d9d06eb769f3",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-08T13:43:05Z"
+    },
+    {
+      "name": "Live Place Archives",
+      "id": 47981389192,
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47981389192",
+      "sha": "bf35141678fb934fe398e8694d94978e4ec843c6",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-08T03:46:10Z"
+    },
+    {
+      "name": "Live Wyoming Watch",
+      "id": 47974936267,
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47974936267",
+      "sha": "f2be8c1623a44e6c4676e2a559ac647eaa5e774e",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-08T02:57:14Z"
+    },
+    {
+      "name": "Promethean Autonomous Granicus Harvester",
+      "id": 47972713673,
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47972713673",
+      "sha": "f2be8c1623a44e6c4676e2a559ac647eaa5e774e",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-08T02:40:21Z",
+      "failed_jobs": [
+        {
+          "name": "harvest-and-index",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47972713673/job/147162509653",
+          "steps": [
+            {
+              "name": "Commit & Push Updated Evidence Archive",
+              "number": 9
+            }
+          ],
+          "log_status": "bounded_read",
+          "error_signals": [
+            "Nonzero command exit"
+          ]
+        }
+      ]
+    },
+    {
       "name": "Citizen Connect Incident Sync",
       "id": 47954376639,
       "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47954376639",
@@ -177,92 +263,6 @@
             {
               "name": "Publish Telemetry And Verified Database Progress",
               "number": 11
-            }
-          ],
-          "log_status": "bounded_read",
-          "error_signals": [
-            "Nonzero command exit"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Live Municipal Watch",
-      "id": 47859057579,
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47859057579",
-      "sha": "67895ca33ba5c3e4f7c5333015401b5a1ee6ee71",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-07T15:50:50Z"
-    },
-    {
-      "name": "CM deployment evidence",
-      "id": 47823341844,
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47823341844",
-      "sha": "67895ca33ba5c3e4f7c5333015401b5a1ee6ee71",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-07T12:45:23Z"
-    },
-    {
-      "name": "Verify public meeting features",
-      "id": 47823301007,
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47823301007",
-      "sha": "67895ca33ba5c3e4f7c5333015401b5a1ee6ee71",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-07T12:45:10Z"
-    },
-    {
-      "name": "Deploy to GitHub Pages",
-      "id": 47822414657,
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47822414657",
-      "sha": "67895ca33ba5c3e4f7c5333015401b5a1ee6ee71",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-07T12:40:01Z"
-    },
-    {
-      "name": "Live Place Archives",
-      "id": 47707626595,
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47707626595",
-      "sha": "02ddb69c0a1119de7534347f4b35c47e9d8e2b80",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-06T22:02:57Z"
-    },
-    {
-      "name": "Live Wyoming Watch",
-      "id": 47702736355,
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47702736355",
-      "sha": "6a2a388d7fa255630fd6d71445391095d9030930",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-06T21:15:27Z"
-    },
-    {
-      "name": "Promethean Autonomous Granicus Harvester",
-      "id": 47426707841,
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47426707841",
-      "sha": "ebd0bcd0df0648fecbb5a13dd3823673f2978619",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "failure",
-      "created_at": "2026-12-04T21:14:53Z",
-      "failed_jobs": [
-        {
-          "name": "harvest-and-index",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/47426707841/job/145369006211",
-          "steps": [
-            {
-              "name": "Commit & Push Updated Evidence Archive",
-              "number": 9
             }
           ],
           "log_status": "bounded_read",
@@ -330,7 +330,7 @@
     }
   ],
   "gaps": [],
-  "head": "f2be8c1623a44e6c4676e2a559ac647eaa5e774e",
+  "head": "f37ce3b9f0102d5776f7a1a91481dfa2d7fcdc1b",
   "files_seen": 5275,
   "tree_complete": true,
   "sample_coverage": {
