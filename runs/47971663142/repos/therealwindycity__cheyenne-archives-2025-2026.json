@@ -1,0 +1,158 @@
+{
+  "repository": "therealwindycity/cheyenne-archives-2025-2026",
+  "archived": false,
+  "fork": false,
+  "checked_at": "2026-12-08T02:35:46.193Z",
+  "controls": [
+    {
+      "id": "architecture",
+      "role": "Architect",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Map producers, consumers, storage, deployment targets and owners.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "agent_handoff",
+      "role": "Agent coordinator",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Provide tested commands, current status, constraints and acceptance criteria.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "setup",
+      "role": "Build engineer",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Prove installation from a clean checkout with stated tool versions.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "tests",
+      "role": "Test engineer",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Add offline tests and a real producer-to-published-output test.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "data_contract",
+      "role": "Data engineer",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Validate schemas, stable IDs and compatibility between producers and consumers.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "provenance",
+      "role": "Evidence reviewer",
+      "state": "signal_observed",
+      "evidence": [
+        "speaker-videos/2026-05-21_Committee_of_the_Whole_-_05-20-26/manifest.json",
+        "speaker-videos/2026-05-26_CTAC_Fireside_Chat_-_Dan_McIntosh_-_2025_Economic/manifest.json",
+        "speaker-videos/2026-05-27_City_Council_-_05-26-26/manifest.json",
+        "speaker-videos/2026-05-30_Work_Session_-_Safe_Streets_for_All_-_05-29-26/manifest.json",
+        "speaker-videos/2026-06-01_Public_Services_Committee_-_06-01-26/manifest.json",
+        "speaker-videos/2026-06-02_Committee_of_the_Whole_-_06-02-26/manifest.json"
+      ],
+      "next": "Retain source URLs, capture dates, hashes, original records and limitations.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "checkpoint",
+      "role": "Reliability engineer",
+      "state": "signal_observed",
+      "evidence": [
+        "speaker-videos/2026-05-21_Committee_of_the_Whole_-_05-20-26/manifest.json",
+        "speaker-videos/2026-05-26_CTAC_Fireside_Chat_-_Dan_McIntosh_-_2025_Economic/manifest.json",
+        "speaker-videos/2026-05-27_City_Council_-_05-26-26/manifest.json",
+        "speaker-videos/2026-05-30_Work_Session_-_Safe_Streets_for_All_-_05-29-26/manifest.json",
+        "speaker-videos/2026-06-01_Public_Services_Committee_-_06-01-26/manifest.json",
+        "speaker-videos/2026-06-02_Committee_of_the_Whole_-_06-02-26/manifest.json"
+      ],
+      "next": "Prove interrupted runs resume without lost records or duplicates.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "recovery",
+      "role": "Recovery engineer",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Test isolated backup restoration and reversible releases.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "deployment",
+      "role": "Release engineer",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Tie live output to its commit, smoke test and rollback instructions.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "dependency_lock",
+      "role": "Supply-chain reviewer",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Review lockfiles or equivalent pins; missing filenames alone do not establish unpinned dependencies.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "rights",
+      "role": "Rights reviewer",
+      "state": "signal_observed",
+      "evidence": [
+        "NOTICE.md"
+      ],
+      "next": "Separate code licensing from source-data and media reuse rights.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    }
+  ],
+  "runs": [
+    {
+      "name": "Cheyenne Speaker Video Splitter (2025-2026)",
+      "id": 47850172804,
+      "url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/actions/runs/47850172804",
+      "sha": "4e09d43bccb32738d71038bb65cef2ec1d8f1b39",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-07T15:07:38Z"
+    }
+  ],
+  "pull_requests": [],
+  "gaps": [
+    {
+      "check": "sample",
+      "path": "speaker-videos/2026-06-09_City_Council_-_06-08-26/manifest.json",
+      "reason": "Content too large or unavailable"
+    }
+  ],
+  "head": "0a636b0317e8568d56482839bcc921cdf86503d6",
+  "files_seen": 1003,
+  "tree_complete": true,
+  "sample_coverage": {
+    "candidates": 93,
+    "selected": 12
+  },
+  "workflow_signals": {
+    ".github/workflows/speaker-video-archive.yml": {
+      "timeout": true,
+      "concurrency": true,
+      "always_save": false,
+      "explicit_permissions": true
+    }
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "repository": "therealwindycity/cheyenne-archives-2023-2024",
+  "archived": false,
+  "fork": false,
+  "checked_at": "2026-12-08T02:35:41.497Z",
+  "controls": [
+    {
+      "id": "architecture",
+      "role": "Architect",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Map producers, consumers, storage, deployment targets and owners.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "agent_handoff",
+      "role": "Agent coordinator",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Provide tested commands, current status, constraints and acceptance criteria.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "setup",
+      "role": "Build engineer",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Prove installation from a clean checkout with stated tool versions.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "tests",
+      "role": "Test engineer",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Add offline tests and a real producer-to-published-output test.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "data_contract",
+      "role": "Data engineer",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Validate schemas, stable IDs and compatibility between producers and consumers.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "provenance",
+      "role": "Evidence reviewer",
+      "state": "signal_observed",
+      "evidence": [
+        "speaker-videos/2024-05-08_Public_Services_Committee_05-07-24/manifest.json",
+        "speaker-videos/2024-05-08_Work_Session_FY_2025_Budget_Overview/manifest.json",
+        "speaker-videos/2024-05-09_Work_Session_FY_2025_Police_Fire/manifest.json",
+        "speaker-videos/2024-05-10_WS_FY_2025_Community_Recreation_Events/manifest.json",
+        "speaker-videos/2024-05-13_City_Council_05-13-24/manifest.json",
+        "speaker-videos/2024-05-13_Wok_Session_FY_2025_Mayor_Court_Clerk_Treasurer_Y/manifest.json"
+      ],
+      "next": "Retain source URLs, capture dates, hashes, original records and limitations.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "checkpoint",
+      "role": "Reliability engineer",
+      "state": "signal_observed",
+      "evidence": [
+        "speaker-videos/2024-05-08_Public_Services_Committee_05-07-24/manifest.json",
+        "speaker-videos/2024-05-08_Work_Session_FY_2025_Budget_Overview/manifest.json",
+        "speaker-videos/2024-05-09_Work_Session_FY_2025_Police_Fire/manifest.json",
+        "speaker-videos/2024-05-10_WS_FY_2025_Community_Recreation_Events/manifest.json",
+        "speaker-videos/2024-05-13_City_Council_05-13-24/manifest.json",
+        "speaker-videos/2024-05-13_Wok_Session_FY_2025_Mayor_Court_Clerk_Treasurer_Y/manifest.json"
+      ],
+      "next": "Prove interrupted runs resume without lost records or duplicates.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "recovery",
+      "role": "Recovery engineer",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Test isolated backup restoration and reversible releases.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "deployment",
+      "role": "Release engineer",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Tie live output to its commit, smoke test and rollback instructions.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "dependency_lock",
+      "role": "Supply-chain reviewer",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Review lockfiles or equivalent pins; missing filenames alone do not establish unpinned dependencies.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "rights",
+      "role": "Rights reviewer",
+      "state": "signal_observed",
+      "evidence": [
+        "NOTICE.md"
+      ],
+      "next": "Separate code licensing from source-data and media reuse rights.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    }
+  ],
+  "runs": [
+    {
+      "name": "Cheyenne Speaker Video Splitter (2023-2024)",
+      "id": 47860873467,
+      "url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/actions/runs/47860873467",
+      "sha": "b511d049c4f6627454487bf04a13a7a2c6d5a1c6",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-07T15:59:50Z"
+    }
+  ],
+  "pull_requests": [],
+  "gaps": [],
+  "head": "918808ade6c0d58d8e64527689d429d27199a066",
+  "files_seen": 1656,
+  "tree_complete": true,
+  "sample_coverage": {
+    "candidates": 92,
+    "selected": 12
+  },
+  "workflow_signals": {
+    ".github/workflows/speaker-video-archive.yml": {
+      "timeout": true,
+      "concurrency": true,
+      "always_save": false,
+      "explicit_permissions": true
+    }
+  }
+}
