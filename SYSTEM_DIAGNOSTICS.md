@@ -1,4 +1,4 @@
-# Promethean Harvest Telemetry - Tue Dec  8 19:58:02 UTC 2026
+# Promethean Harvest Telemetry - Wed Dec  9 04:33:15 UTC 2026
 ```text
 [*] Scanned PDF detected. Engaging OCR...
 [*] Scanned PDF detected. Engaging OCR...
@@ -20,11 +20,14 @@
 [*] Scanned PDF detected. Engaging OCR...
 [*] Scanned PDF detected. Engaging OCR...
 [*] Scanned PDF detected. Engaging OCR...
-[summary] {"aliases": 74, "budget_exhausted": true, "changed": 0, "endpoints_crawled": 7, "endpoints_listed": 965, "endpoints_remaining": 958, "errors": 0, "known_not_refetched": 0, "new": 78, "reachable": true, "robots_allowed": false, "root": "https://cheyenne.granicus.com/ViewPublisher.php?view_id=5", "unchanged": 9}
-[summary] {"aliases": 227, "budget_exhausted": true, "changed": 0, "endpoints_crawled": 20, "endpoints_listed": 865, "endpoints_remaining": 845, "errors": 0, "known_not_refetched": 0, "new": 0, "reachable": true, "robots_allowed": false, "root": "https://cheyenne.granicus.com/ViewPublisher.php?view_id=2", "unchanged": 26}
+[*] Scanned PDF detected. Engaging OCR...
+[*] Scanned PDF detected. Engaging OCR...
+[summary] {"aliases": 84, "budget_exhausted": true, "changed": 0, "endpoints_crawled": 15, "endpoints_listed": 964, "endpoints_remaining": 949, "errors": 0, "known_not_refetched": 0, "new": 92, "reachable": true, "robots_allowed": false, "root": "https://cheyenne.granicus.com/ViewPublisher.php?view_id=5", "unchanged": 36}
+[!] Document skipped https://cheyenne.granicus.com/MetaViewer.php?view_id=2&clip_id=661&meta_id=85092: HTTPSConnectionPool(host='cheyenne.granicus.com', port=443): Read timed out. (read timeout=30)
+[summary] {"aliases": 240, "budget_exhausted": true, "changed": 0, "endpoints_crawled": 17, "endpoints_listed": 864, "endpoints_remaining": 847, "errors": 1, "known_not_refetched": 0, "new": 0, "reachable": true, "robots_allowed": false, "root": "https://cheyenne.granicus.com/ViewPublisher.php?view_id=2", "unchanged": 20}
 [sources] connectcheyenne.org does not resolve; Connect Cheyenne skipped (domain retired)
 [sources] reached=2 failed=0
-https://github.com/bartimoussmith-oss/therealwindycity/releases/tag/untagged-f32660555b1f608f9b13
-https://github.com/bartimoussmith-oss/therealwindycity/releases/tag/harvest-payloads-48147972376-1
-[+] Payload publication verified: https://github.com/bartimoussmith-oss/therealwindycity/releases/tag/harvest-payloads-48147972376-1
+https://github.com/bartimoussmith-oss/therealwindycity/releases/tag/untagged-110fcd7f49ba23bc987f
+https://github.com/bartimoussmith-oss/therealwindycity/releases/tag/harvest-payloads-48229175986-1
+[+] Payload publication verified: https://github.com/bartimoussmith-oss/therealwindycity/releases/tag/harvest-payloads-48229175986-1
 ```
