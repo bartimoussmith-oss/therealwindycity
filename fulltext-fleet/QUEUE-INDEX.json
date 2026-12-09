@@ -1,0 +1,115 @@
+{
+ "generated_from": "queue-export.py fresh export of the local full-text sweep plan",
+ "exported_at": "2026-12-09T02:27:53.936428+00:00",
+ "plan_built_at": "2026-12-07T05:05:54.338346+00:00",
+ "full_queue_file": "queue.json (local canonical export)",
+ "full_queue_sha256": "c6878e566cf8a24eca7fd24f1e4de5d744b04760b5ff34f30ac4558e4ade515b",
+ "full_queue_bytes": 20388212,
+ "totals": {
+  "units": 647,
+  "documents": 63369,
+  "hosts": 464
+ },
+ "shard_count": 14,
+ "shards": [
+  {
+   "path": "queue/queue-001.json",
+   "units": 25,
+   "documents": 4263,
+   "bytes": 1415893,
+   "sha256": "0a57fc36486ed1ff795f244475feef0d88ad3dfd28512b7966bbbdd55e1e6587"
+  },
+  {
+   "path": "queue/queue-002.json",
+   "units": 31,
+   "documents": 4347,
+   "bytes": 1392148,
+   "sha256": "d54870f2e113452ce485fa6093c27c936bec5a8db9084844501d824313a0121c"
+  },
+  {
+   "path": "queue/queue-003.json",
+   "units": 45,
+   "documents": 4771,
+   "bytes": 1426093,
+   "sha256": "9cc774972af2f214e5ae7effec1f0b60b8947b1e49bcde3ba5dd4565616f21de"
+  },
+  {
+   "path": "queue/queue-004.json",
+   "units": 52,
+   "documents": 4573,
+   "bytes": 1435690,
+   "sha256": "da5af40f6f469ca56a623abf61fc18c73ca0d60a0774626154aaa0bd3653cb5e"
+  },
+  {
+   "path": "queue/queue-005.json",
+   "units": 46,
+   "documents": 4602,
+   "bytes": 1440259,
+   "sha256": "dbb239785f2336526f28c4d9009d413f5736d702d4372fd36d9cd1c495bdde17"
+  },
+  {
+   "path": "queue/queue-006.json",
+   "units": 41,
+   "documents": 4533,
+   "bytes": 1419154,
+   "sha256": "f86db8e1d451a3c333e197a17dac51c14772c6bf3b188c5985023d921a54dc2f"
+  },
+  {
+   "path": "queue/queue-007.json",
+   "units": 54,
+   "documents": 4526,
+   "bytes": 1408474,
+   "sha256": "a895bc915fdd866ec5a15d675005b828be23fd74408c0dfb6c0af561c87f0936"
+  },
+  {
+   "path": "queue/queue-008.json",
+   "units": 48,
+   "documents": 4554,
+   "bytes": 1403716,
+   "sha256": "ffe03361d78a4c5c7813e1f74df761b5a7e7505a2ca1120bc89387c93c932f82"
+  },
+  {
+   "path": "queue/queue-009.json",
+   "units": 42,
+   "documents": 4507,
+   "bytes": 1415151,
+   "sha256": "a435529934ec5b29e89007a5e0c32f8d596499b9180b4ae18414dac9c9e70106"
+  },
+  {
+   "path": "queue/queue-010.json",
+   "units": 52,
+   "documents": 4563,
+   "bytes": 1421427,
+   "sha256": "d0d541b106943bcb2243e7de59bd678fcfdb4b4f93639d54f2f21844da05ea41"
+  },
+  {
+   "path": "queue/queue-011.json",
+   "units": 56,
+   "documents": 4336,
+   "bytes": 1372978,
+   "sha256": "66ccecc1ecd85463215a6c206b44c65c9e8380a01f98769cabb91461d395af2c"
+  },
+  {
+   "path": "queue/queue-012.json",
+   "units": 53,
+   "documents": 4736,
+   "bytes": 1439725,
+   "sha256": "7cdca51531418822b63219628d7a07eabee84e5628dd85d0ea0ae91e7afdbf1f"
+  },
+  {
+   "path": "queue/queue-013.json",
+   "units": 47,
+   "documents": 4503,
+   "bytes": 1442849,
+   "sha256": "c4490662793e978ad6325d57c4356f37162a44142da2f5e998ef916812bb3235"
+  },
+  {
+   "path": "queue/queue-014.json",
+   "units": 55,
+   "documents": 4555,
+   "bytes": 1446528,
+   "sha256": "6f8837fff95d06c213c4c74ef0c87f91bece8534f1634c5693f500dee2126362"
+  }
+ ],
+ "note": "The queue is sharded for transport: each file under queue/ is a queue export object in the same schema as queue.json, holding a disjoint subset of units. The working queue is the union of all shards; unit ids are globally unique and shared with the local sweep."
+}
