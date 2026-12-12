@@ -2,7 +2,7 @@
   "repository": "therealwindycity/cheyenne-archives-2025-2026",
   "archived": false,
   "fork": false,
-  "checked_at": "2026-12-11T16:06:35.502Z",
+  "checked_at": "2026-12-12T09:57:45.023Z",
   "controls": [
     {
       "id": "architecture",
@@ -54,12 +54,12 @@
       "role": "Evidence reviewer",
       "state": "signal_observed",
       "evidence": [
-        "speaker-videos/2026-05-04_Public_Services_Committee_05-04-26/manifest.json",
-        "speaker-videos/2026-05-05_Finance_Committee_05-05-26/manifest.json",
-        "speaker-videos/2026-05-07_Work_Session_-_Fiscal_Year_2027_Budget_-_Overview/manifest.json",
-        "speaker-videos/2026-05-08_Work_Session_-_Fiscal_Year_2027_Budget_-_Public_W/manifest.json",
-        "speaker-videos/2026-05-09_Work_Session_-_Fiscal_Year_2027_Budget_-_Engineer/manifest.json",
-        "speaker-videos/2026-05-12_City_Council_-_05-11-26/manifest.json"
+        "speaker-videos/2026-04-07_Finance_Committee_-_04-07-26/manifest.json",
+        "speaker-videos/2026-04-14_City_Council_-_04-13-26/manifest.json",
+        "speaker-videos/2026-04-20_Public_Services_Committee_-_04-20-26/manifest.json",
+        "speaker-videos/2026-04-21_Finance_Committee_-_04-21-26/manifest.json",
+        "speaker-videos/2026-04-28_City_Council_-_04-27-26/manifest.json",
+        "speaker-videos/2026-05-02_Work_Session_-_City_Employee_Wage_Structure_-_05-/manifest.json"
       ],
       "next": "Retain source URLs, capture dates, hashes, original records and limitations.",
       "runtime_verified": false,
@@ -70,12 +70,12 @@
       "role": "Reliability engineer",
       "state": "signal_observed",
       "evidence": [
-        "speaker-videos/2026-05-04_Public_Services_Committee_05-04-26/manifest.json",
-        "speaker-videos/2026-05-05_Finance_Committee_05-05-26/manifest.json",
-        "speaker-videos/2026-05-07_Work_Session_-_Fiscal_Year_2027_Budget_-_Overview/manifest.json",
-        "speaker-videos/2026-05-08_Work_Session_-_Fiscal_Year_2027_Budget_-_Public_W/manifest.json",
-        "speaker-videos/2026-05-09_Work_Session_-_Fiscal_Year_2027_Budget_-_Engineer/manifest.json",
-        "speaker-videos/2026-05-12_City_Council_-_05-11-26/manifest.json"
+        "speaker-videos/2026-04-07_Finance_Committee_-_04-07-26/manifest.json",
+        "speaker-videos/2026-04-14_City_Council_-_04-13-26/manifest.json",
+        "speaker-videos/2026-04-20_Public_Services_Committee_-_04-20-26/manifest.json",
+        "speaker-videos/2026-04-21_Finance_Committee_-_04-21-26/manifest.json",
+        "speaker-videos/2026-04-28_City_Council_-_04-27-26/manifest.json",
+        "speaker-videos/2026-05-02_Work_Session_-_City_Employee_Wage_Structure_-_05-/manifest.json"
       ],
       "next": "Prove interrupted runs resume without lost records or duplicates.",
       "runtime_verified": false,
@@ -123,22 +123,28 @@
   "runs": [
     {
       "name": "Cheyenne Speaker Video Splitter (2025-2026)",
-      "id": 48690616475,
-      "url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/actions/runs/48690616475",
-      "sha": "85d85e74798bc060763bfbbc1857f52723c0fe9a",
+      "id": 48957858861,
+      "url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/actions/runs/48957858861",
+      "sha": "b9edf525bb6393964cb94cb9e9c6bf632dbb3edb",
       "branch": "main",
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-11T01:29:57Z"
+      "created_at": "2026-12-12T09:28:36Z"
     }
   ],
   "pull_requests": [],
-  "gaps": [],
-  "head": "8884307d3b13140c8a2aab1387ebdd4dc61f8fa5",
-  "files_seen": 1057,
+  "gaps": [
+    {
+      "check": "sample",
+      "path": "speaker-videos/2026-04-28_City_Council_-_04-27-26/manifest.json",
+      "reason": "Content too large or unavailable"
+    }
+  ],
+  "head": "b747e25d34fb956762712709bd5b9307c5211488",
+  "files_seen": 1075,
   "tree_complete": true,
   "sample_coverage": {
-    "candidates": 111,
+    "candidates": 117,
     "selected": 12
   },
   "workflow_signals": {
