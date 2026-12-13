@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "started_at": "2026-12-12T08:48:46.671Z",
+  "started_at": "2026-12-13T01:17:33.430Z",
   "scope": "Public GitHub repository inventory, recent public workflow runs, public issues and pull requests, declared homepage HTTP availability",
   "limitations": [
     "Not an exhaustive code, security, accessibility, factual-content or historical audit",
@@ -74,7 +74,7 @@
       "archived": false,
       "fork": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-11T15:40:19Z",
+      "pushed_at": "2026-12-12T09:52:52Z",
       "findings": [],
       "gaps": [
         {
@@ -83,20 +83,20 @@
         }
       ],
       "head": {
-        "sha": "5995dd63f1be408fc22164326ae51130190db4d5",
-        "url": "https://github.com/bartimoussmith-oss/cheyenne-laramie-analysis-001/commit/5995dd63f1be408fc22164326ae51130190db4d5",
-        "date": "2026-12-11T15:40:18Z"
+        "sha": "dfa3eb9aa3d9281081ab12a6aa7c02650b50048b",
+        "url": "https://github.com/bartimoussmith-oss/cheyenne-laramie-analysis-001/commit/dfa3eb9aa3d9281081ab12a6aa7c02650b50048b",
+        "date": "2026-12-12T09:52:50Z"
       },
       "runs": [
         {
-          "id": 48816139162,
+          "id": 48960060246,
           "name": "Scheduled cross-domain civic engine",
           "branch": "main",
-          "sha": "d399d65b480155729babf0c85e576054ee56e826",
+          "sha": "5995dd63f1be408fc22164326ae51130190db4d5",
           "status": "completed",
           "conclusion": "success",
-          "url": "https://github.com/bartimoussmith-oss/cheyenne-laramie-analysis-001/actions/runs/48816139162",
-          "created_at": "2026-12-11T15:40:04Z"
+          "url": "https://github.com/bartimoussmith-oss/cheyenne-laramie-analysis-001/actions/runs/48960060246",
+          "created_at": "2026-12-12T09:52:36Z"
         }
       ],
       "open_items": []
@@ -107,7 +107,7 @@
       "archived": false,
       "fork": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-12T00:50:49Z",
+      "pushed_at": "2026-12-12T23:23:19Z",
       "findings": [],
       "gaps": [
         {
@@ -116,30 +116,30 @@
         }
       ],
       "head": {
-        "sha": "89041bc871a4e31651f430e2b3234e47037241e7",
-        "url": "https://github.com/bartimoussmith-oss/cheyenne-laramie-archive/commit/89041bc871a4e31651f430e2b3234e47037241e7",
-        "date": "2026-12-12T00:50:48Z"
+        "sha": "bb2ad2c70bd5622aff5faee10bc2f4830d208aed",
+        "url": "https://github.com/bartimoussmith-oss/cheyenne-laramie-archive/commit/bb2ad2c70bd5622aff5faee10bc2f4830d208aed",
+        "date": "2026-12-12T23:23:18Z"
       },
       "runs": [
         {
-          "id": 48908690429,
+          "id": 49039796007,
           "name": "Civic OSINT scans",
           "branch": "main",
-          "sha": "4355bfaf44e5f4395a20e177ece1b487b3c0227a",
+          "sha": "f779b959593a491c1c737637b3ab107a1b3913f4",
           "status": "completed",
           "conclusion": "success",
-          "url": "https://github.com/bartimoussmith-oss/cheyenne-laramie-archive/actions/runs/48908690429",
-          "created_at": "2026-12-12T00:50:33Z"
+          "url": "https://github.com/bartimoussmith-oss/cheyenne-laramie-archive/actions/runs/49039796007",
+          "created_at": "2026-12-12T23:23:01Z"
         },
         {
-          "id": 48810281090,
+          "id": 48958663989,
           "name": "Continue bounded archive backlog",
           "branch": "main",
-          "sha": "5d49856fcbe8581d2336d9f37c1fab2a07e8c8f9",
+          "sha": "89041bc871a4e31651f430e2b3234e47037241e7",
           "status": "completed",
           "conclusion": "success",
-          "url": "https://github.com/bartimoussmith-oss/cheyenne-laramie-archive/actions/runs/48810281090",
-          "created_at": "2026-12-11T15:09:24Z"
+          "url": "https://github.com/bartimoussmith-oss/cheyenne-laramie-archive/actions/runs/48958663989",
+          "created_at": "2026-12-12T09:37:11Z"
         }
       ],
       "open_items": []
@@ -429,8 +429,33 @@
       "archived": false,
       "fork": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-12T08:27:38Z",
+      "pushed_at": "2026-12-13T00:31:38Z",
       "findings": [
+        {
+          "severity": "review",
+          "code": "WORKFLOW_FAILURE",
+          "evidence": {
+            "run": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/49040969390",
+            "sha": "0f3fac3b1b8742b95c18e202ad5f536937ffe406",
+            "branch": "main",
+            "conclusion": "failure",
+            "jobs": [
+              {
+                "name": "harvest",
+                "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/49040969390/job/150847015090",
+                "failed_steps": [
+                  {
+                    "name": "Publish Telemetry & Database Updates (Runs Even On Failure)",
+                    "number": 10,
+                    "conclusion": "failure"
+                  }
+                ]
+              }
+            ]
+          },
+          "next_step": "Open the failed job and obtain its first substantive exception, stack trace and surrounding lines. Reproduce on commit 0f3fac3b1b8742b95c18e202ad5f536937ffe406. Repair the demonstrated cause without suppressing exit codes, then rerun the same check. A failure on an older SHA does not establish current HEAD failure.",
+          "diagnosis": "Evidence-based observation; repair requires verification against the referenced commit and logs"
+        },
         {
           "severity": "review",
           "code": "WORKFLOW_FAILURE",
@@ -464,30 +489,90 @@
         }
       ],
       "head": {
-        "sha": "0318d1c7408b724d78baaf4e3312cdb2091c70ca",
-        "url": "https://github.com/bartimoussmith-oss/therealwindycity/commit/0318d1c7408b724d78baaf4e3312cdb2091c70ca",
-        "date": "2026-12-12T08:25:59Z"
+        "sha": "b5cfaa1fdd75c95104d578d41ce84400eaa12c8c",
+        "url": "https://github.com/bartimoussmith-oss/therealwindycity/commit/b5cfaa1fdd75c95104d578d41ce84400eaa12c8c",
+        "date": "2026-12-13T00:31:37Z"
       },
       "runs": [
         {
-          "id": 48954252351,
+          "id": 49050284910,
           "name": "Hourly public ecosystem diagnostics",
           "branch": "main",
-          "sha": "0318d1c7408b724d78baaf4e3312cdb2091c70ca",
+          "sha": "b5cfaa1fdd75c95104d578d41ce84400eaa12c8c",
           "status": "in_progress",
           "conclusion": null,
-          "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/48954252351",
-          "created_at": "2026-12-12T08:48:42Z"
+          "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/49050284910",
+          "created_at": "2026-12-13T01:17:29Z"
         },
         {
-          "id": 48952123755,
+          "id": 49046039921,
           "name": "Scanner best-effort live and recovery",
           "branch": "main",
-          "sha": "5dadda7f136cc08828b2bd88b67de231c44330f7",
+          "sha": "0f3fac3b1b8742b95c18e202ad5f536937ffe406",
           "status": "completed",
           "conclusion": "success",
-          "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/48952123755",
-          "created_at": "2026-12-12T08:25:13Z"
+          "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/49046039921",
+          "created_at": "2026-12-13T00:30:45Z"
+        },
+        {
+          "id": 49045901603,
+          "name": "ai-record-pages",
+          "branch": "main",
+          "sha": "0f3fac3b1b8742b95c18e202ad5f536937ffe406",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/49045901603",
+          "created_at": "2026-12-13T00:29:26Z"
+        },
+        {
+          "id": 49040969390,
+          "name": "Promethean Recurring Harvest",
+          "branch": "main",
+          "sha": "0f3fac3b1b8742b95c18e202ad5f536937ffe406",
+          "status": "completed",
+          "conclusion": "failure",
+          "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/49040969390",
+          "created_at": "2026-12-12T23:35:24Z"
+        },
+        {
+          "id": 49026897677,
+          "name": "Scheduled Audit & Telemetry Sync",
+          "branch": "main",
+          "sha": "cb4bd01761e001a87da4145627cc1861ea8c22ed",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/49026897677",
+          "created_at": "2026-12-12T21:12:33Z"
+        },
+        {
+          "id": 49018990509,
+          "name": "Scanner historical backfill",
+          "branch": "main",
+          "sha": "cb4bd01761e001a87da4145627cc1861ea8c22ed",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/49018990509",
+          "created_at": "2026-12-12T19:54:39Z"
+        },
+        {
+          "id": 48960253647,
+          "name": "Engineering control center",
+          "branch": "main",
+          "sha": "cb4bd01761e001a87da4145627cc1861ea8c22ed",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/48960253647",
+          "created_at": "2026-12-12T09:54:49Z"
+        },
+        {
+          "id": 48958442173,
+          "name": "civic-cycle",
+          "branch": "main",
+          "sha": "0318d1c7408b724d78baaf4e3312cdb2091c70ca",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/48958442173",
+          "created_at": "2026-12-12T09:34:48Z"
         },
         {
           "id": 48941273542,
@@ -498,66 +583,6 @@
           "conclusion": "failure",
           "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/48941273542",
           "created_at": "2026-12-12T06:23:23Z"
-        },
-        {
-          "id": 48930246585,
-          "name": "Scanner historical backfill",
-          "branch": "main",
-          "sha": "5dadda7f136cc08828b2bd88b67de231c44330f7",
-          "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/48930246585",
-          "created_at": "2026-12-12T04:21:12Z"
-        },
-        {
-          "id": 48915539909,
-          "name": "ai-record-pages",
-          "branch": "main",
-          "sha": "5dadda7f136cc08828b2bd88b67de231c44330f7",
-          "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/48915539909",
-          "created_at": "2026-12-12T01:51:43Z"
-        },
-        {
-          "id": 48910014551,
-          "name": "Promethean Recurring Harvest",
-          "branch": "main",
-          "sha": "91177086ab4e3785b89219e80667f9125c0b9eea",
-          "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/48910014551",
-          "created_at": "2026-12-12T01:01:47Z"
-        },
-        {
-          "id": 48890557394,
-          "name": "Scheduled Audit & Telemetry Sync",
-          "branch": "main",
-          "sha": "58d0c160b985d0390229333c7888012e334e1243",
-          "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/48890557394",
-          "created_at": "2026-12-11T22:36:31Z"
-        },
-        {
-          "id": 48816969995,
-          "name": "Engineering control center",
-          "branch": "main",
-          "sha": "644aa9593764a39f933feb4c26fa4e49b6fec5bf",
-          "status": "completed",
-          "conclusion": "cancelled",
-          "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/48816969995",
-          "created_at": "2026-12-11T15:44:26Z"
-        },
-        {
-          "id": 48809679670,
-          "name": "civic-cycle",
-          "branch": "main",
-          "sha": "b11c608ae4a277689d0177d36307560f339a3516",
-          "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/48809679670",
-          "created_at": "2026-12-11T15:06:11Z"
         }
       ],
       "open_items": [
@@ -698,14 +723,14 @@
       },
       "runs": [
         {
-          "id": 48915621611,
+          "id": 49019754204,
           "name": "Cheyenne Speaker Video Splitter (2008-2013)",
           "branch": "main",
           "sha": "9c9b7eca0e8b5d93923d4d1a30713557b09e508b",
           "status": "completed",
           "conclusion": "success",
-          "url": "https://github.com/therealwindycity/cheyenne-archives-2008-2013/actions/runs/48915621611",
-          "created_at": "2026-12-12T01:52:25Z"
+          "url": "https://github.com/therealwindycity/cheyenne-archives-2008-2013/actions/runs/49019754204",
+          "created_at": "2026-12-12T20:02:12Z"
         }
       ],
       "open_items": []
@@ -732,14 +757,14 @@
       },
       "runs": [
         {
-          "id": 48938581488,
+          "id": 49044031407,
           "name": "Cheyenne Speaker Video Splitter (2014-2017)",
           "branch": "main",
           "sha": "f897e3fbab90522cc35117749a300d09d7ea0d3f",
           "status": "completed",
           "conclusion": "success",
-          "url": "https://github.com/therealwindycity/cheyenne-archives-2014-2017/actions/runs/48938581488",
-          "created_at": "2026-12-12T05:53:02Z"
+          "url": "https://github.com/therealwindycity/cheyenne-archives-2014-2017/actions/runs/49044031407",
+          "created_at": "2026-12-13T00:08:56Z"
         }
       ],
       "open_items": []
@@ -750,7 +775,7 @@
       "archived": false,
       "fork": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-11T18:51:14Z",
+      "pushed_at": "2026-12-12T10:57:36Z",
       "findings": [],
       "gaps": [
         {
@@ -760,20 +785,20 @@
         }
       ],
       "head": {
-        "sha": "ad46cb4e88e968a9dc634228d9686eb26898f6bd",
-        "url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/commit/ad46cb4e88e968a9dc634228d9686eb26898f6bd",
-        "date": "2026-12-11T18:51:13Z"
+        "sha": "e858a1e1b0b29d370ded8d22a64537681caef272",
+        "url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/commit/e858a1e1b0b29d370ded8d22a64537681caef272",
+        "date": "2026-12-12T10:57:35Z"
       },
       "runs": [
         {
-          "id": 48851419589,
+          "id": 48965181532,
           "name": "Cheyenne Speaker Video Splitter (2018-2021)",
           "branch": "main",
-          "sha": "10f999974eb387eb304dd05595aae09f63472525",
+          "sha": "ad46cb4e88e968a9dc634228d9686eb26898f6bd",
           "status": "completed",
           "conclusion": "success",
-          "url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/actions/runs/48851419589",
-          "created_at": "2026-12-11T18:48:54Z"
+          "url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/actions/runs/48965181532",
+          "created_at": "2026-12-12T10:49:06Z"
         }
       ],
       "open_items": []
@@ -784,7 +809,7 @@
       "archived": false,
       "fork": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-12T06:12:58Z",
+      "pushed_at": "2026-12-12T22:45:47Z",
       "findings": [],
       "gaps": [
         {
@@ -794,20 +819,20 @@
         }
       ],
       "head": {
-        "sha": "189c992496b33f9c883a33ac9a410c7e6fb412fd",
-        "url": "https://github.com/therealwindycity/cheyenne-archives-2022/commit/189c992496b33f9c883a33ac9a410c7e6fb412fd",
-        "date": "2026-12-12T06:12:57Z"
+        "sha": "4268b03b838f0c03001594a5d7113f57f24ab544",
+        "url": "https://github.com/therealwindycity/cheyenne-archives-2022/commit/4268b03b838f0c03001594a5d7113f57f24ab544",
+        "date": "2026-12-12T22:45:46Z"
       },
       "runs": [
         {
-          "id": 48940125729,
+          "id": 49036045750,
           "name": "Cheyenne Speaker Video Splitter (2022-2022)",
           "branch": "main",
-          "sha": "a7964ccccd4ec5a91af192e1024aa7b3e438f896",
+          "sha": "189c992496b33f9c883a33ac9a410c7e6fb412fd",
           "status": "completed",
           "conclusion": "success",
-          "url": "https://github.com/therealwindycity/cheyenne-archives-2022/actions/runs/48940125729",
-          "created_at": "2026-12-12T06:10:27Z"
+          "url": "https://github.com/therealwindycity/cheyenne-archives-2022/actions/runs/49036045750",
+          "created_at": "2026-12-12T22:44:23Z"
         }
       ],
       "open_items": []
@@ -818,7 +843,7 @@
       "archived": false,
       "fork": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-11T23:52:29Z",
+      "pushed_at": "2026-12-12T15:03:48Z",
       "findings": [],
       "gaps": [
         {
@@ -828,20 +853,20 @@
         }
       ],
       "head": {
-        "sha": "f46dd3d7b2bcf1dd1095f4a8a4644ce81d1fa230",
-        "url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/commit/f46dd3d7b2bcf1dd1095f4a8a4644ce81d1fa230",
-        "date": "2026-12-11T23:52:29Z"
+        "sha": "b6f98ec3b5311883fb2933a3edd9ae0195645507",
+        "url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/commit/b6f98ec3b5311883fb2933a3edd9ae0195645507",
+        "date": "2026-12-12T15:03:47Z"
       },
       "runs": [
         {
-          "id": 48901103306,
+          "id": 48988658696,
           "name": "Cheyenne Speaker Video Splitter (2023-2024)",
           "branch": "main",
-          "sha": "c5c40ba7847f91fc25dbb2e1cdd4a02c26a1404a",
+          "sha": "f46dd3d7b2bcf1dd1095f4a8a4644ce81d1fa230",
           "status": "completed",
           "conclusion": "success",
-          "url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/actions/runs/48901103306",
-          "created_at": "2026-12-11T23:50:08Z"
+          "url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/actions/runs/48988658696",
+          "created_at": "2026-12-12T14:59:39Z"
         }
       ],
       "open_items": []
@@ -852,7 +877,7 @@
       "archived": false,
       "fork": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-11T18:11:22Z",
+      "pushed_at": "2026-12-12T09:45:39Z",
       "findings": [],
       "gaps": [
         {
@@ -862,20 +887,20 @@
         }
       ],
       "head": {
-        "sha": "b9edf525bb6393964cb94cb9e9c6bf632dbb3edb",
-        "url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/commit/b9edf525bb6393964cb94cb9e9c6bf632dbb3edb",
-        "date": "2026-12-11T18:11:22Z"
+        "sha": "b747e25d34fb956762712709bd5b9307c5211488",
+        "url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/commit/b747e25d34fb956762712709bd5b9307c5211488",
+        "date": "2026-12-12T09:45:38Z"
       },
       "runs": [
         {
-          "id": 48842947675,
+          "id": 48957858861,
           "name": "Cheyenne Speaker Video Splitter (2025-2026)",
           "branch": "main",
-          "sha": "8884307d3b13140c8a2aab1387ebdd4dc61f8fa5",
+          "sha": "b9edf525bb6393964cb94cb9e9c6bf632dbb3edb",
           "status": "completed",
           "conclusion": "success",
-          "url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/actions/runs/48842947675",
-          "created_at": "2026-12-11T18:02:46Z"
+          "url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/actions/runs/48957858861",
+          "created_at": "2026-12-12T09:28:36Z"
         }
       ],
       "open_items": []
@@ -952,33 +977,33 @@
       "archived": false,
       "fork": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-11T11:05:06Z",
+      "pushed_at": "2026-12-12T10:47:03Z",
       "findings": [
         {
           "severity": "high",
           "code": "WORKFLOW_FAILURE",
           "evidence": {
-            "run": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48937790610",
-            "sha": "b20c0fba458307e85be9ad96f022319bc8711735",
+            "run": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/49031471133",
+            "sha": "4ef5ba3fdd04f191084fe43170c26c0f11614520",
             "branch": "main",
             "conclusion": "failure",
             "jobs": []
           },
-          "next_step": "Open the failed job and obtain its first substantive exception, stack trace and surrounding lines. Reproduce on commit b20c0fba458307e85be9ad96f022319bc8711735. Repair the demonstrated cause without suppressing exit codes, then rerun the same check. A failure on an older SHA does not establish current HEAD failure.",
+          "next_step": "Open the failed job and obtain its first substantive exception, stack trace and surrounding lines. Reproduce on commit 4ef5ba3fdd04f191084fe43170c26c0f11614520. Repair the demonstrated cause without suppressing exit codes, then rerun the same check. A failure on an older SHA does not establish current HEAD failure.",
           "diagnosis": "Evidence-based observation; repair requires verification against the referenced commit and logs"
         },
         {
           "severity": "high",
           "code": "WORKFLOW_FAILURE",
           "evidence": {
-            "run": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48914106835",
-            "sha": "b20c0fba458307e85be9ad96f022319bc8711735",
+            "run": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/49018427759",
+            "sha": "4ef5ba3fdd04f191084fe43170c26c0f11614520",
             "branch": "main",
             "conclusion": "failure",
             "jobs": [
               {
                 "name": "build",
-                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48914106835/job/150436625062",
+                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/49018427759/job/150773993733",
                 "failed_steps": [
                   {
                     "name": "Run python3 scripts/caption_patterns.py build patterns.json.gz --ordinances ordinances.json.gz",
@@ -989,164 +1014,21 @@
               }
             ]
           },
-          "next_step": "Open the failed job and obtain its first substantive exception, stack trace and surrounding lines. Reproduce on commit b20c0fba458307e85be9ad96f022319bc8711735. Repair the demonstrated cause without suppressing exit codes, then rerun the same check. A failure on an older SHA does not establish current HEAD failure.",
+          "next_step": "Open the failed job and obtain its first substantive exception, stack trace and surrounding lines. Reproduce on commit 4ef5ba3fdd04f191084fe43170c26c0f11614520. Repair the demonstrated cause without suppressing exit codes, then rerun the same check. A failure on an older SHA does not establish current HEAD failure.",
           "diagnosis": "Evidence-based observation; repair requires verification against the referenced commit and logs"
         },
         {
           "severity": "high",
           "code": "WORKFLOW_FAILURE",
           "evidence": {
-            "run": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48899732113",
-            "sha": "b20c0fba458307e85be9ad96f022319bc8711735",
+            "run": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48988025839",
+            "sha": "4ef5ba3fdd04f191084fe43170c26c0f11614520",
             "branch": "main",
             "conclusion": "failure",
             "jobs": [
               {
-                "name": "mirror (cochwy-Fiscal_Year_Budget_2027_-_Planning_Development_and_Downtown_Development_Authority_...",
-                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48899732113/job/150387564039",
-                "failed_steps": [
-                  {
-                    "name": "Publish release",
-                    "number": 6,
-                    "conclusion": "failure"
-                  }
-                ]
-              },
-              {
-                "name": "mirror (cochwy-Work_Session_-_Pumphouse_History_with_Cheyenne_Historic_Inc.)",
-                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48899732113/job/150387564060",
-                "failed_steps": [
-                  {
-                    "name": "Publish release",
-                    "number": 6,
-                    "conclusion": "failure"
-                  }
-                ]
-              },
-              {
-                "name": "mirror (cochwy-Finance_Committee_-_11-17-26-ehK-YMrWJBo)",
-                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48899732113/job/150387564075",
-                "failed_steps": [
-                  {
-                    "name": "Make the web copy (re-encode only when needed)",
-                    "number": 5,
-                    "conclusion": "failure"
-                  }
-                ]
-              },
-              {
-                "name": "mirror (cochwy-South_Side_of_the_Belvoir_Ranch_Cheyenne_Wyo.)",
-                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48899732113/job/150387564087",
-                "failed_steps": [
-                  {
-                    "name": "Publish release",
-                    "number": 6,
-                    "conclusion": "failure"
-                  }
-                ]
-              },
-              {
-                "name": "mirror (cochwy-Lonetree_Creek_at_the_Belvoir_Ranch_Cheyenne_Wy.)",
-                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48899732113/job/150387564089",
-                "failed_steps": [
-                  {
-                    "name": "Publish release",
-                    "number": 6,
-                    "conclusion": "failure"
-                  }
-                ]
-              },
-              {
-                "name": "mirror (cochwy-The_Meadow_at_the_Belvoir_Ranch_Cheyenne_Wyo.)",
-                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48899732113/job/150387564116",
-                "failed_steps": [
-                  {
-                    "name": "Publish release",
-                    "number": 6,
-                    "conclusion": "failure"
-                  }
-                ]
-              },
-              {
-                "name": "mirror (cochwy--Work_Session_-_Belvoir_Master_Plan_Updates_06-28-24)",
-                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48899732113/job/150387564130",
-                "failed_steps": [
-                  {
-                    "name": "Make the web copy (re-encode only when needed)",
-                    "number": 5,
-                    "conclusion": "failure"
-                  }
-                ]
-              },
-              {
-                "name": "mirror (cochwy-How_to_Plant_A_Shrub_Cheyenne_Wyo.)",
-                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48899732113/job/150387564132",
-                "failed_steps": [
-                  {
-                    "name": "Publish release",
-                    "number": 6,
-                    "conclusion": "failure"
-                  }
-                ]
-              },
-              {
                 "name": "mirror (cochwy-Bill_Obermeier_Talks_About_the_1985_Flood_In_Cheyenne_Wyo.)",
-                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48899732113/job/150387564135",
-                "failed_steps": [
-                  {
-                    "name": "Publish release",
-                    "number": 6,
-                    "conclusion": "failure"
-                  }
-                ]
-              },
-              {
-                "name": "mirror (cochwy-The_West_Side_of_the_Belvoir_Ranch_Cheyenne_Wyo.)",
-                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48899732113/job/150387564140",
-                "failed_steps": [
-                  {
-                    "name": "Publish release",
-                    "number": 6,
-                    "conclusion": "failure"
-                  }
-                ]
-              },
-              {
-                "name": "mirror (cochwy-Northern_Edge_of_the_Belvoir_Ranch_Cheyenne_Wyo.)",
-                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48899732113/job/150387564174",
-                "failed_steps": [
-                  {
-                    "name": "Publish release",
-                    "number": 6,
-                    "conclusion": "failure"
-                  }
-                ]
-              },
-              {
-                "name": "mirror (cochwy-Dennis_Pino_talks_about_the_1985_Flood_in_Cheyenne_Wyo.)",
-                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48899732113/job/150387564198",
-                "failed_steps": [
-                  {
-                    "name": "Publish release",
-                    "number": 6,
-                    "conclusion": "failure"
-                  }
-                ]
-              },
-              {
-                "name": "mirror (cochwy-What_happens_when_you_don_t_water_your_natural_Christmas_tree_....)",
-                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48899732113/job/150387564200",
-                "failed_steps": [
-                  {
-                    "name": "Publish release",
-                    "number": 6,
-                    "conclusion": "failure"
-                  }
-                ]
-              },
-              {
-                "name": "mirror (cochwy-How_To_Plant_A_Tree_In_Cheyenne_Wyo.)",
-                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48899732113/job/150387564296",
+                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48988025839/job/150676013208",
                 "failed_steps": [
                   {
                     "name": "Publish release",
@@ -1157,7 +1039,18 @@
               },
               {
                 "name": "mirror (cochwy-Bob_Bradshaw_Talks_About_the_1985_Flood_in_Cheyenne_Wyo.)",
-                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48899732113/job/150387564304",
+                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48988025839/job/150676013213",
+                "failed_steps": [
+                  {
+                    "name": "Publish release",
+                    "number": 6,
+                    "conclusion": "failure"
+                  }
+                ]
+              },
+              {
+                "name": "mirror (cochwy-How_to_Plant_A_Shrub_Cheyenne_Wyo.)",
+                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48988025839/job/150676013219",
                 "failed_steps": [
                   {
                     "name": "Publish release",
@@ -1168,7 +1061,139 @@
               },
               {
                 "name": "mirror (cochwy-Paul_Munoz_talks_about_the_1985_Flood_in_Cheyenne_Wyo.)",
-                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48899732113/job/150387564452",
+                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48988025839/job/150676013225",
+                "failed_steps": [
+                  {
+                    "name": "Publish release",
+                    "number": 6,
+                    "conclusion": "failure"
+                  }
+                ]
+              },
+              {
+                "name": "mirror (cochwy-Northern_Edge_of_the_Belvoir_Ranch_Cheyenne_Wyo.)",
+                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48988025839/job/150676013231",
+                "failed_steps": [
+                  {
+                    "name": "Publish release",
+                    "number": 6,
+                    "conclusion": "failure"
+                  }
+                ]
+              },
+              {
+                "name": "mirror (cochwy-Fiscal_Year_Budget_2027_-_Planning_Development_and_Downtown_Development_Authority_...",
+                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48988025839/job/150676013233",
+                "failed_steps": [
+                  {
+                    "name": "Publish release",
+                    "number": 6,
+                    "conclusion": "failure"
+                  }
+                ]
+              },
+              {
+                "name": "mirror (cochwy-Lonetree_Creek_at_the_Belvoir_Ranch_Cheyenne_Wy.)",
+                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48988025839/job/150676013239",
+                "failed_steps": [
+                  {
+                    "name": "Publish release",
+                    "number": 6,
+                    "conclusion": "failure"
+                  }
+                ]
+              },
+              {
+                "name": "mirror (cochwy--Work_Session_-_Belvoir_Master_Plan_Updates_06-28-24)",
+                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48988025839/job/150676013240",
+                "failed_steps": [
+                  {
+                    "name": "Make the web copy (re-encode only when needed)",
+                    "number": 5,
+                    "conclusion": "failure"
+                  }
+                ]
+              },
+              {
+                "name": "mirror (cochwy-South_Side_of_the_Belvoir_Ranch_Cheyenne_Wyo.)",
+                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48988025839/job/150676013245",
+                "failed_steps": [
+                  {
+                    "name": "Publish release",
+                    "number": 6,
+                    "conclusion": "failure"
+                  }
+                ]
+              },
+              {
+                "name": "mirror (cochwy-How_To_Plant_A_Tree_In_Cheyenne_Wyo.)",
+                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48988025839/job/150676013247",
+                "failed_steps": [
+                  {
+                    "name": "Publish release",
+                    "number": 6,
+                    "conclusion": "failure"
+                  }
+                ]
+              },
+              {
+                "name": "mirror (cochwy-The_Meadow_at_the_Belvoir_Ranch_Cheyenne_Wyo.)",
+                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48988025839/job/150676013250",
+                "failed_steps": [
+                  {
+                    "name": "Publish release",
+                    "number": 6,
+                    "conclusion": "failure"
+                  }
+                ]
+              },
+              {
+                "name": "mirror (cochwy-Work_Session_-_Pumphouse_History_with_Cheyenne_Historic_Inc.)",
+                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48988025839/job/150676013255",
+                "failed_steps": [
+                  {
+                    "name": "Publish release",
+                    "number": 6,
+                    "conclusion": "failure"
+                  }
+                ]
+              },
+              {
+                "name": "mirror (cochwy-The_West_Side_of_the_Belvoir_Ranch_Cheyenne_Wyo.)",
+                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48988025839/job/150676013271",
+                "failed_steps": [
+                  {
+                    "name": "Publish release",
+                    "number": 6,
+                    "conclusion": "failure"
+                  }
+                ]
+              },
+              {
+                "name": "mirror (cochwy-Finance_Committee_-_11-17-26-ehK-YMrWJBo)",
+                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48988025839/job/150676013283",
+                "failed_steps": [
+                  {
+                    "name": "Make the web copy (re-encode only when needed)",
+                    "number": 5,
+                    "conclusion": "failure"
+                  }
+                ]
+              },
+              {
+                "name": "mirror (cochwy-Dennis_Pino_talks_about_the_1985_Flood_in_Cheyenne_Wyo.)",
+                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48988025839/job/150676013318",
+                "failed_steps": [
+                  {
+                    "name": "Publish release",
+                    "number": 6,
+                    "conclusion": "failure"
+                  }
+                ]
+              },
+              {
+                "name": "mirror (cochwy-What_happens_when_you_don_t_water_your_natural_Christmas_tree_....)",
+                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48988025839/job/150676013382",
                 "failed_steps": [
                   {
                     "name": "Publish release",
@@ -1179,88 +1204,78 @@
               },
               {
                 "name": "index",
-                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48899732113/job/150390990315",
+                "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48988025839/job/150677235266",
                 "failed_steps": []
               }
             ]
           },
-          "next_step": "Open the failed job and obtain its first substantive exception, stack trace and surrounding lines. Reproduce on commit b20c0fba458307e85be9ad96f022319bc8711735. Repair the demonstrated cause without suppressing exit codes, then rerun the same check. A failure on an older SHA does not establish current HEAD failure.",
+          "next_step": "Open the failed job and obtain its first substantive exception, stack trace and surrounding lines. Reproduce on commit 4ef5ba3fdd04f191084fe43170c26c0f11614520. Repair the demonstrated cause without suppressing exit codes, then rerun the same check. A failure on an older SHA does not establish current HEAD failure.",
           "diagnosis": "Evidence-based observation; repair requires verification against the referenced commit and logs"
         }
       ],
       "gaps": [],
       "head": {
-        "sha": "b20c0fba458307e85be9ad96f022319bc8711735",
-        "url": "https://github.com/therealwindycity/real-windy-city-tv/commit/b20c0fba458307e85be9ad96f022319bc8711735",
-        "date": "2026-12-11T11:05:06Z"
+        "sha": "4ef5ba3fdd04f191084fe43170c26c0f11614520",
+        "url": "https://github.com/therealwindycity/real-windy-city-tv/commit/4ef5ba3fdd04f191084fe43170c26c0f11614520",
+        "date": "2026-12-12T10:47:03Z"
       },
       "runs": [
         {
-          "id": 48937790610,
+          "id": 49031471133,
           "name": "Harvest national meeting captions",
           "branch": "main",
-          "sha": "b20c0fba458307e85be9ad96f022319bc8711735",
+          "sha": "4ef5ba3fdd04f191084fe43170c26c0f11614520",
           "status": "completed",
           "conclusion": "failure",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48937790610",
-          "created_at": "2026-12-12T05:44:06Z"
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/49031471133",
+          "created_at": "2026-12-12T21:58:21Z"
         },
         {
-          "id": 48919459504,
+          "id": 49024256337,
           "name": "Build place pages and meeting archives",
           "branch": "main",
-          "sha": "b20c0fba458307e85be9ad96f022319bc8711735",
+          "sha": "4ef5ba3fdd04f191084fe43170c26c0f11614520",
           "status": "completed",
           "conclusion": "skipped",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48919459504",
-          "created_at": "2026-12-12T02:29:18Z"
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/49024256337",
+          "created_at": "2026-12-12T20:46:23Z"
         },
         {
-          "id": 48914106835,
+          "id": 49018427759,
           "name": "Build caption pattern index",
           "branch": "main",
-          "sha": "b20c0fba458307e85be9ad96f022319bc8711735",
+          "sha": "4ef5ba3fdd04f191084fe43170c26c0f11614520",
           "status": "completed",
           "conclusion": "failure",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48914106835",
-          "created_at": "2026-12-12T01:38:16Z"
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/49018427759",
+          "created_at": "2026-12-12T19:49:01Z"
         },
         {
-          "id": 48899732113,
+          "id": 48988025839,
           "name": "Mirror meeting video from the Internet Archive",
           "branch": "main",
-          "sha": "b20c0fba458307e85be9ad96f022319bc8711735",
+          "sha": "4ef5ba3fdd04f191084fe43170c26c0f11614520",
           "status": "completed",
           "conclusion": "failure",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48899732113",
-          "created_at": "2026-12-11T23:39:58Z"
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48988025839",
+          "created_at": "2026-12-12T14:53:06Z"
         },
         {
-          "id": 48769720410,
+          "id": 48965003652,
           "name": "pages build and deployment",
           "branch": "main",
-          "sha": "b20c0fba458307e85be9ad96f022319bc8711735",
+          "sha": "4ef5ba3fdd04f191084fe43170c26c0f11614520",
           "status": "completed",
           "conclusion": "success",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48769720410",
-          "created_at": "2026-12-11T11:05:09Z"
-        },
-        {
-          "id": 48225689205,
-          "name": "Review and publish the sanitized public artifact",
-          "branch": "cm/legal-v05-republish",
-          "sha": "079cfff4c955baf4de1c693b69da3a2c8b8cdbe9",
-          "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48225689205",
-          "created_at": "2026-12-09T04:04:39Z"
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/48965003652",
+          "created_at": "2026-12-12T10:47:05Z"
         }
       ],
       "open_items": [],
       "homepage": {
         "url": "https://therealwindycity.github.io/real-windy-city-tv/",
         "status": 200,
-        "checked_at": "2026-12-12T08:49:14.914Z"
+        "checked_at": "2026-12-13T01:17:59.968Z"
       }
     },
     {
@@ -1269,41 +1284,41 @@
       "archived": false,
       "fork": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-11T20:06:25Z",
+      "pushed_at": "2026-12-12T10:29:57Z",
       "findings": [],
       "gaps": [],
       "head": {
-        "sha": "073cb8040c6be196a509c2a6a9eeccf4a4320b6f",
-        "url": "https://github.com/therealwindycity/real-windy-city-tv-dev/commit/073cb8040c6be196a509c2a6a9eeccf4a4320b6f",
-        "date": "2026-12-11T20:06:23Z"
+        "sha": "1caa1d32c0099bddb26a0f5b1c200da548206f46",
+        "url": "https://github.com/therealwindycity/real-windy-city-tv-dev/commit/1caa1d32c0099bddb26a0f5b1c200da548206f46",
+        "date": "2026-12-12T10:29:56Z"
       },
       "runs": [
         {
-          "id": 48865276724,
+          "id": 48963454325,
           "name": "pages build and deployment",
+          "branch": "main",
+          "sha": "1caa1d32c0099bddb26a0f5b1c200da548206f46",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv-dev/actions/runs/48963454325",
+          "created_at": "2026-12-12T10:29:58Z"
+        },
+        {
+          "id": 48963438664,
+          "name": "Collect site feedback",
           "branch": "main",
           "sha": "073cb8040c6be196a509c2a6a9eeccf4a4320b6f",
           "status": "completed",
           "conclusion": "success",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv-dev/actions/runs/48865276724",
-          "created_at": "2026-12-11T20:06:26Z"
-        },
-        {
-          "id": 48865235032,
-          "name": "Collect site feedback",
-          "branch": "main",
-          "sha": "dc6076269258924b0b993e581ac93b56220f3187",
-          "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv-dev/actions/runs/48865235032",
-          "created_at": "2026-12-11T20:06:12Z"
+          "url": "https://github.com/therealwindycity/real-windy-city-tv-dev/actions/runs/48963438664",
+          "created_at": "2026-12-12T10:29:48Z"
         }
       ],
       "open_items": [],
       "homepage": {
         "url": "https://therealwindycity.github.io/real-windy-city-tv-dev/",
         "status": 200,
-        "checked_at": "2026-12-12T08:49:16.444Z"
+        "checked_at": "2026-12-13T01:18:01.453Z"
       }
     },
     {
@@ -1322,6 +1337,16 @@
       },
       "runs": [
         {
+          "id": 49049508531,
+          "name": "Deploy site",
+          "branch": "main",
+          "sha": "8e1daf4646e1a5da17288998644dde8f8898c3d8",
+          "status": "in_progress",
+          "conclusion": null,
+          "url": "https://github.com/therealwindycity/The-Real-Windy-City-/actions/runs/49049508531",
+          "created_at": "2026-12-13T01:08:55Z"
+        },
+        {
           "id": 48944393521,
           "name": "Fetch meeting transcripts",
           "branch": "main",
@@ -1330,16 +1355,6 @@
           "conclusion": "success",
           "url": "https://github.com/therealwindycity/The-Real-Windy-City-/actions/runs/48944393521",
           "created_at": "2026-12-12T06:58:12Z"
-        },
-        {
-          "id": 48919226141,
-          "name": "Deploy site",
-          "branch": "main",
-          "sha": "8e1daf4646e1a5da17288998644dde8f8898c3d8",
-          "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/therealwindycity/The-Real-Windy-City-/actions/runs/48919226141",
-          "created_at": "2026-12-12T02:26:55Z"
         },
         {
           "id": 47738035989,
@@ -1359,16 +1374,6 @@
           "status": "completed",
           "conclusion": "success",
           "url": "https://github.com/therealwindycity/The-Real-Windy-City-/actions/runs/47064312434",
-          "created_at": "2026-12-03T08:11:30Z"
-        },
-        {
-          "id": 47064312263,
-          "name": "Live Scanner Service CI",
-          "branch": "arena/ia-caption-backfill",
-          "sha": "46fe3862ea08c468003581de032de162a807f44f",
-          "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/therealwindycity/The-Real-Windy-City-/actions/runs/47064312263",
           "created_at": "2026-12-03T08:11:30Z"
         }
       ],
@@ -1391,7 +1396,7 @@
       "homepage": {
         "url": "https://therealwindycity.github.io/real-windy-city-tv/",
         "status": 200,
-        "checked_at": "2026-12-12T08:49:17.890Z"
+        "checked_at": "2026-12-13T01:18:02.846Z"
       }
     },
     {
@@ -1400,7 +1405,7 @@
       "archived": false,
       "fork": true,
       "default_branch": "main",
-      "pushed_at": "2026-12-11T15:16:13Z",
+      "pushed_at": "2026-12-12T09:43:12Z",
       "findings": [],
       "gaps": [
         {
@@ -1409,40 +1414,40 @@
         }
       ],
       "head": {
-        "sha": "7291be91e9fd8aa7be4788076d2ed6354ebbf120",
-        "url": "https://github.com/therealwindycity/therealwindycity/commit/7291be91e9fd8aa7be4788076d2ed6354ebbf120",
-        "date": "2026-12-11T15:16:11Z"
+        "sha": "716b6a2f44844804fc5a158747d7408e121158a4",
+        "url": "https://github.com/therealwindycity/therealwindycity/commit/716b6a2f44844804fc5a158747d7408e121158a4",
+        "date": "2026-12-12T09:43:10Z"
       },
       "runs": [
         {
-          "id": 48914469379,
+          "id": 49018872934,
           "name": "workdesk-poll",
           "branch": "main",
-          "sha": "7291be91e9fd8aa7be4788076d2ed6354ebbf120",
+          "sha": "716b6a2f44844804fc5a158747d7408e121158a4",
           "status": "completed",
           "conclusion": "success",
-          "url": "https://github.com/therealwindycity/therealwindycity/actions/runs/48914469379",
-          "created_at": "2026-12-12T01:41:39Z"
+          "url": "https://github.com/therealwindycity/therealwindycity/actions/runs/49018872934",
+          "created_at": "2026-12-12T19:53:25Z"
         },
         {
-          "id": 48811606120,
+          "id": 48959222990,
           "name": "workdesk-pages",
           "branch": "main",
+          "sha": "716b6a2f44844804fc5a158747d7408e121158a4",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/therealwindycity/therealwindycity/actions/runs/48959222990",
+          "created_at": "2026-12-12T09:43:16Z"
+        },
+        {
+          "id": 48958789966,
+          "name": "civic-cycle",
+          "branch": "main",
           "sha": "7291be91e9fd8aa7be4788076d2ed6354ebbf120",
           "status": "completed",
           "conclusion": "success",
-          "url": "https://github.com/therealwindycity/therealwindycity/actions/runs/48811606120",
-          "created_at": "2026-12-11T15:16:15Z"
-        },
-        {
-          "id": 48810725884,
-          "name": "civic-cycle",
-          "branch": "main",
-          "sha": "b0952e22753ee61b58ddfb2df72620ad73b1653b",
-          "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/therealwindycity/therealwindycity/actions/runs/48810725884",
-          "created_at": "2026-12-11T15:11:42Z"
+          "url": "https://github.com/therealwindycity/therealwindycity/actions/runs/48958789966",
+          "created_at": "2026-12-12T09:38:35Z"
         },
         {
           "id": 48296001511,
@@ -1463,8 +1468,33 @@
       "archived": false,
       "fork": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-12T07:17:02Z",
+      "pushed_at": "2026-12-13T00:22:43Z",
       "findings": [
+        {
+          "severity": "high",
+          "code": "WORKFLOW_FAILURE",
+          "evidence": {
+            "run": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/49042433248",
+            "sha": "39895878d64607c3126a669b9c282368151751a5",
+            "branch": "main",
+            "conclusion": "failure",
+            "jobs": [
+              {
+                "name": "harvest",
+                "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/49042433248/job/150851779531",
+                "failed_steps": [
+                  {
+                    "name": "Publish Telemetry And Verified Database Progress",
+                    "number": 11,
+                    "conclusion": "failure"
+                  }
+                ]
+              }
+            ]
+          },
+          "next_step": "Open the failed job and obtain its first substantive exception, stack trace and surrounding lines. Reproduce on commit 39895878d64607c3126a669b9c282368151751a5. Repair the demonstrated cause without suppressing exit codes, then rerun the same check. A failure on an older SHA does not establish current HEAD failure.",
+          "diagnosis": "Evidence-based observation; repair requires verification against the referenced commit and logs"
+        },
         {
           "severity": "review",
           "code": "WORKFLOW_FAILURE",
@@ -1489,31 +1519,6 @@
           },
           "next_step": "Open the failed job and obtain its first substantive exception, stack trace and surrounding lines. Reproduce on commit 4accf069298ea62a10b617b4ca50bae568367832. Repair the demonstrated cause without suppressing exit codes, then rerun the same check. A failure on an older SHA does not establish current HEAD failure.",
           "diagnosis": "Evidence-based observation; repair requires verification against the referenced commit and logs"
-        },
-        {
-          "severity": "review",
-          "code": "WORKFLOW_FAILURE",
-          "evidence": {
-            "run": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48911893569",
-            "sha": "79d72b3f1186d525599bc6c29e4d45f86c629f06",
-            "branch": "main",
-            "conclusion": "failure",
-            "jobs": [
-              {
-                "name": "harvest",
-                "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48911893569/job/150429102053",
-                "failed_steps": [
-                  {
-                    "name": "Publish Telemetry And Verified Database Progress",
-                    "number": 11,
-                    "conclusion": "failure"
-                  }
-                ]
-              }
-            ]
-          },
-          "next_step": "Open the failed job and obtain its first substantive exception, stack trace and surrounding lines. Reproduce on commit 79d72b3f1186d525599bc6c29e4d45f86c629f06. Repair the demonstrated cause without suppressing exit codes, then rerun the same check. A failure on an older SHA does not establish current HEAD failure.",
-          "diagnosis": "Evidence-based observation; repair requires verification against the referenced commit and logs"
         }
       ],
       "gaps": [
@@ -1523,11 +1528,61 @@
         }
       ],
       "head": {
-        "sha": "792540aefb3dd7beea978787cd6313b049747022",
-        "url": "https://github.com/therealwindycity/TheReelWindyCity/commit/792540aefb3dd7beea978787cd6313b049747022",
-        "date": "2026-12-12T07:17:01Z"
+        "sha": "39895878d64607c3126a669b9c282368151751a5",
+        "url": "https://github.com/therealwindycity/TheReelWindyCity/commit/39895878d64607c3126a669b9c282368151751a5",
+        "date": "2026-12-12T08:55:43Z"
       },
       "runs": [
+        {
+          "id": 49042433248,
+          "name": "Promethean Recurring Harvest",
+          "branch": "main",
+          "sha": "39895878d64607c3126a669b9c282368151751a5",
+          "status": "completed",
+          "conclusion": "failure",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/49042433248",
+          "created_at": "2026-12-12T23:51:22Z"
+        },
+        {
+          "id": 49004234574,
+          "name": "CM deployment evidence",
+          "branch": "main",
+          "sha": "39895878d64607c3126a669b9c282368151751a5",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/49004234574",
+          "created_at": "2026-12-12T17:31:07Z"
+        },
+        {
+          "id": 49004214700,
+          "name": "Verify public meeting features",
+          "branch": "main",
+          "sha": "39895878d64607c3126a669b9c282368151751a5",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/49004214700",
+          "created_at": "2026-12-12T17:30:56Z"
+        },
+        {
+          "id": 49003797621,
+          "name": "Deploy to GitHub Pages",
+          "branch": "main",
+          "sha": "39895878d64607c3126a669b9c282368151751a5",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/49003797621",
+          "created_at": "2026-12-12T17:26:53Z"
+        },
+        {
+          "id": 48954536916,
+          "name": "Live Municipal Watch",
+          "branch": "main",
+          "sha": "792540aefb3dd7beea978787cd6313b049747022",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48954536916",
+          "created_at": "2026-12-12T08:51:50Z"
+        },
         {
           "id": 48945702346,
           "name": "Live Place Archives",
@@ -1567,56 +1622,6 @@
           "conclusion": "success",
           "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48929258627",
           "created_at": "2026-12-12T04:10:48Z"
-        },
-        {
-          "id": 48920810987,
-          "name": "CM deployment evidence",
-          "branch": "main",
-          "sha": "79d72b3f1186d525599bc6c29e4d45f86c629f06",
-          "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48920810987",
-          "created_at": "2026-12-12T02:42:36Z"
-        },
-        {
-          "id": 48920797531,
-          "name": "Verify public meeting features",
-          "branch": "main",
-          "sha": "79d72b3f1186d525599bc6c29e4d45f86c629f06",
-          "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48920797531",
-          "created_at": "2026-12-12T02:42:28Z"
-        },
-        {
-          "id": 48920430707,
-          "name": "Deploy to GitHub Pages",
-          "branch": "main",
-          "sha": "79d72b3f1186d525599bc6c29e4d45f86c629f06",
-          "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48920430707",
-          "created_at": "2026-12-12T02:38:49Z"
-        },
-        {
-          "id": 48911893569,
-          "name": "Promethean Recurring Harvest",
-          "branch": "main",
-          "sha": "79d72b3f1186d525599bc6c29e4d45f86c629f06",
-          "status": "completed",
-          "conclusion": "failure",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48911893569",
-          "created_at": "2026-12-12T01:18:18Z"
-        },
-        {
-          "id": 48827047739,
-          "name": "Live Municipal Watch",
-          "branch": "main",
-          "sha": "f6513f2e4771a23d6c6e06e465d31c475b1ce2bd",
-          "status": "completed",
-          "conclusion": "success",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/48827047739",
-          "created_at": "2026-12-11T16:37:31Z"
         }
       ],
       "open_items": [
@@ -1666,10 +1671,10 @@
     }
   ],
   "coverage_gaps": [],
-  "finished_at": "2026-12-12T08:49:21.502Z",
+  "finished_at": "2026-12-13T01:18:06.209Z",
   "summary": {
     "repositories": 25,
-    "findings": 7,
+    "findings": 8,
     "coverage_gaps": 22
   }
 }
