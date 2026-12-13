@@ -2,7 +2,7 @@
   "repository": "therealwindycity/therealwindycity",
   "archived": false,
   "fork": true,
-  "checked_at": "2026-12-13T04:55:48.848Z",
+  "checked_at": "2026-12-13T22:15:44.267Z",
   "controls": [
     {
       "id": "architecture",
@@ -131,50 +131,34 @@
   ],
   "runs": [
     {
-      "name": "civic-cycle",
-      "id": 49066962245,
-      "url": "https://github.com/therealwindycity/therealwindycity/actions/runs/49066962245",
-      "sha": "8d55adf2b3a04fcabfbd6d617b278d864048b7eb",
+      "name": "workdesk-pages",
+      "id": 49168245338,
+      "url": "https://github.com/therealwindycity/therealwindycity/actions/runs/49168245338",
+      "sha": "4c6823ef4fac3a37392c91e0918be712323149be",
       "branch": "main",
       "status": "completed",
-      "conclusion": "failure",
-      "created_at": "2026-12-13T04:30:46Z",
-      "failed_jobs": [
-        {
-          "name": "cycle",
-          "url": "https://github.com/therealwindycity/therealwindycity/actions/runs/49066962245/job/150931437655",
-          "steps": [
-            {
-              "name": "Commit the ledger if anything changed",
-              "number": 9
-            }
-          ],
-          "log_status": "bounded_read",
-          "error_signals": [
-            "Nonzero command exit"
-          ]
-        }
-      ]
+      "conclusion": "success",
+      "created_at": "2026-12-13T21:47:19Z"
+    },
+    {
+      "name": "civic-cycle",
+      "id": 49167755768,
+      "url": "https://github.com/therealwindycity/therealwindycity/actions/runs/49167755768",
+      "sha": "b6ad1e4f21c224862922707d3c43410b126753ea",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-13T21:42:41Z"
     },
     {
       "name": "workdesk-poll",
-      "id": 49018872934,
-      "url": "https://github.com/therealwindycity/therealwindycity/actions/runs/49018872934",
-      "sha": "716b6a2f44844804fc5a158747d7408e121158a4",
+      "id": 49088892933,
+      "url": "https://github.com/therealwindycity/therealwindycity/actions/runs/49088892933",
+      "sha": "b6ad1e4f21c224862922707d3c43410b126753ea",
       "branch": "main",
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-12T19:53:25Z"
-    },
-    {
-      "name": "workdesk-pages",
-      "id": 48959222990,
-      "url": "https://github.com/therealwindycity/therealwindycity/actions/runs/48959222990",
-      "sha": "716b6a2f44844804fc5a158747d7408e121158a4",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-12T09:43:16Z"
+      "created_at": "2026-12-13T08:46:22Z"
     },
     {
       "name": "meeting-watch",
@@ -189,8 +173,8 @@
   ],
   "pull_requests": [],
   "gaps": [],
-  "head": "eb08b15e48b3b7bf069106786d05f52d88544c09",
-  "files_seen": 4021,
+  "head": "4c6823ef4fac3a37392c91e0918be712323149be",
+  "files_seen": 4034,
   "tree_complete": true,
   "sample_coverage": {
     "candidates": 17,
