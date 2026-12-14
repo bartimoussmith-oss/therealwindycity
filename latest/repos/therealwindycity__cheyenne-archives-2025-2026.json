@@ -2,7 +2,7 @@
   "repository": "therealwindycity/cheyenne-archives-2025-2026",
   "archived": false,
   "fork": false,
-  "checked_at": "2026-12-13T22:15:19.300Z",
+  "checked_at": "2026-12-14T14:54:46.672Z",
   "controls": [
     {
       "id": "architecture",
@@ -54,12 +54,12 @@
       "role": "Evidence reviewer",
       "state": "signal_observed",
       "evidence": [
+        "speaker-videos/2026-03-10_City_Council_-_03-09-26/manifest.json",
+        "speaker-videos/2026-03-13_Special_Meeting_-_Fire_Negotiations_-_03-12-26/manifest.json",
+        "speaker-videos/2026-03-16_Public_Services_Committee_-03-16-26/manifest.json",
         "speaker-videos/2026-03-17_Finance_Committee_03-17-26/manifest.json",
         "speaker-videos/2026-03-17_Special_Meeting_-_Fire_Negotiations_-_03-16-26/manifest.json",
-        "speaker-videos/2026-03-18_Special_Meeting_-_Fire_Negotiations_-_03-17-26/manifest.json",
-        "speaker-videos/2026-03-21_Work_Session_-_Downtown_Development_Authority_Upd/manifest.json",
-        "speaker-videos/2026-03-24_City_Council_Special_Meeting_-_Fire_Negotiations_/manifest.json",
-        "speaker-videos/2026-04-06_Public_Services_Committee_-_04-06-26/manifest.json"
+        "speaker-videos/2026-03-18_Special_Meeting_-_Fire_Negotiations_-_03-17-26/manifest.json"
       ],
       "next": "Retain source URLs, capture dates, hashes, original records and limitations.",
       "runtime_verified": false,
@@ -70,12 +70,12 @@
       "role": "Reliability engineer",
       "state": "signal_observed",
       "evidence": [
+        "speaker-videos/2026-03-10_City_Council_-_03-09-26/manifest.json",
+        "speaker-videos/2026-03-13_Special_Meeting_-_Fire_Negotiations_-_03-12-26/manifest.json",
+        "speaker-videos/2026-03-16_Public_Services_Committee_-03-16-26/manifest.json",
         "speaker-videos/2026-03-17_Finance_Committee_03-17-26/manifest.json",
         "speaker-videos/2026-03-17_Special_Meeting_-_Fire_Negotiations_-_03-16-26/manifest.json",
-        "speaker-videos/2026-03-18_Special_Meeting_-_Fire_Negotiations_-_03-17-26/manifest.json",
-        "speaker-videos/2026-03-21_Work_Session_-_Downtown_Development_Authority_Upd/manifest.json",
-        "speaker-videos/2026-03-24_City_Council_Special_Meeting_-_Fire_Negotiations_/manifest.json",
-        "speaker-videos/2026-04-06_Public_Services_Committee_-_04-06-26/manifest.json"
+        "speaker-videos/2026-03-18_Special_Meeting_-_Fire_Negotiations_-_03-17-26/manifest.json"
       ],
       "next": "Prove interrupted runs resume without lost records or duplicates.",
       "runtime_verified": false,
@@ -123,22 +123,28 @@
   "runs": [
     {
       "name": "Cheyenne Speaker Video Splitter (2025-2026)",
-      "id": 49130643496,
-      "url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/actions/runs/49130643496",
-      "sha": "dde31e9b6a0914eb3568be4983bc3dc1c1ad45df",
+      "id": 49226644704,
+      "url": "https://github.com/therealwindycity/cheyenne-archives-2025-2026/actions/runs/49226644704",
+      "sha": "6ef47ef52ed96c284f14cff0e7c2a76dcd6cbfad",
       "branch": "main",
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-13T15:54:40Z"
+      "created_at": "2026-12-14T06:23:46Z"
     }
   ],
   "pull_requests": [],
-  "gaps": [],
-  "head": "6ef47ef52ed96c284f14cff0e7c2a76dcd6cbfad",
-  "files_seen": 1093,
+  "gaps": [
+    {
+      "check": "sample",
+      "path": "speaker-videos/2026-03-10_City_Council_-_03-09-26/manifest.json",
+      "reason": "Content too large or unavailable"
+    }
+  ],
+  "head": "f465fa42bcfeabbc20330edbdaeb9722babba416",
+  "files_seen": 1102,
   "tree_complete": true,
   "sample_coverage": {
-    "candidates": 123,
+    "candidates": 126,
     "selected": 12
   },
   "workflow_signals": {

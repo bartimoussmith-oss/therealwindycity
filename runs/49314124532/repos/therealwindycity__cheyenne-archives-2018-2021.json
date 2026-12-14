@@ -1,0 +1,152 @@
+{
+  "repository": "therealwindycity/cheyenne-archives-2018-2021",
+  "archived": false,
+  "fork": false,
+  "checked_at": "2026-12-14T14:54:33.176Z",
+  "controls": [
+    {
+      "id": "architecture",
+      "role": "Architect",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Map producers, consumers, storage, deployment targets and owners.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "agent_handoff",
+      "role": "Agent coordinator",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Provide tested commands, current status, constraints and acceptance criteria.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "setup",
+      "role": "Build engineer",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Prove installation from a clean checkout with stated tool versions.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "tests",
+      "role": "Test engineer",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Add offline tests and a real producer-to-published-output test.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "data_contract",
+      "role": "Data engineer",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Validate schemas, stable IDs and compatibility between producers and consumers.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "provenance",
+      "role": "Evidence reviewer",
+      "state": "signal_observed",
+      "evidence": [
+        "speaker-videos/2018-09-15_Mayor_Marian_Orr_addressing_crowd_at_Cheyenne_Ani/manifest.json",
+        "speaker-videos/2018-09-26_City_Council_Meeting_9_24_18/manifest.json",
+        "speaker-videos/2018-09-27_Cheyenne_Fire_Rescue_Ladder_1_Going_Through_Weekl/manifest.json",
+        "speaker-videos/2018-10-09_City_Council_Meeting_10_8_18/manifest.json",
+        "speaker-videos/2018-10-11_Laramie_County_Fire_Chiefs_MDA_Chili_Cook-Off_And/manifest.json",
+        "speaker-videos/2018-10-23_City_Council_Meeting_10_22_18/manifest.json"
+      ],
+      "next": "Retain source URLs, capture dates, hashes, original records and limitations.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "checkpoint",
+      "role": "Reliability engineer",
+      "state": "signal_observed",
+      "evidence": [
+        "speaker-videos/2018-09-15_Mayor_Marian_Orr_addressing_crowd_at_Cheyenne_Ani/manifest.json",
+        "speaker-videos/2018-09-26_City_Council_Meeting_9_24_18/manifest.json",
+        "speaker-videos/2018-09-27_Cheyenne_Fire_Rescue_Ladder_1_Going_Through_Weekl/manifest.json",
+        "speaker-videos/2018-10-09_City_Council_Meeting_10_8_18/manifest.json",
+        "speaker-videos/2018-10-11_Laramie_County_Fire_Chiefs_MDA_Chili_Cook-Off_And/manifest.json",
+        "speaker-videos/2018-10-23_City_Council_Meeting_10_22_18/manifest.json"
+      ],
+      "next": "Prove interrupted runs resume without lost records or duplicates.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "recovery",
+      "role": "Recovery engineer",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Test isolated backup restoration and reversible releases.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "deployment",
+      "role": "Release engineer",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Tie live output to its commit, smoke test and rollback instructions.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "dependency_lock",
+      "role": "Supply-chain reviewer",
+      "state": "not_observed",
+      "evidence": [],
+      "next": "Review lockfiles or equivalent pins; missing filenames alone do not establish unpinned dependencies.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    },
+    {
+      "id": "rights",
+      "role": "Rights reviewer",
+      "state": "signal_observed",
+      "evidence": [
+        "NOTICE.md"
+      ],
+      "next": "Separate code licensing from source-data and media reuse rights.",
+      "runtime_verified": false,
+      "evidence_policy": "engineering paths and explicit filenames only; contents and behavior still require review"
+    }
+  ],
+  "runs": [
+    {
+      "name": "Cheyenne Speaker Video Splitter (2018-2021)",
+      "id": 49252060197,
+      "url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/actions/runs/49252060197",
+      "sha": "364b937b921f573f7c0eea24cbf765eb6f592542",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-14T09:14:33Z"
+    }
+  ],
+  "pull_requests": [],
+  "gaps": [],
+  "head": "3e6126aaec6ba440ed5e85d2c4a9eda557c09132",
+  "files_seen": 1218,
+  "tree_complete": true,
+  "sample_coverage": {
+    "candidates": 128,
+    "selected": 12
+  },
+  "workflow_signals": {
+    ".github/workflows/speaker-video-archive.yml": {
+      "timeout": true,
+      "concurrency": true,
+      "always_save": false,
+      "explicit_permissions": true
+    }
+  }
+}
