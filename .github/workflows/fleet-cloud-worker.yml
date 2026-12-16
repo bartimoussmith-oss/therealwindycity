@@ -1,0 +1,102 @@
+# WO-1 fleet cloud backup worker.
+#
+# Keeps the full-text backfill sweep moving when the physical workers
+# (penguin, DESKTOP-F04J819) are off. Each run fans out to 4 parallel
+# lane jobs; lanes are host-disjoint partitions of the remaining queue
+# (fulltext-fleet/cloud/remaining-units.json on the fleet branch), so
+# concurrent lanes can never multiply a host's request rate beyond the
+# protocol's ~1 req/sec/host.
+#
+# The worker itself (fulltext-fleet/cloud/cloud_worker.py, on the fleet
+# branch) claims, extracts and returns units per WORKER-PROTOCOL.md v1:
+# claims and results are committed and pushed to the fleet branch as
+# each unit finishes, so a job that hits its time budget loses nothing
+# already completed.
+#
+# Landing requirement: this file must live at
+# .github/workflows/fleet-cloud-worker.yml on the repo's DEFAULT branch
+# (main) for the schedule and workflow_dispatch to exist. It checks out
+# the fleet branch; it never touches main.
+
+name: fleet-cloud-worker
+
+on:
+  schedule:
+    - cron: "17 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      max_units:
+        description: "Max units per lane job"
+        required: false
+        type: string
+        default: "12"
+      max_seconds:
+        description: "Per-job budget (seconds) for starting new units"
+        required: false
+        type: string
+        default: "3000"
+
+permissions:
+  contents: write
+
+# One run at a time: a queued run waits rather than racing claims.
+concurrency:
+  group: fleet-cloud-worker
+  cancel-in-progress: false
+
+jobs:
+  work:
+    name: lane ${{ matrix.lane }} (${{ matrix.worker }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        include:
+          - lane: gh-0
+            worker: cloud-gh-01
+          - lane: gh-1
+            worker: cloud-gh-02
+          - lane: gh-2
+            worker: cloud-gh-03
+          - lane: gh-3
+            worker: cloud-gh-04
+    steps:
+      - name: Check out the fleet branch
+        uses: actions/checkout@v4
+        with:
+          ref: cm/fulltext-fleet-queue-20261208
+          fetch-depth: 0
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install pypdf
+        run: pip install "pypdf>=5"
+
+      - name: Configure git identity
+        run: |
+          git config user.name "${{ matrix.worker }}"
+          git config user.email "fleet-cloud@localhost"
+
+      - name: Run the cloud worker for this lane
+        env:
+          FLEET_WORKER_NAME: ${{ matrix.worker }}
+        run: |
+          python3 fulltext-fleet/cloud/cloud_worker.py \
+            --repo "$GITHUB_WORKSPACE" \
+            --root "$RUNNER_TEMP/fleet-cloud" \
+            --units-file fulltext-fleet/cloud/remaining-units-${{ matrix.lane }}.json \
+            --lane "${{ matrix.lane }}" \
+            --max-units "${{ inputs.max_units || '12' }}" \
+            --max-seconds "${{ inputs.max_seconds || '3000' }}" \
+            --transport git
+
+      - name: Rescue any unpushed worker commits
+        if: always()
+        run: |
+          git push origin HEAD:cm/fulltext-fleet-queue-20261208 || true
