@@ -35,6 +35,18 @@ What changed versus the Windows worker:
               pushes via the GitHub connector) and verifies them on
               the branch. Use with --phase claim, then --phase process.
   * Linux paths by default; stdlib + pypdf only, same as the original.
+  * Fetch transport patch (2026-12-15): if -- and only if -- the
+    urllib download fails with a TLS certificate-verification error
+    (this VM's egress proxy presents a chain Python's CA bundle
+    rejects for granicus_production_attachments.s3.amazonaws.com:
+    "Hostname mismatch"), the fetch falls back to a curl subprocess.
+    curl still verifies certificates (system CA store; no -k, no
+    --insecure); it merely uses a trust path that works through the
+    proxy. The fallback's bytes pass through the identical
+    Content-Length completeness check and the unchanged sha256/sha1,
+    %PDF, %%EOF and page-count verification in process_document.
+    No other failure class uses the fallback, and no certificate
+    check is disabled anywhere.
 
 Usage:
     python3 cloud_worker.py --root DIR --repo DIR --units-file FILE
@@ -52,9 +64,12 @@ import argparse
 import hashlib
 import http.client
 import json
+import os
 import socket
+import ssl
 import subprocess
 import sys
+import tempfile
 import time
 import urllib.error
 import urllib.parse
@@ -308,6 +323,18 @@ class TransferFailed(Exception):
         self.partial = partial or b""
 
 
+class CertVerifyFailed(Exception):
+    """TLS certificate verification failed in urllib. This class, and
+    only this class, triggers the curl fallback in fetch_document."""
+
+
+def _is_cert_verify_failure(exc):
+    reason = getattr(exc, "reason", None)
+    if isinstance(reason, ssl.SSLCertVerificationError):
+        return True
+    return "CERTIFICATE_VERIFY_FAILED" in str(exc)
+
+
 def fetch_once(url):
     """One download attempt. Returns body bytes on a complete transfer."""
     req = urllib.request.Request(
@@ -337,9 +364,89 @@ def fetch_once(url):
         raise HttpFailed(exc.code)
     except TransferFailed:
         raise
-    except (urllib.error.URLError, TimeoutError, socket.timeout,
+    except urllib.error.URLError as exc:
+        if _is_cert_verify_failure(exc):
+            raise CertVerifyFailed(str(exc))
+        raise TransferFailed(str(exc), b"")
+    except (TimeoutError, socket.timeout,
             ConnectionError, http.client.HTTPException, OSError) as exc:
         raise TransferFailed(str(exc), b"")
+
+
+def fetch_once_curl(url):
+    """Fallback download via a curl subprocess. Used ONLY after urllib
+    failed with a TLS certificate-verification error (see the header
+    patch note). curl verifies certificates against the system CA
+    store -- no -k/--insecure anywhere -- and the same completeness
+    rule as fetch_once applies: when the response carries a
+    Content-Length, the body must match it exactly. Hash, %PDF, %%EOF
+    and page-count verification all happen unchanged downstream in
+    process_document."""
+    with tempfile.TemporaryDirectory() as td:
+        body_path = os.path.join(td, "body")
+        hdr_path = os.path.join(td, "headers")
+        cmd = ["curl", "-sS", "-L",
+               "--max-time", str(DOWNLOAD_TIMEOUT),
+               "-A", USER_AGENT,
+               "-H", "Accept: application/pdf,*/*",
+               "-D", hdr_path, "-o", body_path,
+               "-w", "%{http_code}", url]
+        try:
+            proc = subprocess.run(cmd, capture_output=True,
+                                  timeout=DOWNLOAD_TIMEOUT + 30)
+        except (subprocess.TimeoutExpired, OSError) as exc:
+            raise TransferFailed("curl fallback failed: %s" % exc, b"")
+        code = (proc.stdout or b"").decode("ascii", "replace").strip()
+        if proc.returncode != 0:
+            # Transport-level failure. If a status was still printed,
+            # honour it (429/403 = host stop, other >=400 = definitive
+            # HTTP failure); otherwise it is a transfer failure.
+            if code in ("429", "403"):
+                raise HostStop(int(code))
+            if code.isdigit() and int(code) >= 400:
+                raise HttpFailed(int(code))
+            err = (proc.stderr or b"").decode("utf-8", "replace").strip()
+            raise TransferFailed(
+                "curl fallback failed (rc=%d): %s"
+                % (proc.returncode, err[:200]), b"")
+        if code in ("429", "403"):
+            raise HostStop(int(code))
+        if code.isdigit() and int(code) >= 400:
+            raise HttpFailed(int(code))
+        with open(body_path, "rb") as fh:
+            body = fh.read()
+        # Content-Length completeness, mirroring fetch_once: use the
+        # final response block (the -D dump may also hold a proxy
+        # CONNECT block and redirect blocks).
+        expected = None
+        try:
+            with open(hdr_path, "rb") as fh:
+                dump = fh.read().decode("iso-8859-1")
+            for block in dump.replace("\r\n", "\n").split("\n\n"):
+                for line in block.split("\n"):
+                    if line.lower().startswith("content-length:"):
+                        try:
+                            expected = int(line.split(":", 1)[1].strip())
+                        except ValueError:
+                            expected = None
+        except OSError:
+            expected = None
+        if expected is not None and expected != len(body):
+            raise TransferFailed(
+                "content-length mismatch: got %d of %d"
+                % (len(body), expected), body)
+        return body
+
+
+def fetch_document(url, pacer, host):
+    """One download attempt: urllib first; on a TLS certificate
+    verification failure only, pace again and fall back to curl."""
+    try:
+        return fetch_once(url)
+    except CertVerifyFailed:
+        log("cert-verify failure; curl fallback for %s" % url)
+        pacer.wait(host)
+        return fetch_once_curl(url)
 
 # ---------------------------------------------------------------- process
 
@@ -414,7 +521,7 @@ def process_document(doc, host, pacer):
     for _attempt in range(2):
         pacer.wait(host)
         try:
-            body = fetch_once(url)
+            body = fetch_document(url, pacer, host)
             break
         except HttpFailed as exc:
             # Definitive non-stop HTTP error (404, 410, 500, ...): the
