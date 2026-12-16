@@ -2,7 +2,7 @@
   "repository": "therealwindycity/real-windy-city-tv",
   "archived": false,
   "fork": false,
-  "checked_at": "2026-12-16T08:52:06.275Z",
+  "checked_at": "2026-12-16T21:26:09.591Z",
   "controls": [
     {
       "id": "architecture",
@@ -125,60 +125,32 @@
   ],
   "runs": [
     {
-      "name": "pages build and deployment",
-      "id": 49740063854,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/49740063854",
+      "name": "Build place pages and meeting archives",
+      "id": 49907691017,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/49907691017",
       "sha": "3c42a75a1d94fe4038179d5a9b3680ff945ac3b5",
       "branch": "main",
       "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-16T07:02:16Z"
+      "conclusion": "skipped",
+      "created_at": "2026-12-16T21:20:23Z"
     },
     {
-      "name": "Mirror meeting video from the Internet Archive",
-      "id": 49739677284,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/49739677284",
-      "sha": "3cb0f11720e2c79dbe28b18ad409dadad0a14f6d",
+      "name": "Build caption pattern index",
+      "id": 49906298173,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/49906298173",
+      "sha": "3c42a75a1d94fe4038179d5a9b3680ff945ac3b5",
       "branch": "main",
       "status": "completed",
       "conclusion": "failure",
-      "created_at": "2026-12-16T06:59:48Z",
+      "created_at": "2026-12-16T21:13:28Z",
       "failed_jobs": [
         {
-          "name": "mirror (cochwy-Dennis_Pino_talks_about_the_1985_Flood_in_Cheyenne_Wyo.)",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/49739677284/job/153225370444",
+          "name": "build",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/49906298173/job/153806912449",
           "steps": [
             {
-              "name": "Publish release",
-              "number": 6
-            }
-          ],
-          "log_status": "bounded_read",
-          "error_signals": [
-            "Nonzero command exit"
-          ]
-        },
-        {
-          "name": "mirror (cochwy-The_West_Side_of_the_Belvoir_Ranch_Cheyenne_Wyo.)",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/49739677284/job/153225370496",
-          "steps": [
-            {
-              "name": "Publish release",
-              "number": 6
-            }
-          ],
-          "log_status": "bounded_read",
-          "error_signals": [
-            "Nonzero command exit"
-          ]
-        },
-        {
-          "name": "mirror (cochwy-Northern_Edge_of_the_Belvoir_Ranch_Cheyenne_Wyo.)",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/49739677284/job/153225370497",
-          "steps": [
-            {
-              "name": "Publish release",
-              "number": 6
+              "name": "Run python3 scripts/caption_patterns.py build patterns.json.gz --ordinances ordinances.json.gz",
+              "number": 3
             }
           ],
           "log_status": "bounded_read",
@@ -187,6 +159,81 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Mirror meeting video from the Internet Archive",
+      "id": 49878462587,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/49878462587",
+      "sha": "3c42a75a1d94fe4038179d5a9b3680ff945ac3b5",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-16T18:58:29Z",
+      "failed_jobs": [
+        {
+          "name": "mirror (cochwy-Paul_Munoz_talks_about_the_1985_Flood_in_Cheyenne_Wyo.)",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/49878462587/job/153707619045",
+          "steps": [
+            {
+              "name": "Publish release",
+              "number": 6
+            }
+          ],
+          "log_status": "bounded_read",
+          "error_signals": [
+            "Nonzero command exit"
+          ]
+        },
+        {
+          "name": "mirror (cochwy-Bob_Bradshaw_Talks_About_the_1985_Flood_in_Cheyenne_Wyo.)",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/49878462587/job/153707619047",
+          "steps": [
+            {
+              "name": "Publish release",
+              "number": 6
+            }
+          ],
+          "log_status": "bounded_read",
+          "error_signals": [
+            "Nonzero command exit"
+          ]
+        },
+        {
+          "name": "mirror (cochwy--Work_Session_-_Belvoir_Master_Plan_Updates_06-28-24)",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/49878462587/job/153707619051",
+          "steps": [
+            {
+              "name": "Make the web copy (re-encode only when needed)",
+              "number": 5
+            }
+          ],
+          "log_status": "bounded_read",
+          "error_signals": [
+            "Nonzero command exit"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Harvest national meeting captions",
+      "id": 49853541202,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/49853541202",
+      "sha": "3c42a75a1d94fe4038179d5a9b3680ff945ac3b5",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-16T17:01:12Z",
+      "failed_jobs": []
+    },
+    {
+      "name": "pages build and deployment",
+      "id": 49740063854,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/49740063854",
+      "sha": "3c42a75a1d94fe4038179d5a9b3680ff945ac3b5",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-16T07:02:16Z"
     }
   ],
   "pull_requests": [],
