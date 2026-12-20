@@ -1,11 +1,13 @@
 # Engineering control center
 
-Updated 2026-12-20T05:40:00.753Z. Evidence policy: version 2.
+Updated 2026-12-20T12:53:51.639Z. Evidence policy: version 2.
 Public repositories: 25. Declared connections: 50.
 Current video proof lane: success. Not a deployment result.
 
 ## Repair priorities
 
+- P1 | therealwindycity/cheyenne-archives-2018-2021 | Reliability engineer: Reproduce the recorded failed step and repair its demonstrated cause.
+- P1 | therealwindycity/real-windy-city-tv | Reliability engineer: Reproduce the recorded failed step and repair its demonstrated cause.
 - P1 | therealwindycity/real-windy-city-tv | Reliability engineer: Reproduce the recorded failed step and repair its demonstrated cause.
 - P1 | therealwindycity/real-windy-city-tv | Reliability engineer: Reproduce the recorded failed step and repair its demonstrated cause.
 - P2 | bartimoussmith-oss/casper-record-mirror | Architect: Map producers, consumers, storage, deployment targets and owners.
@@ -34,8 +36,6 @@ Current video proof lane: success. Not a deployment result.
 - P2 | bartimoussmith-oss/cheyenne-laramie-archive | Agent coordinator: Provide tested commands, current status, constraints and acceptance criteria.
 - P2 | bartimoussmith-oss/cheyenne-laramie-archive | Build engineer: Prove installation from a clean checkout with stated tool versions.
 - P2 | bartimoussmith-oss/cheyenne-laramie-archive | Test engineer: Add offline tests and a real producer-to-published-output test.
-- P2 | bartimoussmith-oss/cheyenne-laramie-archive | Recovery engineer: Test isolated backup restoration and reversible releases.
-- P2 | bartimoussmith-oss/cheyenne-laramie-archive | Release engineer: Tie live output to its commit, smoke test and rollback instructions.
 
 ## Verification still required
 
