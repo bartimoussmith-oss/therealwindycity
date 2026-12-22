@@ -2,7 +2,7 @@
   "repository": "therealwindycity/real-windy-city-tv",
   "archived": false,
   "fork": false,
-  "checked_at": "2026-12-22T14:54:08.807Z",
+  "checked_at": "2026-12-22T23:35:22.289Z",
   "controls": [
     {
       "id": "architecture",
@@ -126,79 +126,28 @@
   "runs": [
     {
       "name": "Harvest national meeting captions",
-      "id": 51074233187,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51074233187",
+      "id": 51191761520,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51191761520",
       "sha": "f3bbc32f013465562c87f565cd9d0d86fca71e16",
       "branch": "main",
       "status": "completed",
       "conclusion": "failure",
-      "created_at": "2026-12-22T13:50:49Z",
+      "created_at": "2026-12-22T22:55:44Z",
       "failed_jobs": []
     },
     {
-      "name": "Build place pages and meeting archives",
-      "id": 51062359131,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51062359131",
-      "sha": "f3bbc32f013465562c87f565cd9d0d86fca71e16",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "skipped",
-      "created_at": "2026-12-22T12:53:03Z"
-    },
-    {
-      "name": "Build caption pattern index",
-      "id": 51049244183,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51049244183",
-      "sha": "f3bbc32f013465562c87f565cd9d0d86fca71e16",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "failure",
-      "created_at": "2026-12-22T11:45:54Z",
-      "failed_jobs": [
-        {
-          "name": "build",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51049244183/job/157616849695",
-          "steps": [
-            {
-              "name": "Run python3 scripts/caption_patterns.py build patterns.json.gz --ordinances ordinances.json.gz",
-              "number": 3
-            }
-          ],
-          "log_status": "bounded_read",
-          "error_signals": [
-            "TypeError",
-            "Nonzero command exit"
-          ]
-        }
-      ]
-    },
-    {
       "name": "Mirror meeting video from the Internet Archive",
-      "id": 50993830552,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/50993830552",
+      "id": 51174965147,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51174965147",
       "sha": "f3bbc32f013465562c87f565cd9d0d86fca71e16",
       "branch": "main",
       "status": "completed",
       "conclusion": "failure",
-      "created_at": "2026-12-22T06:48:30Z",
+      "created_at": "2026-12-22T21:30:46Z",
       "failed_jobs": [
-        {
-          "name": "mirror (cochwy-Fiscal_Year_Budget_2027_-_Planning_Development_and_Downtown_Development_Authority_...",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/50993830552/job/157430796202",
-          "steps": [
-            {
-              "name": "Publish release",
-              "number": 6
-            }
-          ],
-          "log_status": "bounded_read",
-          "error_signals": [
-            "Nonzero command exit"
-          ]
-        },
         {
           "name": "mirror (cochwy--Work_Session_-_Belvoir_Master_Plan_Updates_06-28-24)",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/50993830552/job/157430796206",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51174965147/job/158054612927",
           "steps": [
             {
               "name": "Make the web copy (re-encode only when needed)",
@@ -211,8 +160,8 @@
           ]
         },
         {
-          "name": "mirror (cochwy-The_Meadow_at_the_Belvoir_Ranch_Cheyenne_Wyo.)",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/50993830552/job/157430796252",
+          "name": "mirror (cochwy-Fiscal_Year_Budget_2027_-_Planning_Development_and_Downtown_Development_Authority_...",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51174965147/job/158054612943",
           "steps": [
             {
               "name": "Publish release",
@@ -221,6 +170,57 @@
           ],
           "log_status": "bounded_read",
           "error_signals": [
+            "Nonzero command exit"
+          ]
+        },
+        {
+          "name": "mirror (cochwy-Bill_Obermeier_Talks_About_the_1985_Flood_In_Cheyenne_Wyo.)",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51174965147/job/158054612945",
+          "steps": [
+            {
+              "name": "Publish release",
+              "number": 6
+            }
+          ],
+          "log_status": "bounded_read",
+          "error_signals": [
+            "Nonzero command exit"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Build place pages and meeting archives",
+      "id": 51163025680,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51163025680",
+      "sha": "f3bbc32f013465562c87f565cd9d0d86fca71e16",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2026-12-22T20:33:33Z"
+    },
+    {
+      "name": "Build caption pattern index",
+      "id": 51148970594,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51148970594",
+      "sha": "f3bbc32f013465562c87f565cd9d0d86fca71e16",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-22T19:27:12Z",
+      "failed_jobs": [
+        {
+          "name": "build",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51148970594/job/157964093960",
+          "steps": [
+            {
+              "name": "Run python3 scripts/caption_patterns.py build patterns.json.gz --ordinances ordinances.json.gz",
+              "number": 3
+            }
+          ],
+          "log_status": "bounded_read",
+          "error_signals": [
+            "TypeError",
             "Nonzero command exit"
           ]
         }
