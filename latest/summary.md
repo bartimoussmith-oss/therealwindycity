@@ -1,13 +1,13 @@
 # Engineering control center
 
-Updated 2026-12-22T01:02:00.023Z. Evidence policy: version 2.
+Updated 2026-12-22T14:54:38.029Z. Evidence policy: version 2.
 Public repositories: 25. Declared connections: 50.
 Current video proof lane: success. Not a deployment result.
 
 ## Repair priorities
 
-- P1 | therealwindycity/cheyenne-archives-2014-2017 | Reliability engineer: Reproduce the recorded failed step and repair its demonstrated cause.
 - P1 | therealwindycity/cheyenne-archives-2023-2024 | Reliability engineer: Reproduce the recorded failed step and repair its demonstrated cause.
+- P1 | therealwindycity/real-windy-city-tv | Reliability engineer: Reproduce the recorded failed step and repair its demonstrated cause.
 - P1 | therealwindycity/real-windy-city-tv | Reliability engineer: Reproduce the recorded failed step and repair its demonstrated cause.
 - P1 | therealwindycity/real-windy-city-tv | Reliability engineer: Reproduce the recorded failed step and repair its demonstrated cause.
 - P2 | bartimoussmith-oss/casper-record-mirror | Architect: Map producers, consumers, storage, deployment targets and owners.
