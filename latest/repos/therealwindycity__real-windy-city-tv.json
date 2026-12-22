@@ -2,7 +2,7 @@
   "repository": "therealwindycity/real-windy-city-tv",
   "archived": false,
   "fork": false,
-  "checked_at": "2026-12-21T16:11:03.614Z",
+  "checked_at": "2026-12-22T01:01:37.076Z",
   "controls": [
     {
       "id": "architecture",
@@ -125,18 +125,29 @@
   ],
   "runs": [
     {
-      "name": "Mirror meeting video from the Internet Archive",
-      "id": 50836233630,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/50836233630",
-      "sha": "3198fac9bcabd8586f89f641b0f88ecb3f72708f",
+      "name": "Harvest national meeting captions",
+      "id": 50934401125,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/50934401125",
+      "sha": "f3bbc32f013465562c87f565cd9d0d86fca71e16",
       "branch": "main",
       "status": "completed",
       "conclusion": "failure",
-      "created_at": "2026-12-21T15:38:24Z",
+      "created_at": "2026-12-22T00:22:56Z",
+      "failed_jobs": []
+    },
+    {
+      "name": "Mirror meeting video from the Internet Archive",
+      "id": 50921103661,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/50921103661",
+      "sha": "f3bbc32f013465562c87f565cd9d0d86fca71e16",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-21T23:04:40Z",
       "failed_jobs": [
         {
-          "name": "mirror (cochwy-Lonetree_Creek_at_the_Belvoir_Ranch_Cheyenne_Wy.)",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/50836233630/job/156896483884",
+          "name": "mirror (cochwy-Bob_Bradshaw_Talks_About_the_1985_Flood_in_Cheyenne_Wyo.)",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/50921103661/job/157190085926",
           "steps": [
             {
               "name": "Publish release",
@@ -149,12 +160,12 @@
           ]
         },
         {
-          "name": "mirror (cochwy--Work_Session_-_Belvoir_Master_Plan_Updates_06-28-24)",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/50836233630/job/156896483984",
+          "name": "mirror (cochwy-Northern_Edge_of_the_Belvoir_Ranch_Cheyenne_Wyo.)",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/50921103661/job/157190085954",
           "steps": [
             {
-              "name": "Make the web copy (re-encode only when needed)",
-              "number": 5
+              "name": "Publish release",
+              "number": 6
             }
           ],
           "log_status": "bounded_read",
@@ -163,8 +174,8 @@
           ]
         },
         {
-          "name": "mirror (cochwy-The_West_Side_of_the_Belvoir_Ranch_Cheyenne_Wyo.)",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/50836233630/job/156896483992",
+          "name": "mirror (cochwy-Fiscal_Year_Budget_2027_-_Planning_Development_and_Downtown_Development_Authority_...",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/50921103661/job/157190085980",
           "steps": [
             {
               "name": "Publish release",
@@ -179,39 +190,48 @@
       ]
     },
     {
-      "name": "Harvest national meeting captions",
-      "id": 50827410649,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/50827410649",
+      "name": "pages build and deployment",
+      "id": 50887664153,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/50887664153",
+      "sha": "f3bbc32f013465562c87f565cd9d0d86fca71e16",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-21T20:05:52Z"
+    },
+    {
+      "name": "Index Wyoming meeting video statewide",
+      "id": 50880285857,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/50880285857",
       "sha": "3198fac9bcabd8586f89f641b0f88ecb3f72708f",
       "branch": "main",
       "status": "completed",
-      "conclusion": "failure",
-      "created_at": "2026-12-21T14:54:28Z",
-      "failed_jobs": []
+      "conclusion": "success",
+      "created_at": "2026-12-21T19:26:01Z"
     },
     {
       "name": "Build place pages and meeting archives",
-      "id": 50745319150,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/50745319150",
+      "id": 50873379740,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/50873379740",
       "sha": "3198fac9bcabd8586f89f641b0f88ecb3f72708f",
       "branch": "main",
       "status": "completed",
       "conclusion": "skipped",
-      "created_at": "2026-12-21T06:44:10Z"
+      "created_at": "2026-12-21T18:49:09Z"
     },
     {
       "name": "Build caption pattern index",
-      "id": 50738633023,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/50738633023",
+      "id": 50863841871,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/50863841871",
       "sha": "3198fac9bcabd8586f89f641b0f88ecb3f72708f",
       "branch": "main",
       "status": "completed",
       "conclusion": "failure",
-      "created_at": "2026-12-21T05:53:23Z",
+      "created_at": "2026-12-21T17:58:42Z",
       "failed_jobs": [
         {
           "name": "build",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/50738633023/job/156568483113",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/50863841871/job/156992492129",
           "steps": [
             {
               "name": "Run python3 scripts/caption_patterns.py build patterns.json.gz --ordinances ordinances.json.gz",
@@ -225,21 +245,11 @@
           ]
         }
       ]
-    },
-    {
-      "name": "pages build and deployment",
-      "id": 50502788403,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/50502788403",
-      "sha": "3198fac9bcabd8586f89f641b0f88ecb3f72708f",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-19T15:06:56Z"
     }
   ],
   "pull_requests": [],
   "gaps": [],
-  "head": "3198fac9bcabd8586f89f641b0f88ecb3f72708f",
+  "head": "f3bbc32f013465562c87f565cd9d0d86fca71e16",
   "files_seen": 27539,
   "tree_complete": true,
   "sample_coverage": {
