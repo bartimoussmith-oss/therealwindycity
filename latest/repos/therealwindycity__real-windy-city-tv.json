@@ -2,7 +2,7 @@
   "repository": "therealwindycity/real-windy-city-tv",
   "archived": false,
   "fork": false,
-  "checked_at": "2026-12-23T06:32:59.077Z",
+  "checked_at": "2026-12-23T14:22:48.040Z",
   "controls": [
     {
       "id": "architecture",
@@ -126,42 +126,65 @@
   "runs": [
     {
       "name": "Harvest national meeting captions",
-      "id": 51259587826,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51259587826",
+      "id": 51345032843,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51345032843",
       "sha": "f3bbc32f013465562c87f565cd9d0d86fca71e16",
       "branch": "main",
       "status": "completed",
       "conclusion": "failure",
-      "created_at": "2026-12-23T05:48:19Z",
+      "created_at": "2026-12-23T13:33:56Z",
       "failed_jobs": []
     },
     {
-      "name": "Mirror meeting video from the Internet Archive",
-      "id": 51228635998,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51228635998",
+      "name": "Build place pages and meeting archives",
+      "id": 51333299256,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51333299256",
+      "sha": "f3bbc32f013465562c87f565cd9d0d86fca71e16",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2026-12-23T12:33:50Z"
+    },
+    {
+      "name": "Build caption pattern index",
+      "id": 51322841192,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51322841192",
       "sha": "f3bbc32f013465562c87f565cd9d0d86fca71e16",
       "branch": "main",
       "status": "completed",
       "conclusion": "failure",
-      "created_at": "2026-12-23T02:30:06Z",
+      "created_at": "2026-12-23T11:38:16Z",
       "failed_jobs": [
         {
-          "name": "mirror (cochwy-Lonetree_Creek_at_the_Belvoir_Ranch_Cheyenne_Wy.)",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51228635998/job/158236505562",
+          "name": "build",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51322841192/job/158550142678",
           "steps": [
             {
-              "name": "Publish release",
-              "number": 6
+              "name": "Run python3 scripts/caption_patterns.py build patterns.json.gz --ordinances ordinances.json.gz",
+              "number": 3
             }
           ],
           "log_status": "bounded_read",
           "error_signals": [
+            "TypeError",
             "Nonzero command exit"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "name": "Mirror meeting video from the Internet Archive",
+      "id": 51322085188,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51322085188",
+      "sha": "f3bbc32f013465562c87f565cd9d0d86fca71e16",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-23T11:34:14Z",
+      "failed_jobs": [
         {
           "name": "mirror (cochwy-Finance_Committee_-_11-17-26-ehK-YMrWJBo)",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51228635998/job/158236505587",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51322085188/job/158547891170",
           "steps": [
             {
               "name": "Make the web copy (re-encode only when needed)",
@@ -172,8 +195,8 @@
           "error_signals": []
         },
         {
-          "name": "mirror (cochwy-Dennis_Pino_talks_about_the_1985_Flood_in_Cheyenne_Wyo.)",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51228635998/job/158236505633",
+          "name": "mirror (cochwy-Lonetree_Creek_at_the_Belvoir_Ranch_Cheyenne_Wy.)",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51322085188/job/158547891202",
           "steps": [
             {
               "name": "Publish release",
@@ -184,41 +207,18 @@
           "error_signals": [
             "Nonzero command exit"
           ]
-        }
-      ]
-    },
-    {
-      "name": "Build place pages and meeting archives",
-      "id": 51220270815,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51220270815",
-      "sha": "f3bbc32f013465562c87f565cd9d0d86fca71e16",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "skipped",
-      "created_at": "2026-12-23T01:38:19Z"
-    },
-    {
-      "name": "Build caption pattern index",
-      "id": 51209448273,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51209448273",
-      "sha": "f3bbc32f013465562c87f565cd9d0d86fca71e16",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "failure",
-      "created_at": "2026-12-23T00:33:56Z",
-      "failed_jobs": [
+        },
         {
-          "name": "build",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51209448273/job/158172111875",
+          "name": "mirror (cochwy--Work_Session_-_Belvoir_Master_Plan_Updates_06-28-24)",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51322085188/job/158547891220",
           "steps": [
             {
-              "name": "Run python3 scripts/caption_patterns.py build patterns.json.gz --ordinances ordinances.json.gz",
-              "number": 3
+              "name": "Make the web copy (re-encode only when needed)",
+              "number": 5
             }
           ],
           "log_status": "bounded_read",
           "error_signals": [
-            "TypeError",
             "Nonzero command exit"
           ]
         }
