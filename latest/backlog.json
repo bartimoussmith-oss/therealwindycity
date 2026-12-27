@@ -1,52 +1,88 @@
 [
   {
-    "id": "therealwindycity/real-windy-city-tv:run:52012533572",
+    "id": "therealwindycity/cheyenne-archives-2023-2024:run:52040062454",
     "priority": "P1",
-    "repository": "therealwindycity/real-windy-city-tv",
+    "repository": "therealwindycity/cheyenne-archives-2023-2024",
     "role": "Reliability engineer",
     "status": "confirmed_run_failure_not_current_product_diagnosis",
     "evidence": {
-      "name": "Harvest national meeting captions",
-      "id": 52012533572,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/52012533572",
-      "sha": "9f7cc3d743184febf688404566fd5d15eb73ff9c",
+      "name": "Cheyenne Speaker Video Splitter (2023-2024)",
+      "id": 52040062454,
+      "url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/actions/runs/52040062454",
+      "sha": "6544fe7ea1b38c65864b77a8ea2c3de95ca4cbc1",
       "branch": "main",
       "status": "completed",
       "conclusion": "failure",
-      "created_at": "2026-12-26T21:39:30Z",
-      "failed_jobs": []
+      "created_at": "2026-12-27T01:46:51Z",
+      "failed_jobs": [
+        {
+          "name": "archive-speaker-videos",
+          "url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/actions/runs/52040062454/job/160906447616",
+          "steps": [],
+          "log_status": "unavailable",
+          "error_signals": [],
+          "http": 404
+        }
+      ]
     },
     "task": "Reproduce the recorded failed step and repair its demonstrated cause.",
     "done_when": "Replacement run passes the same checks and output is verified; older failure does not establish current HEAD failure."
   },
   {
-    "id": "therealwindycity/real-windy-city-tv:run:52002238857",
+    "id": "therealwindycity/real-windy-city-tv:run:52065450038",
     "priority": "P1",
     "repository": "therealwindycity/real-windy-city-tv",
     "role": "Reliability engineer",
     "status": "confirmed_run_failure_not_current_product_diagnosis",
     "evidence": {
-      "name": "Build caption pattern index",
-      "id": 52002238857,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/52002238857",
+      "name": "Mirror meeting video from the Internet Archive",
+      "id": 52065450038,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/52065450038",
       "sha": "9f7cc3d743184febf688404566fd5d15eb73ff9c",
       "branch": "main",
       "status": "completed",
       "conclusion": "failure",
-      "created_at": "2026-12-26T20:11:38Z",
+      "created_at": "2026-12-27T05:54:21Z",
       "failed_jobs": [
         {
-          "name": "build",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/52002238857/job/160784960275",
+          "name": "mirror (cochwy-Work_Session_-_Pumphouse_History_with_Cheyenne_Historic_Inc.)",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/52065450038/job/160988032013",
           "steps": [
             {
-              "name": "Run python3 scripts/caption_patterns.py build patterns.json.gz --ordinances ordinances.json.gz",
-              "number": 3
+              "name": "Publish release",
+              "number": 6
             }
           ],
           "log_status": "bounded_read",
           "error_signals": [
-            "TypeError",
+            "Nonzero command exit"
+          ]
+        },
+        {
+          "name": "mirror (cochwy-Northern_Edge_of_the_Belvoir_Ranch_Cheyenne_Wyo.)",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/52065450038/job/160988032027",
+          "steps": [
+            {
+              "name": "Publish release",
+              "number": 6
+            }
+          ],
+          "log_status": "bounded_read",
+          "error_signals": [
+            "Nonzero command exit"
+          ]
+        },
+        {
+          "name": "mirror (cochwy-South_Side_of_the_Belvoir_Ranch_Cheyenne_Wyo.)",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/52065450038/job/160988032040",
+          "steps": [
+            {
+              "name": "Publish release",
+              "number": 6
+            }
+          ],
+          "log_status": "bounded_read",
+          "error_signals": [
             "Nonzero command exit"
           ]
         }
@@ -56,54 +92,48 @@
     "done_when": "Replacement run passes the same checks and output is verified; older failure does not establish current HEAD failure."
   },
   {
-    "id": "therealwindycity/real-windy-city-tv:run:51993108877",
+    "id": "therealwindycity/real-windy-city-tv:run:52062895776",
     "priority": "P1",
     "repository": "therealwindycity/real-windy-city-tv",
     "role": "Reliability engineer",
     "status": "confirmed_run_failure_not_current_product_diagnosis",
     "evidence": {
-      "name": "Mirror meeting video from the Internet Archive",
-      "id": 51993108877,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51993108877",
+      "name": "Harvest national meeting captions",
+      "id": 52062895776,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/52062895776",
       "sha": "9f7cc3d743184febf688404566fd5d15eb73ff9c",
       "branch": "main",
       "status": "completed",
       "conclusion": "failure",
-      "created_at": "2026-12-26T18:55:02Z",
+      "created_at": "2026-12-27T05:28:46Z",
+      "failed_jobs": []
+    },
+    "task": "Reproduce the recorded failed step and repair its demonstrated cause.",
+    "done_when": "Replacement run passes the same checks and output is verified; older failure does not establish current HEAD failure."
+  },
+  {
+    "id": "therealwindycity/TheReelWindyCity:run:52024933645",
+    "priority": "P1",
+    "repository": "therealwindycity/TheReelWindyCity",
+    "role": "Reliability engineer",
+    "status": "confirmed_run_failure_not_current_product_diagnosis",
+    "evidence": {
+      "name": "Promethean Recurring Harvest",
+      "id": 52024933645,
+      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/52024933645",
+      "sha": "ffa3ece79a93e823669f34407f5af470afc69c3e",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-26T23:28:12Z",
       "failed_jobs": [
         {
-          "name": "mirror (cochwy-Finance_Committee_-_11-17-26-ehK-YMrWJBo)",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51993108877/job/160755887853",
+          "name": "harvest",
+          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/52024933645/job/160857640799",
           "steps": [
             {
-              "name": "Make the web copy (re-encode only when needed)",
-              "number": 5
-            }
-          ],
-          "log_status": "bounded_read",
-          "error_signals": []
-        },
-        {
-          "name": "mirror (cochwy-South_Side_of_the_Belvoir_Ranch_Cheyenne_Wyo.)",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51993108877/job/160755887884",
-          "steps": [
-            {
-              "name": "Publish release",
-              "number": 6
-            }
-          ],
-          "log_status": "bounded_read",
-          "error_signals": [
-            "Nonzero command exit"
-          ]
-        },
-        {
-          "name": "mirror (cochwy-Lonetree_Creek_at_the_Belvoir_Ranch_Cheyenne_Wy.)",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/51993108877/job/160755887886",
-          "steps": [
-            {
-              "name": "Publish release",
-              "number": 6
+              "name": "Publish Telemetry And Verified Database Progress",
+              "number": 11
             }
           ],
           "log_status": "bounded_read",
@@ -342,7 +372,7 @@
     "status": "needs_inspection",
     "evidence": {
       "path": ".github/workflows/analyze.yml",
-      "sha": "91436e86f8dfe5e4e042b70831897e583f9354d2",
+      "sha": "5f4cd11ee80f78e95107543bc609e6193dc65c10",
       "signal": "always_save"
     },
     "task": "Review missing always_save signal; inspect equivalent controls before editing.",
@@ -436,7 +466,7 @@
     "status": "needs_inspection",
     "evidence": {
       "path": ".github/workflows/osint.yml",
-      "sha": "ab81994f252d7cb093356a38840eaf9ae8b2c54d",
+      "sha": "3fb6fd575dbdd6c88e2b58d2cb9617eefdc7f8ac",
       "signal": "always_save"
     },
     "task": "Review missing always_save signal; inspect equivalent controls before editing.",
@@ -1110,7 +1140,7 @@
     "status": "needs_inspection",
     "evidence": {
       "path": ".github/workflows/ai-record-pages.yml",
-      "sha": "066c57f3798a9c5ac6982b94ddae9260eb29bcae",
+      "sha": "a6695d63a32079a2b748894ad9a0b15272540dae",
       "signal": "always_save"
     },
     "task": "Review missing always_save signal; inspect equivalent controls before editing.",
@@ -1124,7 +1154,7 @@
     "status": "needs_inspection",
     "evidence": {
       "path": ".github/workflows/apply-remediation.yml",
-      "sha": "066c57f3798a9c5ac6982b94ddae9260eb29bcae",
+      "sha": "a6695d63a32079a2b748894ad9a0b15272540dae",
       "signal": "always_save"
     },
     "task": "Review missing always_save signal; inspect equivalent controls before editing.",
@@ -1138,7 +1168,7 @@
     "status": "needs_inspection",
     "evidence": {
       "path": ".github/workflows/civic-cycle.yml",
-      "sha": "066c57f3798a9c5ac6982b94ddae9260eb29bcae",
+      "sha": "a6695d63a32079a2b748894ad9a0b15272540dae",
       "signal": "always_save"
     },
     "task": "Review missing always_save signal; inspect equivalent controls before editing.",
@@ -1152,7 +1182,7 @@
     "status": "needs_inspection",
     "evidence": {
       "path": ".github/workflows/civic_harvest_safety.yml",
-      "sha": "066c57f3798a9c5ac6982b94ddae9260eb29bcae",
+      "sha": "a6695d63a32079a2b748894ad9a0b15272540dae",
       "signal": "timeout"
     },
     "task": "Review missing timeout signal; inspect equivalent controls before editing.",
@@ -1166,7 +1196,7 @@
     "status": "needs_inspection",
     "evidence": {
       "path": ".github/workflows/civic_harvest_safety.yml",
-      "sha": "066c57f3798a9c5ac6982b94ddae9260eb29bcae",
+      "sha": "a6695d63a32079a2b748894ad9a0b15272540dae",
       "signal": "concurrency"
     },
     "task": "Review missing concurrency signal; inspect equivalent controls before editing.",
@@ -1180,7 +1210,7 @@
     "status": "needs_inspection",
     "evidence": {
       "path": ".github/workflows/civic_harvest_safety.yml",
-      "sha": "066c57f3798a9c5ac6982b94ddae9260eb29bcae",
+      "sha": "a6695d63a32079a2b748894ad9a0b15272540dae",
       "signal": "always_save"
     },
     "task": "Review missing always_save signal; inspect equivalent controls before editing.",
@@ -1194,7 +1224,7 @@
     "status": "needs_inspection",
     "evidence": {
       "path": ".github/workflows/daily_audit.yml",
-      "sha": "066c57f3798a9c5ac6982b94ddae9260eb29bcae",
+      "sha": "a6695d63a32079a2b748894ad9a0b15272540dae",
       "signal": "always_save"
     },
     "task": "Review missing always_save signal; inspect equivalent controls before editing.",
@@ -1208,7 +1238,7 @@
     "status": "needs_inspection",
     "evidence": {
       "path": ".github/workflows/laramie-archive-fresh-start.yml",
-      "sha": "066c57f3798a9c5ac6982b94ddae9260eb29bcae",
+      "sha": "a6695d63a32079a2b748894ad9a0b15272540dae",
       "signal": "always_save"
     },
     "task": "Review missing always_save signal; inspect equivalent controls before editing.",
@@ -1222,7 +1252,7 @@
     "status": "needs_inspection",
     "evidence": {
       "path": ".github/workflows/launch-laramie.yml",
-      "sha": "066c57f3798a9c5ac6982b94ddae9260eb29bcae",
+      "sha": "a6695d63a32079a2b748894ad9a0b15272540dae",
       "signal": "concurrency"
     },
     "task": "Review missing concurrency signal; inspect equivalent controls before editing.",
@@ -1236,7 +1266,7 @@
     "status": "needs_inspection",
     "evidence": {
       "path": ".github/workflows/launch-laramie.yml",
-      "sha": "066c57f3798a9c5ac6982b94ddae9260eb29bcae",
+      "sha": "a6695d63a32079a2b748894ad9a0b15272540dae",
       "signal": "always_save"
     },
     "task": "Review missing always_save signal; inspect equivalent controls before editing.",
@@ -1890,7 +1920,7 @@
     "status": "needs_inspection",
     "evidence": {
       "path": ".github/workflows/speaker-video-archive.yml",
-      "sha": "e13f75fb8ff10534a010f744844fac4cd0a2e269",
+      "sha": "d9c5dce5de1a1549169a45c25e7c00968386d5f1",
       "signal": "always_save"
     },
     "task": "Review missing always_save signal; inspect equivalent controls before editing.",
@@ -2372,7 +2402,7 @@
     "status": "needs_inspection",
     "evidence": {
       "path": ".github/workflows/collect-feedback.yml",
-      "sha": "e336d907ac8b4815b79267fc72155985efa59a66",
+      "sha": "4cbeb0a4eb7969ee75882f18dd3830d5c7158ea4",
       "signal": "always_save"
     },
     "task": "Review missing always_save signal; inspect equivalent controls before editing.",
@@ -2570,7 +2600,7 @@
     "status": "needs_inspection",
     "evidence": {
       "path": ".github/workflows/civic-cycle.yml",
-      "sha": "569a5b0aea17a433ca850feca6430f6b0b4ab238",
+      "sha": "5136f49945d2ad9743f314de435a373b7da4d67f",
       "signal": "timeout"
     },
     "task": "Review missing timeout signal; inspect equivalent controls before editing.",
@@ -2584,7 +2614,7 @@
     "status": "needs_inspection",
     "evidence": {
       "path": ".github/workflows/civic-cycle.yml",
-      "sha": "569a5b0aea17a433ca850feca6430f6b0b4ab238",
+      "sha": "5136f49945d2ad9743f314de435a373b7da4d67f",
       "signal": "always_save"
     },
     "task": "Review missing always_save signal; inspect equivalent controls before editing.",
@@ -2598,7 +2628,7 @@
     "status": "needs_inspection",
     "evidence": {
       "path": ".github/workflows/meeting-watch.yml",
-      "sha": "569a5b0aea17a433ca850feca6430f6b0b4ab238",
+      "sha": "5136f49945d2ad9743f314de435a373b7da4d67f",
       "signal": "timeout"
     },
     "task": "Review missing timeout signal; inspect equivalent controls before editing.",
@@ -2612,7 +2642,7 @@
     "status": "needs_inspection",
     "evidence": {
       "path": ".github/workflows/meeting-watch.yml",
-      "sha": "569a5b0aea17a433ca850feca6430f6b0b4ab238",
+      "sha": "5136f49945d2ad9743f314de435a373b7da4d67f",
       "signal": "always_save"
     },
     "task": "Review missing always_save signal; inspect equivalent controls before editing.",
@@ -2626,7 +2656,7 @@
     "status": "needs_inspection",
     "evidence": {
       "path": ".github/workflows/static.yml",
-      "sha": "569a5b0aea17a433ca850feca6430f6b0b4ab238",
+      "sha": "5136f49945d2ad9743f314de435a373b7da4d67f",
       "signal": "timeout"
     },
     "task": "Review missing timeout signal; inspect equivalent controls before editing.",
@@ -2640,7 +2670,7 @@
     "status": "needs_inspection",
     "evidence": {
       "path": ".github/workflows/static.yml",
-      "sha": "569a5b0aea17a433ca850feca6430f6b0b4ab238",
+      "sha": "5136f49945d2ad9743f314de435a373b7da4d67f",
       "signal": "always_save"
     },
     "task": "Review missing always_save signal; inspect equivalent controls before editing.",
@@ -2654,7 +2684,7 @@
     "status": "needs_inspection",
     "evidence": {
       "path": ".github/workflows/workdesk-pages.yml",
-      "sha": "569a5b0aea17a433ca850feca6430f6b0b4ab238",
+      "sha": "5136f49945d2ad9743f314de435a373b7da4d67f",
       "signal": "timeout"
     },
     "task": "Review missing timeout signal; inspect equivalent controls before editing.",
@@ -2668,7 +2698,7 @@
     "status": "needs_inspection",
     "evidence": {
       "path": ".github/workflows/workdesk-pages.yml",
-      "sha": "569a5b0aea17a433ca850feca6430f6b0b4ab238",
+      "sha": "5136f49945d2ad9743f314de435a373b7da4d67f",
       "signal": "always_save"
     },
     "task": "Review missing always_save signal; inspect equivalent controls before editing.",
@@ -2682,7 +2712,7 @@
     "status": "needs_inspection",
     "evidence": {
       "path": ".github/workflows/workdesk-poll.yml",
-      "sha": "569a5b0aea17a433ca850feca6430f6b0b4ab238",
+      "sha": "5136f49945d2ad9743f314de435a373b7da4d67f",
       "signal": "timeout"
     },
     "task": "Review missing timeout signal; inspect equivalent controls before editing.",
@@ -2696,7 +2726,7 @@
     "status": "needs_inspection",
     "evidence": {
       "path": ".github/workflows/workdesk-poll.yml",
-      "sha": "569a5b0aea17a433ca850feca6430f6b0b4ab238",
+      "sha": "5136f49945d2ad9743f314de435a373b7da4d67f",
       "signal": "always_save"
     },
     "task": "Review missing always_save signal; inspect equivalent controls before editing.",
@@ -2845,24 +2875,24 @@
     "done_when": "Replacement run passes the same checks and output is verified; older failure does not establish current HEAD failure."
   },
   {
-    "id": "bartimoussmith-oss/therealwindycity:run:51962185390",
+    "id": "bartimoussmith-oss/therealwindycity:run:52023606489",
     "priority": "review",
     "repository": "bartimoussmith-oss/therealwindycity",
     "role": "Reliability engineer",
     "status": "confirmed_run_failure_not_current_product_diagnosis",
     "evidence": {
       "name": "Promethean Recurring Harvest",
-      "id": 51962185390,
-      "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/51962185390",
-      "sha": "6192b620a39b084860a53991e61adaca46ace473",
+      "id": 52023606489,
+      "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/52023606489",
+      "sha": "066c57f3798a9c5ac6982b94ddae9260eb29bcae",
       "branch": "main",
       "status": "completed",
       "conclusion": "failure",
-      "created_at": "2026-12-26T14:36:35Z",
+      "created_at": "2026-12-26T23:16:25Z",
       "failed_jobs": [
         {
           "name": "harvest",
-          "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/51962185390/job/160657725852",
+          "url": "https://github.com/bartimoussmith-oss/therealwindycity/actions/runs/52023606489/job/160853404926",
           "steps": [
             {
               "name": "Publish Telemetry & Database Updates (Runs Even On Failure)",
@@ -2937,41 +2967,6 @@
             {
               "name": "Fetch pending transcripts",
               "number": 8
-            }
-          ],
-          "log_status": "bounded_read",
-          "error_signals": [
-            "Nonzero command exit"
-          ]
-        }
-      ]
-    },
-    "task": "Reproduce the recorded failed step and repair its demonstrated cause.",
-    "done_when": "Replacement run passes the same checks and output is verified; older failure does not establish current HEAD failure."
-  },
-  {
-    "id": "therealwindycity/TheReelWindyCity:run:51963250799",
-    "priority": "review",
-    "repository": "therealwindycity/TheReelWindyCity",
-    "role": "Reliability engineer",
-    "status": "confirmed_run_failure_not_current_product_diagnosis",
-    "evidence": {
-      "name": "Promethean Recurring Harvest",
-      "id": 51963250799,
-      "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/51963250799",
-      "sha": "4552e7565eefea3b4f929f6b27c18edebbf1c990",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "failure",
-      "created_at": "2026-12-26T14:45:59Z",
-      "failed_jobs": [
-        {
-          "name": "harvest",
-          "url": "https://github.com/therealwindycity/TheReelWindyCity/actions/runs/51963250799/job/160661103286",
-          "steps": [
-            {
-              "name": "Publish Telemetry And Verified Database Progress",
-              "number": 11
             }
           ],
           "log_status": "bounded_read",
