@@ -2,7 +2,7 @@
   "repository": "therealwindycity/cheyenne-archives-2023-2024",
   "archived": false,
   "fork": false,
-  "checked_at": "2026-12-30T19:55:43.552Z",
+  "checked_at": "2026-12-31T07:19:38.454Z",
   "controls": [
     {
       "id": "architecture",
@@ -123,13 +123,23 @@
   "runs": [
     {
       "name": "Cheyenne Speaker Video Splitter (2023-2024)",
-      "id": 52827208325,
-      "url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/actions/runs/52827208325",
+      "id": 52877033589,
+      "url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/actions/runs/52877033589",
       "sha": "6544fe7ea1b38c65864b77a8ea2c3de95ca4cbc1",
       "branch": "main",
-      "status": "in_progress",
-      "conclusion": null,
-      "created_at": "2026-12-30T19:49:43Z"
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-31T01:14:52Z",
+      "failed_jobs": [
+        {
+          "name": "archive-speaker-videos",
+          "url": "https://github.com/therealwindycity/cheyenne-archives-2023-2024/actions/runs/52877033589/job/163696287459",
+          "steps": [],
+          "log_status": "unavailable",
+          "error_signals": [],
+          "http": 404
+        }
+      ]
     }
   ],
   "pull_requests": [],
