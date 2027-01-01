@@ -2,7 +2,7 @@
   "repository": "therealwindycity/real-windy-city-tv",
   "archived": false,
   "fork": false,
-  "checked_at": "2026-12-31T20:13:47.042Z",
+  "checked_at": "2027-01-01T07:40:31.519Z",
   "controls": [
     {
       "id": "architecture",
@@ -126,31 +126,17 @@
   "runs": [
     {
       "name": "Mirror meeting video from the Internet Archive",
-      "id": 53012501992,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/53012501992",
+      "id": 53104592801,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/53104592801",
       "sha": "5306248d29d426b30a899ae228ca43f9a3e03151",
       "branch": "main",
       "status": "completed",
       "conclusion": "failure",
-      "created_at": "2026-12-31T17:56:32Z",
+      "created_at": "2027-01-01T07:05:52Z",
       "failed_jobs": [
         {
-          "name": "mirror (cochwy--Work_Session_-_Belvoir_Master_Plan_Updates_06-28-24)",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/53012501992/job/164145748100",
-          "steps": [
-            {
-              "name": "Make the web copy (re-encode only when needed)",
-              "number": 5
-            }
-          ],
-          "log_status": "bounded_read",
-          "error_signals": [
-            "Nonzero command exit"
-          ]
-        },
-        {
-          "name": "mirror (cochwy-Bill_Obermeier_Talks_About_the_1985_Flood_In_Cheyenne_Wyo.)",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/53012501992/job/164145748130",
+          "name": "mirror (cochwy-South_Side_of_the_Belvoir_Ranch_Cheyenne_Wyo.)",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/53104592801/job/164444941664",
           "steps": [
             {
               "name": "Publish release",
@@ -163,8 +149,22 @@
           ]
         },
         {
-          "name": "mirror (cochwy-How_To_Plant_A_Tree_In_Cheyenne_Wyo.)",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/53012501992/job/164145748135",
+          "name": "mirror (cochwy-Work_Session_-_Pumphouse_History_with_Cheyenne_Historic_Inc.)",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/53104592801/job/164444941670",
+          "steps": [
+            {
+              "name": "Publish release",
+              "number": 6
+            }
+          ],
+          "log_status": "bounded_read",
+          "error_signals": [
+            "Nonzero command exit"
+          ]
+        },
+        {
+          "name": "mirror (cochwy-What_happens_when_you_don_t_water_your_natural_Christmas_tree_....)",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/53104592801/job/164444941677",
           "steps": [
             {
               "name": "Publish release",
@@ -179,28 +179,39 @@
       ]
     },
     {
-      "name": "Build place pages and meeting archives",
-      "id": 53007601876,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/53007601876",
-      "sha": "5306248d29d426b30a899ae228ca43f9a3e03151",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "skipped",
-      "created_at": "2026-12-31T17:22:20Z"
-    },
-    {
-      "name": "Build caption pattern index",
-      "id": 52999920657,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/52999920657",
+      "name": "Harvest national meeting captions",
+      "id": 53101108783,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/53101108783",
       "sha": "5306248d29d426b30a899ae228ca43f9a3e03151",
       "branch": "main",
       "status": "completed",
       "conclusion": "failure",
-      "created_at": "2026-12-31T16:30:15Z",
+      "created_at": "2027-01-01T06:32:28Z",
+      "failed_jobs": []
+    },
+    {
+      "name": "Build place pages and meeting archives",
+      "id": 53076659278,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/53076659278",
+      "sha": "5306248d29d426b30a899ae228ca43f9a3e03151",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2027-01-01T02:34:52Z"
+    },
+    {
+      "name": "Build caption pattern index",
+      "id": 53069125776,
+      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/53069125776",
+      "sha": "5306248d29d426b30a899ae228ca43f9a3e03151",
+      "branch": "main",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2027-01-01T01:27:06Z",
       "failed_jobs": [
         {
           "name": "build",
-          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/52999920657/job/164103276303",
+          "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/53069125776/job/164332227378",
           "steps": [
             {
               "name": "Run python3 scripts/caption_patterns.py build patterns.json.gz --ordinances ordinances.json.gz",
@@ -214,17 +225,6 @@
           ]
         }
       ]
-    },
-    {
-      "name": "Harvest national meeting captions",
-      "id": 52980213974,
-      "url": "https://github.com/therealwindycity/real-windy-city-tv/actions/runs/52980213974",
-      "sha": "5306248d29d426b30a899ae228ca43f9a3e03151",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "failure",
-      "created_at": "2026-12-31T14:17:29Z",
-      "failed_jobs": []
     },
     {
       "name": "pages build and deployment",
